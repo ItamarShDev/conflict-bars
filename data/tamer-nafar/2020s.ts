@@ -1,5 +1,35 @@
 export const tamernafar2020s = [
 	{
+		name: "Korsi (كرسي / Chair)",
+		artist: "Tamer Nafar (תאמר נפאר)",
+		language: "Arabic",
+		published_date: "2023-02-03",
+		political_leaning: "unknown",
+		lyric_sample: {
+			original_language: "ar",
+			arabic: "ممنوع يسوقو بلا بالغ بس مسموح يطخو ولادنا",
+			hebrew: "אסור להם לנהוג בלי מבוגר, אבל מותר להם לירות בילדים שלנו.",
+			english_translation:
+				"They can’t drive without an adult, but they’re allowed to shoot our children.",
+		},
+		context: {
+			he: "הבית מציב חיילים חמושים באוטובוס מול צעירים חמושים במכונית, ובשני המצבים ילדים פלסטינים בסכנה. עם צאת השיר הוא תואר כקריאה של נפאר לקהילה הפלסטינית שלו לשבור את מעגל הנקמה.",
+			en: "The verse contrasts armed soldiers on a bus with armed young people in a car, with Palestinian children in danger in both scenes. At release, the song was reported as Nafar’s appeal to his own Palestinian community to break cycles of revenge.",
+			sources: [
+				{
+					url: "https://www.bukja.net/archives/1100697",
+					he: "בוקג׳ה: מעגל האלימות והנקמה",
+					en: "Bukja: the cycle of violence and revenge",
+				},
+			],
+		},
+		links: {
+			lyrics: "https://lyrks.com/lyrics/tamer-nafar/korsi-krsy",
+			song_info:
+				"https://music.apple.com/tz/album/%D9%83%D8%B1%D8%B3%D9%8A-single/1668794422",
+		},
+	},
+	{
 		name: "Go There",
 		artist: "Tamer Nafar (תאמר נפאר)",
 		language: "English",

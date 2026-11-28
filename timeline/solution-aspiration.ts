@@ -50,6 +50,113 @@ export const solutionAspirationAnnotations: Record<
 			he: "המילים מתארות את חוויית העקירה והגבלת התנועה אך אינן מנסחות פתרון פוליטי.",
 		},
 	},
+	"tamer nafar (תאמר נפאר)::bab al shams (باب الشمس / gate of the sun)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "طلعنا في باصات تنحضر زفافهم",
+		sourceUrl: "https://lyrks.com/lyrics/tamer-nafar/bab-al-shams-bab-alshms",
+		rationale: {
+			en: "The fictional wedding dramatizes a protest against settlement expansion, without proposing a political settlement.",
+			he: "החתונה הבדיונית ממחישה מחאה נגד הרחבת התנחלויות, בלי להציע הסדר מדיני.",
+		},
+	},
+	"tamer nafar (תאמר נפאר)::korsi (كرسي / chair)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "ممنوع يسوقو بلا بالغ بس مسموح يطخو ولادنا",
+		sourceUrl: "https://lyrks.com/lyrics/tamer-nafar/korsi-krsy",
+		rationale: {
+			en: "The call to break cycles of revenge does not propose a political settlement.",
+			he: "הקריאה לשבירת מעגל הנקמה אינה הצעה להסדר מדיני.",
+		},
+	},
+	"dam (דאם)::jasadik-hom (جسدكهم)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence:
+			"اذا انت بتقاوم بتمس في صهيونيتهم اذا انا بقاوم بمس كمان بذكوريتهم",
+		sourceUrl:
+			"https://lyrics.lol/artist/39067-DAM/lyrics/4375966-JASADIK-HOM-%D8%AC%D8%B3%D8%AF%D9%83%D9%87%D9%85",
+		rationale: {
+			en: "The verse links national and gendered resistance without proposing a political settlement.",
+			he: "הבית קושר בין מאבק לאומי ומגדרי בלי להציע הסדר מדיני.",
+		},
+	},
+	"bashar murad (بشار مراد)::antenne (انتين)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "بحاول افلت من واقع عندو عضة روتفايلر",
+		sourceUrl: "https://poparabia.com/album/maskhara-ep/",
+		rationale: {
+			en: "The lyrics depict pressure and a desire to tune out, without proposing a political settlement.",
+			he: "השיר מתאר לחץ ורצון להתנתק, ללא חזון להסדר מדיני.",
+		},
+	},
+	"lowkey::palestine will never die": {
+		category: "no_clear_resolution",
+		confidence: "medium",
+		evidenceBasis: "full_lyrics",
+		evidence: "Do C-sections, no anaesthetics",
+		sourceUrl:
+			"https://www.lyricdown.com/lyrics/lowkey-palestine-will-never-die-ft-mai-khalil-24740450",
+		rationale: {
+			en: "The lyrics call for Palestinian freedom but do not specify a framework for a political agreement.",
+			he: "המילים קוראות לחירות פלסטינית, אך אינן מציעות מסגרת להסדר מדיני.",
+		},
+	},
+	"naïssam jalal, osloob & al akhareen::fight back": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "والاحتلال شغال بشفط الاراضي",
+		sourceUrl:
+			"https://alakhareen.com/wp-content/uploads/2018/03/Booklet_AR-1.pdf#page=7",
+		rationale: {
+			en: "The song condemns occupation and land loss and raises refugee return without spelling out a political settlement.",
+			he: "השיר מגנה את הכיבוש ואת אובדן הקרקע ומעלה את שאלת שיבת הפליטים, בלי לפרט הסדר מדיני.",
+		},
+	},
+	"naïssam jalal, osloob & al akhareen::al akhareen (الآخرين / the others)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "احنا موجودين هون",
+		sourceUrl:
+			"https://alakhareen.com/wp-content/uploads/2018/03/Booklet_AR-1.pdf#page=4",
+		rationale: {
+			en: "The song affirms the presence of displaced and marginalized people; it offers no political settlement.",
+			he: "השיר עומד על נוכחותם של עקורים ואנשים שנדחקו לשוליים, בלי להציע הסדר מדיני.",
+		},
+	},
+	"naïssam jalal, osloob & al akhareen::qalou (قالوا / they said)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "وجدار يقطع الطريق يقطع الاحلام",
+		sourceUrl:
+			"https://alakhareen.com/wp-content/uploads/2018/03/Booklet_AR-1.pdf#page=6",
+		rationale: {
+			en: "The track depicts fragmented land and restricted movement without proposing a political settlement.",
+			he: "השיר מתאר חלוקת שטח והגבלת תנועה בלי להציע הסדר מדיני.",
+		},
+	},
+	"naïssam jalal, osloob & al akhareen::mafraq tareeq (مفرق طريق / crossroads)":
+		{
+			category: "no_clear_resolution",
+			confidence: "high",
+			evidenceBasis: "full_lyrics",
+			evidence: "ببلد معرفتش اكون منها",
+			sourceUrl:
+				"https://alakhareen.com/wp-content/uploads/2018/03/Booklet_AR-1.pdf#page=8",
+			rationale: {
+				en: "The narrative is about statelessness and insecure legal status, not a proposed resolution to the conflict.",
+				he: "השיר עוסק בחוסר אזרחות ובמעמד משפטי לא יציב, ולא מציע פתרון לסכסוך.",
+			},
+		},
 	"47soul (٤٧ سول)::sabah (صباح)": {
 		category: "no_clear_resolution",
 		confidence: "high",

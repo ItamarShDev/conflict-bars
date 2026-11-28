@@ -6,6 +6,17 @@ export const artistPoliticalAffiliation: Record<
 		notes: string;
 	}
 > = {
+	"Bashar Murad (بشار مراد)": {
+		era: "2010s–present",
+		affiliation: "Unknown",
+		notes: "Palestinian artist and lead performer on Antenne with Tamer Nafar.",
+	},
+	"Naïssam Jalal, Osloob & Al Akhareen": {
+		era: "2010s",
+		affiliation: "Unknown",
+		notes:
+			"Hip-hop and jazz project co-led by Palestinian rapper Osloob and flautist Naïssam Jalal.",
+	},
 	"ABUL3EES (أبو العيس)": {
 		era: "2010s–present",
 		affiliation: "Unknown",

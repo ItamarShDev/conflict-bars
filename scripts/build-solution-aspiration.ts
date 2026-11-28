@@ -39,6 +39,85 @@ const MANUAL_REVIEW_OVERRIDES: Record<
 			"המילים מציגות את המערב, ולא את ישראל לבדה, כ'אויב הגדול' שצריך ליפול ומשתמשות בשפת ג'יהאד/ניצחון או שאהידות; אין בהן עמדה על שתי מדינות.",
 		evidence: "الغرب العدو الاكبر. لليش عينيكم عالمقاومة؟",
 	},
+	"tamer nafar (תאמר נפאר)::bab al shams (باب الشمس / gate of the sun)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidence: "طلعنا في باصات تنحضر زفافهم",
+		rationaleEn:
+			"The fictional wedding dramatizes a protest against settlement expansion, without proposing a political settlement.",
+		rationaleHe:
+			"החתונה הבדיונית ממחישה מחאה נגד הרחבת התנחלויות, בלי להציע הסדר מדיני.",
+	},
+	"tamer nafar (תאמר נפאר)::korsi (كرسي / chair)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidence: "ممنوع يسوقو بلا بالغ بس مسموح يطخو ولادنا",
+		rationaleEn:
+			"The call to break cycles of revenge does not propose a political settlement.",
+		rationaleHe: "הקריאה לשבירת מעגל הנקמה אינה הצעה להסדר מדיני.",
+	},
+	"dam (דאם)::jasadik-hom (جسدكهم)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidence:
+			"اذا انت بتقاوم بتمس في صهيونيتهم اذا انا بقاوم بمس كمان بذكوريتهم",
+		rationaleEn:
+			"The verse links national and gendered resistance without proposing a political settlement.",
+		rationaleHe: "הבית קושר בין מאבק לאומי ומגדרי בלי להציע הסדר מדיני.",
+	},
+	"bashar murad (بشار مراد)::antenne (انتين)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidence: "بحاول افلت من واقع عندو عضة روتفايلر",
+		rationaleEn:
+			"The lyrics depict pressure and a desire to tune out, without proposing a political settlement.",
+		rationaleHe: "השיר מתאר לחץ ורצון להתנתק, ללא חזון להסדר מדיני.",
+	},
+	"lowkey::palestine will never die": {
+		category: "no_clear_resolution",
+		confidence: "medium",
+		evidence: "Do C-sections, no anaesthetics",
+		rationaleEn:
+			"The lyrics call for Palestinian freedom but do not specify a framework for a political agreement.",
+		rationaleHe:
+			"המילים קוראות לחירות פלסטינית, אך אינן מציעות מסגרת להסדר מדיני.",
+	},
+	"naïssam jalal, osloob & al akhareen::fight back": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidence: "والاحتلال شغال بشفط الاراضي",
+		rationaleEn:
+			"The song condemns occupation and land loss and raises refugee return without spelling out a political settlement.",
+		rationaleHe:
+			"השיר מגנה את הכיבוש ואת אובדן הקרקע ומעלה את שאלת שיבת הפליטים, בלי לפרט הסדר מדיני.",
+	},
+	"naïssam jalal, osloob & al akhareen::al akhareen (الآخرين / the others)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidence: "احنا موجودين هون",
+		rationaleEn:
+			"The song affirms the presence of displaced and marginalized people; it offers no political settlement.",
+		rationaleHe:
+			"השיר עומד על נוכחותם של עקורים ואנשים שנדחקו לשוליים, בלי להציע הסדר מדיני.",
+	},
+	"naïssam jalal, osloob & al akhareen::qalou (قالوا / they said)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidence: "وجدار يقطع الطريق يقطع الاحلام",
+		rationaleEn:
+			"The track depicts fragmented land and restricted movement without proposing a political settlement.",
+		rationaleHe: "השיר מתאר חלוקת שטח והגבלת תנועה בלי להציע הסדר מדיני.",
+	},
+	"naïssam jalal, osloob & al akhareen::mafraq tareeq (مفرق طريق / crossroads)":
+		{
+			category: "no_clear_resolution",
+			confidence: "high",
+			evidence: "ببلد معرفتش اكون منها",
+			rationaleEn:
+				"The narrative is about statelessness and insecure legal status, not a proposed resolution to the conflict.",
+			rationaleHe:
+				"השיר עוסק בחוסר אזרחות ובמעמד משפטי לא יציב, ולא מציע פתרון לסכסוך.",
+		},
 	"antara (عنترة)::هنا هناك (hona honak / here and there)": {
 		category: "no_clear_resolution",
 		confidence: "high",

@@ -1,5 +1,34 @@
 export const tamerNafar2010s = [
 	{
+		name: "Bab al Shams (باب الشمس / Gate of the Sun)",
+		artist: "Tamer Nafar (תאמר נפאר)",
+		language: "Arabic",
+		published_date: "2014-06-19",
+		political_leaning: "left",
+		lyric_sample: {
+			original_language: "ar",
+			arabic: "طلعنا في باصات تنحضر زفافهم",
+			hebrew: "עלינו לאוטובוסים כדי להשתתף בחתונתם.",
+			english_translation: "We took buses to attend their wedding.",
+		},
+		context: {
+			he: "הנסיעה באוטובוסים לחתונה בדיונית מתארת מחדש את ההתכנסות בבאב אל־שמס, מאהל המחאה שהקימו פלסטינים בינואר 2013 נגד תוכניות הבנייה בהתנחלויות באזור E1.",
+			en: "The bus ride to a fictional wedding recasts the real gathering at Bab al-Shams, the Palestinian protest encampment founded in January 2013 to oppose Israeli settlement plans in the E1 area.",
+			sources: [
+				{
+					url: "https://www.un.org/unispal/document/auto-insert-176372/",
+					he: "תדרוך האו״ם: מאהל המחאה באב אל־שמס",
+					en: "UN briefing: the Bab al-Shams protest encampment",
+				},
+			],
+		},
+		links: {
+			lyrics: "https://lyrks.com/lyrics/tamer-nafar/bab-al-shams-bab-alshms",
+			song_info:
+				"https://soundcloud.com/tamer-nafar-min-dam/bab-al-shams-gate-of-the-son",
+		},
+	},
+	{
 		name: "ارض اجدادي (Ard Ajdadi / My Ancestors' Land)",
 		artist: "Tamer Nafar (תאמר נפאר)",
 		collaborators: ["Itamar Ziegler", "Samar Qupty"],
