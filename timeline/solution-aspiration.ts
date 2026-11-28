@@ -111,7 +111,7 @@ export const solutionAspirationAnnotations: Record<
 	"naïssam jalal, osloob & al akhareen::fight back": {
 		category: "no_clear_resolution",
 		confidence: "high",
-		evidenceBasis: "full_lyrics",
+		evidenceBasis: "catalog_excerpt",
 		evidence: "والاحتلال شغال بشفط الاراضي",
 		sourceUrl:
 			"https://alakhareen.com/wp-content/uploads/2018/03/Booklet_AR-1.pdf#page=7",
@@ -123,7 +123,7 @@ export const solutionAspirationAnnotations: Record<
 	"naïssam jalal, osloob & al akhareen::al akhareen (الآخرين / the others)": {
 		category: "no_clear_resolution",
 		confidence: "high",
-		evidenceBasis: "full_lyrics",
+		evidenceBasis: "catalog_excerpt",
 		evidence: "احنا موجودين هون",
 		sourceUrl:
 			"https://alakhareen.com/wp-content/uploads/2018/03/Booklet_AR-1.pdf#page=4",
@@ -135,7 +135,7 @@ export const solutionAspirationAnnotations: Record<
 	"naïssam jalal, osloob & al akhareen::qalou (قالوا / they said)": {
 		category: "no_clear_resolution",
 		confidence: "high",
-		evidenceBasis: "full_lyrics",
+		evidenceBasis: "catalog_excerpt",
 		evidence: "وجدار يقطع الطريق يقطع الاحلام",
 		sourceUrl:
 			"https://alakhareen.com/wp-content/uploads/2018/03/Booklet_AR-1.pdf#page=6",
@@ -148,7 +148,7 @@ export const solutionAspirationAnnotations: Record<
 		{
 			category: "no_clear_resolution",
 			confidence: "high",
-			evidenceBasis: "full_lyrics",
+			evidenceBasis: "catalog_excerpt",
 			evidence: "ببلد معرفتش اكون منها",
 			sourceUrl:
 				"https://alakhareen.com/wp-content/uploads/2018/03/Booklet_AR-1.pdf#page=8",

@@ -471,15 +471,24 @@ function isMetadataOnlyLink(url: string): boolean {
 	}
 }
 
+function isPdfLyricsLink(url: string): boolean {
+	try {
+		return /\.pdf$/i.test(new URL(url).pathname);
+	} catch {
+		return false;
+	}
+}
+
 async function fetchLyrics(
 	rawUrl: string,
 	song?: FileSong,
 ): Promise<LyricsCacheEntry> {
 	const url = normalizedLyricsUrl(rawUrl);
-	if (isMetadataOnlyLink(url)) {
+	const pdf = isPdfLyricsLink(url);
+	if (pdf || isMetadataOnlyLink(url)) {
 		return {
 			url,
-			strategy: "metadata_only_link",
+			strategy: pdf ? "unsupported_pdf" : "metadata_only_link",
 			blocked: false,
 			text: "",
 			textLength: 0,
@@ -498,6 +507,22 @@ async function fetchLyrics(
 			signal: controller.signal,
 		});
 		clearTimeout(timeout);
+		if (
+			/^application\/pdf(?:;|$)/i.test(
+				response.headers.get("content-type") ?? "",
+			)
+		) {
+			await response.body?.cancel();
+			return {
+				url,
+				status: response.status,
+				strategy: "unsupported_pdf",
+				blocked: false,
+				text: "",
+				textLength: 0,
+				fetchedAt: new Date().toISOString(),
+			};
+		}
 		const html = await response.text();
 		const blocked = isBlocked(html, response.status);
 		if (!response.ok || blocked) {
@@ -900,9 +925,17 @@ async function main() {
 		Record<string, ClassificationCacheEntry>
 	>(classificationCachePath, {});
 
-	const missingFetches = songs.filter(
-		(song) => song.links?.lyrics && !lyricsCache[songKey(song)],
-	);
+	const missingFetches = songs.filter((song) => {
+		const url = song.links?.lyrics;
+		if (!url) return false;
+		const cached = lyricsCache[songKey(song)];
+		return (
+			!cached ||
+			(isPdfLyricsLink(url) &&
+				cached.textLength > 0 &&
+				cached.strategy !== "lrclib")
+		);
+	});
 	if (missingFetches.length > 0) {
 		console.log(`Fetching lyrics for ${missingFetches.length} songs`);
 		await mapPool(missingFetches, FETCH_CONCURRENCY, async (song) => {
