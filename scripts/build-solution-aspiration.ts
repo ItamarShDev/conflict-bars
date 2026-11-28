@@ -19,6 +19,7 @@ const FETCH_CONCURRENCY = 5;
 const BATCH_SIZE = 6;
 const MAX_LYRICS_CHARS = 12_000;
 const REQUEST_DELAY_MS = 150;
+const HTML_LYRICS_CACHE_VERSION = 1;
 
 const MANUAL_REVIEW_OVERRIDES: Record<
 	string,
@@ -156,6 +157,7 @@ type Confidence = "high" | "medium" | "low";
 type LyricsCacheEntry = {
 	url?: string;
 	status?: number;
+	htmlVersion?: number;
 	strategy: string;
 	blocked: boolean;
 	text: string;
@@ -549,6 +551,7 @@ async function fetchLyrics(
 				return {
 					url,
 					status: response.status,
+					htmlVersion: HTML_LYRICS_CACHE_VERSION,
 					strategy,
 					blocked,
 					text: text.slice(0, MAX_LYRICS_CHARS),
@@ -568,6 +571,7 @@ async function fetchLyrics(
 		return {
 			url,
 			status: response.status,
+			htmlVersion: HTML_LYRICS_CACHE_VERSION,
 			strategy: fragmentWindow
 				? "text_fragment"
 				: titleWindow
@@ -925,25 +929,40 @@ async function main() {
 		Record<string, ClassificationCacheEntry>
 	>(classificationCachePath, {});
 
+	function cacheLyrics(key: string, entry: LyricsCacheEntry) {
+		const previous = lyricsCache[key];
+		if (
+			classificationCache[key] &&
+			((previous?.text ?? "") !== entry.text ||
+				evidenceBasis(previous) !== evidenceBasis(entry))
+		) {
+			delete classificationCache[key];
+			writeFileSync(
+				classificationCachePath,
+				JSON.stringify(classificationCache, null, 2),
+			);
+		}
+		lyricsCache[key] = entry;
+		writeFileSync(lyricsCachePath, JSON.stringify(lyricsCache, null, 2));
+	}
+
 	const missingFetches = songs.filter((song) => {
-		const url = song.links?.lyrics;
-		if (!url) return false;
+		if (!song.links?.lyrics) return false;
 		const cached = lyricsCache[songKey(song)];
 		return (
 			!cached ||
-			(isPdfLyricsLink(url) &&
-				cached.textLength > 0 &&
-				cached.strategy !== "lrclib")
+			(cached.textLength > 0 &&
+				cached.strategy !== "lrclib" &&
+				cached.htmlVersion !== HTML_LYRICS_CACHE_VERSION)
 		);
 	});
 	if (missingFetches.length > 0) {
 		console.log(`Fetching lyrics for ${missingFetches.length} songs`);
 		await mapPool(missingFetches, FETCH_CONCURRENCY, async (song) => {
-			lyricsCache[songKey(song)] = await fetchLyrics(
-				song.links?.lyrics ?? "",
-				song,
+			cacheLyrics(
+				songKey(song),
+				await fetchLyrics(song.links?.lyrics ?? "", song),
 			);
-			writeFileSync(lyricsCachePath, JSON.stringify(lyricsCache, null, 2));
 			await new Promise((resolve) => setTimeout(resolve, REQUEST_DELAY_MS));
 		});
 	}
@@ -963,15 +982,17 @@ async function main() {
 		await mapPool(lrclibTargets, 3, async (song) => {
 			const key = songKey(song);
 			const match = await fetchLrclibLyrics(song);
-			lyricsCache[key] = match ?? {
-				url: song.links?.lyrics,
-				strategy: "lrclib_none",
-				blocked: false,
-				text: "",
-				textLength: 0,
-				fetchedAt: new Date().toISOString(),
-			};
-			writeFileSync(lyricsCachePath, JSON.stringify(lyricsCache, null, 2));
+			cacheLyrics(
+				key,
+				match ?? {
+					url: song.links?.lyrics,
+					strategy: "lrclib_none",
+					blocked: false,
+					text: "",
+					textLength: 0,
+					fetchedAt: new Date().toISOString(),
+				},
+			);
 		});
 	}
 
