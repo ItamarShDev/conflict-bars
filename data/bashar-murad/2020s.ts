@@ -26,7 +26,7 @@ export const basharMurad2020s = [
 		},
 		links: {
 			lyrics: "https://poparabia.com/album/maskhara-ep/",
-			song_info: "https://poparabia.com/album/maskhara-ep/",
+			song_info: "https://open.spotify.com/track/1fBM8bZvzYcxEFCFFVLCno",
 		},
 	},
 ];
