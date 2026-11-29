@@ -55,7 +55,7 @@ export const maysaDaw2010s = [
 		},
 		links: {
 			song_info: "https://www.deezer.com/br/album/77538232",
-			lyrics: "https://www.songlyrics.com/maysa-daw/enough-lyrics/",
+			lyrics: "https://www.lyricdown.com/lyrics/maysa-daw-enough-6941968",
 		},
 	},
 ] satisfies FileSongList;

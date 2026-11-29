@@ -71,7 +71,7 @@ export const solutionAspirationAnnotations: Record<
 			he: "המילים מוחות על שלילת זכויות ואובדן בתים בלי להציע הסדר מדיני.",
 		},
 		evidence: "مين هادم داري؟",
-		sourceUrl: "https://www.songlyrics.com/maysa-daw/enough-lyrics/",
+		sourceUrl: "https://www.lyricdown.com/lyrics/maysa-daw-enough-6941968",
 	},
 	"47soul (٤٧ سول)::intro to shamstep": {
 		category: "no_clear_resolution",
