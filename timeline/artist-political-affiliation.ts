@@ -17,6 +17,26 @@ export const artistPoliticalAffiliation: Record<
 		notes:
 			"Jerusalem-born reggae artist who collaborated with Palestinian rapper Saz.",
 	},
+	"Big Rigs": {
+		era: "2020s",
+		affiliation: "Unknown",
+		notes: "Palestinian-Irish Australian rapper also billed as Steph Rigs.",
+	},
+	"Urthboy & Moe Omran": {
+		era: "2020s",
+		affiliation: "Unknown",
+		notes: "Australian rapper and Palestinian vocalist collaboration.",
+	},
+	"Maysa Daw (ميسا ضو)": {
+		era: "2010s",
+		affiliation: "Unknown",
+		notes: "Palestinian singer-songwriter and member of DAM.",
+	},
+	"Maysa Daw & Tamer Nafar (ميسا ضو وتامر نفار)": {
+		era: "2010s",
+		affiliation: "Unknown",
+		notes: "Palestinian collaborators on the Junction 48 soundtrack.",
+	},
 	"ABUL3EES (أبو العيس)": {
 		era: "2010s–present",
 		affiliation: "Unknown",
