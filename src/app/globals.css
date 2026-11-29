@@ -3310,6 +3310,11 @@ html[data-theme="boombox"] .pass-it-on .pass-it-on-scrolly-backdrop-wash-dark {
 	margin-inline: auto;
 }
 
+.resolution-chart-svg-horizontal {
+	display: none;
+	width: min(100%, 80rem);
+}
+
 .resolution-year-label,
 .resolution-row-label {
 	font-size: 11px;
@@ -3431,6 +3436,25 @@ html[data-theme="boombox"] .pass-it-on .pass-it-on-scrolly-backdrop-wash-dark {
 	height: 8px;
 	background: var(--pass-ink);
 	border: 0;
+}
+
+@media (min-width: 768px) {
+	.resolution-chart-svg-vertical {
+		display: none;
+	}
+
+	.resolution-chart-svg-horizontal {
+		display: block;
+	}
+
+	.resolution-chart-svg-horizontal .resolution-year-label,
+	.resolution-chart-svg-horizontal .resolution-row-label {
+		font-size: 13px;
+	}
+
+	.resolution-chart-svg-horizontal .resolution-year-label.decade {
+		font-size: 14px;
+	}
 }
 
 @media (max-width: 640px) {
