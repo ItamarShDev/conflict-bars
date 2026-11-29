@@ -3182,6 +3182,24 @@ html[data-theme="boombox"] .pass-it-on .pass-it-on-scrolly-backdrop-wash-dark {
 }
 
 /* Stats and resolution-shift chart */
+.pass-it-on.pass-it-on-chart-page {
+	--pass-sky: #e3edff;
+	--pass-paper: #edf2fb;
+	--pass-paper-hi: #f9fbff;
+	--pass-ink: #17253b;
+	--pass-muted: #435674;
+	--pass-rule: rgb(42 74 126 / 22%);
+}
+
+html[data-theme="boombox"] .pass-it-on.pass-it-on-chart-page {
+	--pass-sky: #111d30;
+	--pass-paper: #0d1625;
+	--pass-paper-hi: #1a293e;
+	--pass-ink: #f1f5fc;
+	--pass-muted: #b7c7df;
+	--pass-rule: rgb(167 192 229 / 26%);
+}
+
 .stats-intro {
 	width: 100%;
 }
@@ -3241,14 +3259,8 @@ html[data-theme="boombox"] .pass-it-on .pass-it-on-scrolly-backdrop-wash-dark {
 	padding: clamp(1rem, 3vw, 2rem);
 	border: 1px solid var(--pass-rule);
 	border-radius: 28px;
-	background:
-		radial-gradient(
-			circle at top left,
-			color-mix(in srgb, var(--pass-yellow) 12%, transparent),
-			transparent 34rem
-		),
-		var(--pass-paper-hi);
-	box-shadow: 0 24px 70px color-mix(in srgb, var(--pass-ink) 16%, transparent);
+	background: var(--pass-paper-hi);
+	box-shadow: 0 24px 70px rgb(6 12 24 / 22%);
 }
 
 .resolution-chart-summary {
@@ -3332,8 +3344,8 @@ html[data-theme="boombox"] .pass-it-on .pass-it-on-scrolly-backdrop-wash-dark {
 }
 
 .resolution-conflict-band {
-	fill: var(--pass-yellow);
-	opacity: 0.075;
+	fill: var(--pass-muted);
+	opacity: 0.1;
 }
 
 .resolution-time-spine {
