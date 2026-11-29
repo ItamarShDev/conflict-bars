@@ -28,6 +28,52 @@ export const solutionAspirationAnnotations: Record<
 	string,
 	SolutionAspirationAnnotation
 > = {
+	"big rigs::falasteen flow": {
+		category: "insufficient_evidence",
+		confidence: "low",
+		evidenceBasis: "catalog_excerpt",
+		rationale: {
+			en: "The recording is documented, but the lyrics could not be independently verified; no resolution category can be established.",
+			he: "ההקלטה מתועדת, אך מילות השיר לא אומתו באופן עצמאי; אי אפשר לקבוע קטגוריית פתרון.",
+		},
+		evidence: "",
+		sourceUrl: undefined,
+	},
+	"urthboy & moe omran::father": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		rationale: {
+			en: "The song expresses empathy and grief without putting forward a political resolution.",
+			he: "השיר מביע אמפתיה ואבל, בלי להציע פתרון מדיני.",
+		},
+		evidence: "مفتاح البيت بقلبي",
+		sourceUrl: "https://heyurthboy.bandcamp.com/track/father-feat-moe",
+	},
+	"maysa daw & tamer nafar (ميسا ضو وتامر نفار)::تعال معي (ta’al ma’i / come with me)":
+		{
+			category: "peaceful_resolution",
+			confidence: "high",
+			evidenceBasis: "full_lyrics",
+			rationale: {
+				en: "The recurring plea for a country without wars expresses a peaceful aspiration without a two-state proposal.",
+				he: "הבקשה החוזרת למדינה בלי מלחמות מבטאת שאיפה לשלום בלי להציע פתרון של שתי מדינות.",
+			},
+			evidence: "عن دولة بدون حروب",
+			sourceUrl: "https://kalimat.anghami.com/lyrics/1146637055",
+		},
+	"maysa daw (ميسا ضو)::enough": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		rationale: {
+			en: "The lyrics challenge deprivation and loss of homes without proposing a political settlement.",
+			he: "המילים מוחות על שלילת זכויות ואובדן בתים בלי להציע הסדר מדיני.",
+		},
+		evidence: "مين هادم داري؟",
+		sourceUrl:
+			"https://lirik.web.id/m/maysa-daw/lirik-lagu-maysa-daw-enough/",
+	},
 	"47soul (٤٧ سول)::gamar": {
 		category: "no_clear_resolution",
 		confidence: "medium",
