@@ -147,8 +147,7 @@ export const solutionAspirationAnnotations: Record<
 		confidence: "medium",
 		evidenceBasis: "full_lyrics",
 		evidence: "Do C-sections, no anaesthetics",
-		sourceUrl:
-			"https://www.lyricdown.com/lyrics/lowkey-palestine-will-never-die-ft-mai-khalil-24740450",
+		sourceUrl: "https://www.islamicity.org/93815/palestine-will-never-die/",
 		rationale: {
 			en: "The lyrics call for Palestinian freedom but do not specify a framework for a political agreement.",
 			he: "המילים קוראות לחירות פלסטינית, אך אינן מציעות מסגרת להסדר מדיני.",

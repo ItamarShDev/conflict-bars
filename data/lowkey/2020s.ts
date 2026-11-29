@@ -23,8 +23,7 @@ export const lowkey2020s = [
 			],
 		},
 		links: {
-			lyrics:
-				"https://www.lyricdown.com/lyrics/lowkey-palestine-will-never-die-ft-mai-khalil-24740450",
+			lyrics: "https://www.islamicity.org/93815/palestine-will-never-die/",
 			song_info:
 				"https://www.doubledown.news/watch/2023/november/28/lowkey-palestine-will-never-die-official-music-video",
 		},
