@@ -4,7 +4,7 @@ export const urthboyMoeOmran2020s = [
 	{
 		name: "Father",
 		artist: "Urthboy & Moe Omran",
-		published_date: "2025-11",
+		published_date: "2025-11-20",
 		language: "English/Arabic",
 		political_leaning: "left",
 		lyric_sample: {
