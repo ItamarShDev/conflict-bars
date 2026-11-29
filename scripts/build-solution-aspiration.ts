@@ -63,6 +63,42 @@ const MANUAL_REVIEW_OVERRIDES: Record<
 		rationaleHe:
 			"מילות האחדות מתייחסות לפילוג הפלסטיני הפנימי ולהגנה עצמית, לא לפתרון ישראלי-פלסטיני משותף.",
 	},
+	"big rigs::falasteen flow": {
+		category: "insufficient_evidence",
+		confidence: "low",
+		rationaleEn:
+			"The recording is documented, but the lyrics could not be independently verified; no resolution category can be established.",
+		rationaleHe:
+			"ההקלטה מתועדת, אך מילות השיר לא אומתו באופן עצמאי; אי אפשר לקבוע קטגוריית פתרון.",
+		evidence: "",
+	},
+	"urthboy & moe omran::father": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		rationaleEn:
+			"The song expresses empathy and grief without putting forward a political resolution.",
+		rationaleHe: "השיר מביע אמפתיה ואבל, בלי להציע פתרון מדיני.",
+		evidence: "مفتاح البيت بقلبي",
+	},
+	"maysa daw & tamer nafar (ميسا ضو وتامر نفار)::تعال معي (ta’al ma’i / come with me)":
+		{
+			category: "peaceful_resolution",
+			confidence: "high",
+			rationaleEn:
+				"The recurring plea for a country without wars expresses a peaceful aspiration without a two-state proposal.",
+			rationaleHe:
+				"הבקשה החוזרת למדינה בלי מלחמות מבטאת שאיפה לשלום בלי להציע פתרון של שתי מדינות.",
+			evidence: "عن دولة بدون حروب",
+		},
+	"maysa daw (ميسا ضو)::enough": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		rationaleEn:
+			"The lyrics challenge deprivation and loss of homes without proposing a political settlement.",
+		rationaleHe:
+			"המילים מוחות על שלילת זכויות ואובדן בתים בלי להציע הסדר מדיני.",
+		evidence: "مين هادم داري؟",
+	},
 };
 
 type EvidenceBasis = "full_lyrics" | "partial_lyrics" | "catalog_excerpt";
