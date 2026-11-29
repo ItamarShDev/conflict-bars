@@ -21,6 +21,11 @@ export const artistPoliticalAffiliation: Record<
 		affiliation: "Unknown",
 		notes: "Palestinian singer-songwriter and member of DAM.",
 	},
+	"Maysa Daw & Tamer Nafar (ميسا ضو وتامر نفار)": {
+		era: "2010s",
+		affiliation: "Unknown",
+		notes: "Palestinian collaborators on the Junction 48 soundtrack.",
+	},
 	"ABUL3EES (أبو العيس)": {
 		era: "2010s–present",
 		affiliation: "Unknown",

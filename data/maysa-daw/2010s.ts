@@ -3,8 +3,7 @@ import type { FileSongList } from "../../timeline/types";
 export const maysaDaw2010s = [
 	{
 		name: "تعال معي (Ta’al Ma’i / Come with Me)",
-		artist: "Maysa Daw (ميسا ضو)",
-		collaborators: ["Tamer Nafar (תאמר נפאר)"],
+		artist: "Maysa Daw & Tamer Nafar (ميسا ضو وتامر نفار)",
 		published_date: "2017-03-03",
 		language: "Arabic",
 		political_leaning: "unknown",
