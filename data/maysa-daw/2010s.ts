@@ -1,0 +1,62 @@
+import type { FileSongList } from "../../timeline/types";
+
+export const maysaDaw2010s = [
+	{
+		name: "تعال معي (Ta’al Ma’i / Come with Me)",
+		artist: "Maysa Daw (ميسا ضو)",
+		collaborators: ["Tamer Nafar (תאמר נפאר)"],
+		published_date: "2017-03-03",
+		language: "Arabic",
+		political_leaning: "unknown",
+		lyric_sample: {
+			original_language: "ar",
+			arabic: "عن دولة بدون حروب",
+			hebrew: "על מדינה בלי מלחמות.",
+			english_translation: "About a country without wars.",
+		},
+		context: {
+			en: "Daw asks for a story about a country without wars. In an interview she described the song as being about lovers kept apart by the separation barrier. The Junction 48 soundtrack recording turns that obstacle into a shared daydream without endorsing a specific political camp.",
+			he: "דאו מבקשת לשמוע סיפור על מדינה בלי מלחמות. בראיון סיפרה שהשיר עוסק בזוג אוהבים שמכשול ההפרדה מפריד ביניהם. בהקלטה מפסקול ג'נקשן 48, המכשול הזה מוביל לחלום משותף בלי הזדהות עם מחנה פוליטי מסוים.",
+			sources: [
+				{
+					url: "https://www.albawaba.com/entertainment/i-do-talk-about-politics-sit-down-palestinian-singer-maysa-daw-1188040",
+					en: "Al Bawaba: Daw on the song and the separation barrier",
+					he: "אל־בוואבה: דאו על השיר ומכשול ההפרדה",
+				},
+			],
+		},
+		links: {
+			song_info:
+				"https://filmmusicreporter.com/2017/03/03/junction-48-soundtrack-released/",
+			lyrics: "https://kalimat.anghami.com/lyrics/1146637055",
+		},
+	},
+	{
+		name: "Enough",
+		artist: "Maysa Daw (ميسا ضو)",
+		published_date: "2017-06-14",
+		language: "Arabic",
+		political_leaning: "left",
+		lyric_sample: {
+			original_language: "ar",
+			arabic: "مين هادم داري؟",
+			hebrew: "מי הורס את הבית שלי?",
+			english_translation: "Who is demolishing my home?",
+		},
+		context: {
+			en: "Daw asks who is demolishing her home and who controls her path. The protest against dispossession echoes conditions documented by UN OCHA in the West Bank and East Jerusalem in 2017, the album’s release year. The lyrics do not identify one specific demolition.",
+			he: "דאו שואלת מי הורס את ביתה ומי שולט בדרכה. המחאה נגד נישול מהדהדת את התנאים שתיעד האו״ם בגדה המערבית ובמזרח ירושלים בשנת 2017, שבה יצא האלבום. השיר אינו מזהה מקרה הריסה מסוים.",
+			sources: [
+				{
+					url: "https://www.ochaopt.org/content/2017-energy-crisis-worsens-fatality-toll-declines",
+					en: "UN OCHA: demolitions and displacement in 2017",
+					he: "או״ם: הריסות ועקירה בשנת 2017",
+				},
+			],
+		},
+		links: {
+			song_info: "https://www.deezer.com/br/album/77538232",
+			lyrics: "https://www.songlyrics.com/maysa-daw/enough-lyrics/",
+		},
+	},
+] satisfies FileSongList;

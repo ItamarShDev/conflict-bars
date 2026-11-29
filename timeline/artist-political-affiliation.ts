@@ -6,6 +6,21 @@ export const artistPoliticalAffiliation: Record<
 		notes: string;
 	}
 > = {
+	"Big Rigs": {
+		era: "2020s",
+		affiliation: "Unknown",
+		notes: "Palestinian-Irish Australian rapper also billed as Steph Rigs.",
+	},
+	"Urthboy & Moe Omran": {
+		era: "2020s",
+		affiliation: "Unknown",
+		notes: "Australian rapper and Palestinian vocalist collaboration.",
+	},
+	"Maysa Daw (ميسا ضو)": {
+		era: "2010s",
+		affiliation: "Unknown",
+		notes: "Palestinian singer-songwriter and member of DAM.",
+	},
 	"ABUL3EES (أبو العيس)": {
 		era: "2010s–present",
 		affiliation: "Unknown",

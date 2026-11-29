@@ -28,6 +28,50 @@ export const solutionAspirationAnnotations: Record<
 	string,
 	SolutionAspirationAnnotation
 > = {
+	"big rigs::falasteen flow": {
+		category: "no_clear_resolution",
+		confidence: "medium",
+		evidenceBasis: "full_lyrics",
+		rationale: {
+			en: "The rap voices anger over the war and calls for freedom but gives no framework for a lasting settlement.",
+			he: "הראפ מבטא זעם על המלחמה וקורא לחירות, אך אינו מציע מתווה להסדר קבוע.",
+		},
+		evidence: "the victory will be the children’s laughter",
+		sourceUrl: "https://www.lirikcinta.com/b/big-rigs/falasteen-flow-big-rigs/",
+	},
+	"urthboy & moe omran::father": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		rationale: {
+			en: "The song expresses empathy and grief without putting forward a political resolution.",
+			he: "השיר מביע אמפתיה ואבל, בלי להציע פתרון מדיני.",
+		},
+		evidence: "مفتاح البيت بقلبي",
+		sourceUrl: "https://heyurthboy.bandcamp.com/track/father-feat-moe",
+	},
+	"maysa daw (ميسا ضو)::تعال معي (ta’al ma’i / come with me)": {
+		category: "peaceful_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		rationale: {
+			en: "The recurring plea for a country without wars expresses a peaceful aspiration without a two-state proposal.",
+			he: "הבקשה החוזרת למדינה בלי מלחמות מבטאת שאיפה לשלום בלי להציע פתרון של שתי מדינות.",
+		},
+		evidence: "عن دولة بدون حروب",
+		sourceUrl: "https://kalimat.anghami.com/lyrics/1146637055",
+	},
+	"maysa daw (ميسا ضو)::enough": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		rationale: {
+			en: "The lyrics challenge deprivation and loss of homes without proposing a political settlement.",
+			he: "המילים מוחות על שלילת זכויות ואובדן בתים בלי להציע הסדר מדיני.",
+		},
+		evidence: "مين هادم داري؟",
+		sourceUrl: "https://www.songlyrics.com/maysa-daw/enough-lyrics/",
+	},
 	"47soul (٤٧ سول)::intro to shamstep": {
 		category: "no_clear_resolution",
 		confidence: "high",
