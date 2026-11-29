@@ -254,8 +254,7 @@ export const fortySevenSoul2010s = [
 			],
 		},
 		links: {
-			lyrics:
-				"https://www.songlyrics.com/47soul/ghazal-promised-outro-lyrics/",
+			lyrics: "https://www.songlyrics.com/47soul/ghazal-promised-outro-lyrics/",
 			song_info: "https://47soul.bandcamp.com/track/ghazal-promised-outro",
 		},
 	},
