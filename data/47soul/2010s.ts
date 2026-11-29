@@ -156,7 +156,7 @@ export const fortySevenSoul2010s = [
 			],
 		},
 		links: {
-			lyrics: "https://www.lyricdown.com/lyrics/47soul-machina-7280760",
+			lyrics: "https://www.songlyrics.com/47soul/machina-lyrics/",
 			song_info: "https://47soul.bandcamp.com/track/machina",
 		},
 	},
@@ -188,7 +188,7 @@ export const fortySevenSoul2010s = [
 			],
 		},
 		links: {
-			lyrics: "https://www.lyricdown.com/lyrics/47soul-locked-up-shop-7280523",
+			lyrics: "https://www.songlyrics.com/47soul/locked-up-shop-lyrics/",
 			song_info: "https://47soul.bandcamp.com/track/locked-up-shop",
 		},
 	},
@@ -221,7 +221,7 @@ export const fortySevenSoul2010s = [
 			],
 		},
 		links: {
-			lyrics: "https://www.lyricdown.com/lyrics/47soul-marked-safe-11981740",
+			lyrics: "https://www.songlyrics.com/47soul/marked-safe-lyrics/",
 			song_info: "https://47soul.bandcamp.com/track/marked-safe",
 		},
 	},
@@ -255,7 +255,7 @@ export const fortySevenSoul2010s = [
 		},
 		links: {
 			lyrics:
-				"https://www.lyricdown.com/lyrics/47soul-ghazal-promised-outro-7278296",
+				"https://www.songlyrics.com/47soul/ghazal-promised-outro-lyrics/",
 			song_info: "https://47soul.bandcamp.com/track/ghazal-promised-outro",
 		},
 	},

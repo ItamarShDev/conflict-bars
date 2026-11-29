@@ -90,7 +90,7 @@ export const solutionAspirationAnnotations: Record<
 		confidence: "medium",
 		evidenceBasis: "partial_lyrics",
 		evidence: "It's a readable map when you look for our names",
-		sourceUrl: "https://www.lyricdown.com/lyrics/47soul-machina-7280760",
+		sourceUrl: "https://www.songlyrics.com/47soul/machina-lyrics/",
 		rationale: {
 			en: "The image of recovering names on a map asserts belonging without specifying a political arrangement.",
 			he: "דימוי חיפוש השמות במפה מבטא שייכות בלי להגדיר הסדר מדיני.",
@@ -101,7 +101,7 @@ export const solutionAspirationAnnotations: Record<
 		confidence: "medium",
 		evidenceBasis: "partial_lyrics",
 		evidence: "Trim me up for war\nWon't die for a clean cut",
-		sourceUrl: "https://www.lyricdown.com/lyrics/47soul-locked-up-shop-7280523",
+		sourceUrl: "https://www.songlyrics.com/47soul/locked-up-shop-lyrics/",
 		rationale: {
 			en: "The juxtaposition of a wedding and wartime loss does not set out a political solution.",
 			he: "ההצבה של חתונה לצד אובדן במלחמה אינה מציעה פתרון מדיני.",
@@ -112,7 +112,7 @@ export const solutionAspirationAnnotations: Record<
 		confidence: "medium",
 		evidenceBasis: "partial_lyrics",
 		evidence: "على أمل اني الدار الاقيها",
-		sourceUrl: "https://www.lyricdown.com/lyrics/47soul-marked-safe-11981740",
+		sourceUrl: "https://www.songlyrics.com/47soul/marked-safe-lyrics/",
 		rationale: {
 			en: "The hope of finding home conveys longing, not a specified political settlement.",
 			he: "התקווה למצוא את הבית מבטאת געגוע, לא הסדר מדיני מוגדר.",
@@ -124,7 +124,7 @@ export const solutionAspirationAnnotations: Record<
 		evidenceBasis: "partial_lyrics",
 		evidence: "انت يالغزالة الشاردة",
 		sourceUrl:
-			"https://www.lyricdown.com/lyrics/47soul-ghazal-promised-outro-7278296",
+			"https://www.songlyrics.com/47soul/ghazal-promised-outro-lyrics/",
 		rationale: {
 			en: "The allegory of exile and hoped-for reunion does not prescribe a political settlement.",
 			he: "האלגוריה על גלות והכמיהה למפגש מחדש אינה מציעה הסדר מדיני.",
