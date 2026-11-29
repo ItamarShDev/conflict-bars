@@ -29,15 +29,15 @@ export const solutionAspirationAnnotations: Record<
 	SolutionAspirationAnnotation
 > = {
 	"big rigs::falasteen flow": {
-		category: "no_clear_resolution",
-		confidence: "medium",
-		evidenceBasis: "full_lyrics",
+		category: "insufficient_evidence",
+		confidence: "low",
+		evidenceBasis: "catalog_excerpt",
 		rationale: {
-			en: "The rap voices anger over the war and calls for freedom but gives no framework for a lasting settlement.",
-			he: "הראפ מבטא זעם על המלחמה וקורא לחירות, אך אינו מציע מתווה להסדר קבוע.",
+			en: "The recording is documented, but the lyrics could not be independently verified; no resolution category can be established.",
+			he: "ההקלטה מתועדת, אך מילות השיר לא אומתו באופן עצמאי; אי אפשר לקבוע קטגוריית פתרון.",
 		},
-		evidence: "the victory will be the children’s laughter",
-		sourceUrl: "https://www.lirikcinta.com/b/big-rigs/falasteen-flow-big-rigs/",
+		evidence: "",
+		sourceUrl: undefined,
 	},
 	"urthboy & moe omran::father": {
 		category: "no_clear_resolution",
@@ -71,7 +71,8 @@ export const solutionAspirationAnnotations: Record<
 			he: "המילים מוחות על שלילת זכויות ואובדן בתים בלי להציע הסדר מדיני.",
 		},
 		evidence: "مين هادم داري؟",
-		sourceUrl: "https://www.lyricdown.com/lyrics/maysa-daw-enough-6941968",
+		sourceUrl:
+			"https://lirik.web.id/m/maysa-daw/lirik-lagu-maysa-daw-enough/",
 	},
 	"47soul (٤٧ سول)::intro to shamstep": {
 		category: "no_clear_resolution",

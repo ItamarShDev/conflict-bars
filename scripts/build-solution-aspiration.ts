@@ -64,13 +64,13 @@ const MANUAL_REVIEW_OVERRIDES: Record<
 			"מילות האחדות מתייחסות לפילוג הפלסטיני הפנימי ולהגנה עצמית, לא לפתרון ישראלי-פלסטיני משותף.",
 	},
 	"big rigs::falasteen flow": {
-		category: "no_clear_resolution",
-		confidence: "medium",
+		category: "insufficient_evidence",
+		confidence: "low",
 		rationaleEn:
-			"The rap voices anger over the war and calls for freedom but gives no framework for a lasting settlement.",
+			"The recording is documented, but the lyrics could not be independently verified; no resolution category can be established.",
 		rationaleHe:
-			"הראפ מבטא זעם על המלחמה וקורא לחירות, אך אינו מציע מתווה להסדר קבוע.",
-		evidence: "the victory will be the children’s laughter",
+			"ההקלטה מתועדת, אך מילות השיר לא אומתו באופן עצמאי; אי אפשר לקבוע קטגוריית פתרון.",
+		evidence: "",
 	},
 	"urthboy & moe omran::father": {
 		category: "no_clear_resolution",
