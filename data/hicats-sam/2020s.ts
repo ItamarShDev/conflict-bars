@@ -4,7 +4,7 @@ export const hicatsSam2020s = [
 	{
 		name: "FEAR",
 		artist: "Hicats Sam",
-		published_date: "2026-07-19",
+		published_date: "2026-04-15",
 		language: "English",
 		political_leaning: "unknown",
 		lyric_sample: {
@@ -13,8 +13,8 @@ export const hicatsSam2020s = [
 			hebrew: "שלום, מלחמה, ידידה ותיקה שלי.",
 		},
 		context: {
-			en: "In this reinterpretation of NF’s recording, Gaza rapper Hicats Sam addresses war as a familiar visitor. He links that change to intrusive memories of the war in Gaza. The song describes the psychological aftermath, not a political program. His site dates the official music-film release to July 19; Bandcamp dates the audio listing to April 15.",
-			he: "בעיבוד הזה לשיר של NF, הראפר העזתי הייקאטס סאם פונה למלחמה כאל אורחת מוכרת. הוא קושר את השינוי לזיכרונות מהמלחמה בעזה שחוזרים בעל כורחו. השיר מתאר את ההשלכות הנפשיות של המלחמה, ולא מצע פוליטי. אתר האמן מציין שהקליפ יצא רשמית ב־19 ביולי; בבנדקאמפ מופיע 15 באפריל כתאריך יציאת האודיו.",
+			en: "In this reinterpretation of NF’s recording, Gaza rapper Hicats Sam addresses war as a familiar visitor. The artist’s release notes link the song to intrusive memories of the war in Gaza. The audio release shown here is dated by Bandcamp; the music film came out on July 19.",
+			he: "בעיבוד הזה לשיר של NF, הראפר העזתי הייקאטס סאם פונה למלחמה כאל אורחת מוכרת. בהערות האמן להוצאה הוא קושר את השיר לזיכרונות מהמלחמה בעזה שחוזרים בעל כורחו. התאריך כאן לקוח מהוצאת האודיו בבנדקאמפ; הקליפ יצא ב־19 ביולי.",
 			sources: [
 				{
 					url: "https://www.blocpopulaire.fr/m%C3%A9dia/hicats-sam-rappeur-palestinien-gaza-musique",
@@ -24,7 +24,7 @@ export const hicatsSam2020s = [
 			],
 		},
 		links: {
-			song_info: "https://www.hsrealmusic.com/",
+			song_info: "https://hsrealmusic.bandcamp.com/track/fear",
 			lyrics: "https://hsrealmusic.bandcamp.com/track/fear",
 		},
 	},
