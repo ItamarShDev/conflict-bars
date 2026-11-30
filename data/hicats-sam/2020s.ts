@@ -15,6 +15,13 @@ export const hicatsSam2020s = [
 		context: {
 			en: "In this reinterpretation of NF’s recording, Gaza rapper Hicats Sam addresses war as a familiar visitor. In his Bandcamp release notes he describes how memories of the war in Gaza return when everything goes quiet.",
 			he: "בעיבוד הזה לשיר של NF, הראפר העזתי הייקאטס סאם פונה למלחמה כאל אורחת מוכרת. בהערות ההוצאה בבנדקאמפ הוא מתאר איך הזיכרונות מהמלחמה בעזה חוזרים כשהכול משתתק.",
+			sources: [
+				{
+					url: "https://hsrealmusic.bandcamp.com/track/fear#:~:text=Coming%20from%20Gaza%20City",
+					en: "Hicats Sam: release notes about Gaza and wartime memories",
+					he: "הייקאטס סאם: הערות ההוצאה על עזה וזיכרונות המלחמה",
+				},
+			],
 		},
 		links: {
 			song_info: "https://hsrealmusic.bandcamp.com/track/fear",
