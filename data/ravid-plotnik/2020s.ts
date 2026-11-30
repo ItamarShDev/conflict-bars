@@ -22,8 +22,7 @@ export const ravidPlotnik2020s = [
 			],
 		},
 		links: {
-			lyrics:
-				"https://shironet.mako.co.il/artist?lang=1&prfid=17619&type=lyrics&wrkid=62421",
+			lyrics: "https://lyrks.com/lyrics/ravid-plotnik/galut-los-angeles",
 			song_info: "https://ravidplotnik.bandcamp.com/album/--7",
 		},
 	},

@@ -62,8 +62,7 @@ export const solutionAspirationAnnotations: Record<
 				he: "המילים שואלות מה מחיר הקשר למולדת, אך אינן מציעות הסדר מדיני.",
 			},
 			evidence: "מה מחיר האדמה? דם ומלחמה",
-			sourceUrl:
-				"https://shironet.mako.co.il/artist?lang=1&prfid=17619&type=lyrics&wrkid=62421",
+			sourceUrl: "https://lyrks.com/lyrics/ravid-plotnik/galut-los-angeles",
 		},
 	"wari & abhmada::naja (نجا / survived)": {
 		category: "no_clear_resolution",
