@@ -1,5 +1,33 @@
 export const ravidPlotnik2020s = [
 	{
+		name: "גלות לוס אנג'לס (Galut Los Angeles / Los Angeles Exile)",
+		artist: "Ravid Plotnik (רביד פלוטניק)",
+		language: "Hebrew",
+		published_date: "2025-01-10",
+		political_leaning: "unknown",
+		lyric_sample: {
+			original_language: "he",
+			hebrew: "מה מחיר האדמה? דם ומלחמה",
+			english_translation: "What is the price of the land? Blood and war.",
+		},
+		context: {
+			en: "The question about the price of land appears as the narrator considers not returning home from Los Angeles. Walla reads the song as a response to the war after October 7, linking the narrator’s attachment to Israel with his doubts about the cost of defending a home.",
+			he: "השאלה על מחיר האדמה עולה כשהדובר שוקל שלא לשוב הביתה מלוס אנג׳לס. וואלה קורא את השיר כתגובה למלחמה שאחרי 7 באוקטובר, ומקשר בין הזיקה של הדובר לישראל לספקות שלו לגבי מחיר ההגנה על הבית.",
+			sources: [
+				{
+					url: "https://www.walla.co.il/entertainment/music/3719436",
+					en: "Walla: review of the song in the context of the war",
+					he: "וואלה: ביקורת על השיר בהקשר של המלחמה",
+				},
+			],
+		},
+		links: {
+			lyrics:
+				"https://shironet.mako.co.il/artist?lang=1&prfid=17619&type=lyrics&wrkid=62421",
+			song_info: "https://ravidplotnik.bandcamp.com/album/--7",
+		},
+	},
+	{
 		name: "בחשכה (הכל זה גם וגם) (BeChashecha / In the Dark)",
 		artist: "Ravid Plotnik (רביד פלוטניק)",
 		language: "Hebrew",
