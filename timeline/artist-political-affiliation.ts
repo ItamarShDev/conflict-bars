@@ -6,6 +6,17 @@ export const artistPoliticalAffiliation: Record<
 		notes: string;
 	}
 > = {
+	"Free Radicals": {
+		era: "2020s",
+		affiliation: "Unknown",
+		notes: "Houston collective collaborating with Gaza rapper Prince Alfarra.",
+	},
+	HEARTBEAT: {
+		era: "2010s",
+		affiliation: "Unknown",
+		notes:
+			"Israeli–Palestinian youth music collective featuring rapper Moody Kablawi.",
+	},
 	"Big Rigs": {
 		era: "2020s",
 		affiliation: "Unknown",

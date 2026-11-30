@@ -28,6 +28,62 @@ export const solutionAspirationAnnotations: Record<
 	string,
 	SolutionAspirationAnnotation
 > = {
+	"free radicals::checkpoint / dompass / hajiz": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		rationale: {
+			en: "The verses criticize checkpoints and pass systems without specifying a political settlement.",
+			he: "בתי השיר מבקרים מחסומים ומשטרי אישורי מעבר, בלי להציע הסדר מדיני.",
+		},
+		evidence: "Checkpoint from here to Palestine",
+		sourceUrl:
+			"https://freeradicals.bandcamp.com/track/checkpoint-dompass-hajiz-feat-equality-jitsvinger-prince-alfarra-lindi-yeni-2",
+	},
+	"heartbeat::bukra fi mishmish": {
+		category: "peaceful_resolution",
+		confidence: "medium",
+		evidenceBasis: "full_lyrics",
+		rationale: {
+			en: "The verses envision people living together after walls come down, without proposing a political structure.",
+			he: "בתי השיר מדמיינים חיים משותפים לאחר נפילת החומות, בלי להציע מבנה מדיני.",
+		},
+		evidence: "We'll break down the walls",
+		sourceUrl: "https://heartbeatmusic.bandcamp.com/track/bukra-fi-mishmish",
+	},
+	"heartbeat::the wall": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		rationale: {
+			en: "The song objects to separation and fear but does not describe a settlement.",
+			he: "השיר מתנגד להפרדה ולפחד, אך אינו מתאר הסדר מדיני.",
+		},
+		evidence: "The wall is built to keep us apart.",
+		sourceUrl: "https://heartbeatmusic.bandcamp.com/track/the-wall",
+	},
+	"heartbeat::city rising": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		rationale: {
+			en: "The chorus favors a collective voice over gunfire, but the song does not propose a resolution to the conflict.",
+			he: "הפזמון מעדיף קול משותף על פני ירי, אך השיר אינו מציע פתרון לסכסוך.",
+		},
+		evidence: "a sound that is stronger than the gun",
+		sourceUrl: "https://heartbeatmusic.bandcamp.com/track/city-rising",
+	},
+	"shabjdeed (شبجديد)::seer sa3 (سير صاع)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		rationale: {
+			en: "The fictional narrator is stopped by a soldier; the lyrics do not set out a political settlement.",
+			he: "חייל עוצר את הדובר בסצנה הבדיונית; המילים אינן מתוות הסדר מדיני.",
+		},
+		evidence: "كل يوم نرجع متر ورا",
+		sourceUrl: "https://bltnm.bandcamp.com/track/seer-sa3",
+	},
 	"big rigs::falasteen flow": {
 		category: "insufficient_evidence",
 		confidence: "low",
@@ -71,8 +127,7 @@ export const solutionAspirationAnnotations: Record<
 			he: "המילים מוחות על שלילת זכויות ואובדן בתים בלי להציע הסדר מדיני.",
 		},
 		evidence: "مين هادم داري؟",
-		sourceUrl:
-			"https://lirik.web.id/m/maysa-daw/lirik-lagu-maysa-daw-enough/",
+		sourceUrl: "https://lirik.web.id/m/maysa-daw/lirik-lagu-maysa-daw-enough/",
 	},
 	"47soul (٤٧ سول)::intro to shamstep": {
 		category: "no_clear_resolution",

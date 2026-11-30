@@ -30,6 +30,50 @@ const MANUAL_REVIEW_OVERRIDES: Record<
 		evidence?: string;
 	}
 > = {
+	"free radicals::checkpoint / dompass / hajiz": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		rationaleEn:
+			"The verses criticize checkpoints and pass systems without specifying a political settlement.",
+		rationaleHe:
+			"בתי השיר מבקרים מחסומים ומשטרי אישורי מעבר, בלי להציע הסדר מדיני.",
+		evidence: "Checkpoint from here to Palestine",
+	},
+	"heartbeat::bukra fi mishmish": {
+		category: "peaceful_resolution",
+		confidence: "medium",
+		rationaleEn:
+			"The verses envision people living together after walls come down, without proposing a political structure.",
+		rationaleHe:
+			"בתי השיר מדמיינים חיים משותפים לאחר נפילת החומות, בלי להציע מבנה מדיני.",
+		evidence: "We'll break down the walls",
+	},
+	"heartbeat::the wall": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		rationaleEn:
+			"The song objects to separation and fear but does not describe a settlement.",
+		rationaleHe: "השיר מתנגד להפרדה ולפחד, אך אינו מתאר הסדר מדיני.",
+		evidence: "The wall is built to keep us apart.",
+	},
+	"heartbeat::city rising": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		rationaleEn:
+			"The chorus favors a collective voice over gunfire, but the song does not propose a resolution to the conflict.",
+		rationaleHe:
+			"הפזמון מעדיף קול משותף על פני ירי, אך השיר אינו מציע פתרון לסכסוך.",
+		evidence: "a sound that is stronger than the gun",
+	},
+	"shabjdeed (شبجديد)::seer sa3 (سير صاع)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		rationaleEn:
+			"The fictional narrator is stopped by a soldier; the lyrics do not set out a political settlement.",
+		rationaleHe:
+			"חייל עוצר את הדובר בסצנה הבדיונית; המילים אינן מתוות הסדר מדיני.",
+		evidence: "كل يوم نرجع متر ورا",
+	},
 	"haykal (هيكل)::innahu": {
 		category: "exclusive_or_opposed",
 		confidence: "high",
