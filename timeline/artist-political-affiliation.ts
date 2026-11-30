@@ -729,4 +729,19 @@ export const artistPoliticalAffiliation: Record<
 		affiliation: "Palestine solidarity collaboration",
 		notes: "Pan-Arab charity collaboration featuring Palestinian performers.",
 	},
+	"DANNY JIN": {
+		era: "2020s",
+		affiliation: "Palestinian diaspora hip-hop",
+		notes: "Japanese-Palestinian rapper.",
+	},
+	"Hicats Sam": {
+		era: "2020s",
+		affiliation: "Palestinian hip-hop / Gaza",
+		notes: "Gaza rapper and filmmaker Loai Miqdad.",
+	},
+	"Bashar Murad (بشار مراد)": {
+		era: "2020s",
+		affiliation: "Palestinian electronic pop / hip-hop collaboration",
+		notes: "Palestinian electronic pop artist and Tamer Nafar collaborator.",
+	},
 } as const;

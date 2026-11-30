@@ -30,6 +30,32 @@ const MANUAL_REVIEW_OVERRIDES: Record<
 		evidence?: string;
 	}
 > = {
+	"danny jin::bisan": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		rationaleEn:
+			"The verse connects diaspora and restricted movement without proposing a political settlement.",
+		rationaleHe: "הבית קושר בין עקירה להגבלות תנועה בלי להציע הסדר מדיני.",
+		evidence: "I ain't got no Visa",
+	},
+	"hicats sam::fear": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		rationaleEn:
+			"The Gaza reinterpretation personifies war and describes traumatic memories without proposing a political resolution.",
+		rationaleHe:
+			"העיבוד מעזה מאניש את המלחמה ומתאר זיכרונות טראומטיים בלי להציע פתרון מדיני.",
+		evidence: "Hello War, my old friend",
+	},
+	"bashar murad (بشار مراد)::itsahell!": {
+		category: "peaceful_resolution",
+		confidence: "high",
+		rationaleEn:
+			"The spoken passage imagines equal freedom across religious and other identities without prescribing borders or a state arrangement.",
+		rationaleHe:
+			"בקטע המדובר מתוארת חירות שווה לבעלי זהויות שונות, ללא קביעת גבולות או מבנה מדיני.",
+		evidence: "I dream of a place where we are all free",
+	},
 	"haykal (هيكل)::innahu": {
 		category: "exclusive_or_opposed",
 		confidence: "high",

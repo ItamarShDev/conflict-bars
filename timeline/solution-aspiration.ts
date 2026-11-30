@@ -28,6 +28,39 @@ export const solutionAspirationAnnotations: Record<
 	string,
 	SolutionAspirationAnnotation
 > = {
+	"danny jin::bisan": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		rationale: {
+			en: "The verse connects diaspora and restricted movement without proposing a political settlement.",
+			he: "הבית קושר בין עקירה להגבלות תנועה בלי להציע הסדר מדיני.",
+		},
+		evidence: "I ain't got no Visa",
+		sourceUrl: "https://petitlyrics.com/lyrics/4137509",
+	},
+	"hicats sam::fear": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		rationale: {
+			en: "The Gaza reinterpretation personifies war and describes traumatic memories without proposing a political resolution.",
+			he: "העיבוד מעזה מאניש את המלחמה ומתאר זיכרונות טראומטיים בלי להציע פתרון מדיני.",
+		},
+		evidence: "Hello War, my old friend",
+		sourceUrl: "https://hsrealmusic.bandcamp.com/track/fear",
+	},
+	"bashar murad (بشار مراد)::itsahell!": {
+		category: "peaceful_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		rationale: {
+			en: "The spoken passage imagines equal freedom across religious and other identities without prescribing borders or a state arrangement.",
+			he: "בקטע המדובר מתוארת חירות שווה לבעלי זהויות שונות, ללא קביעת גבולות או מבנה מדיני.",
+		},
+		evidence: "I dream of a place where we are all free",
+		sourceUrl: "https://basharmurad.bandcamp.com/track/itsahell-single",
+	},
 	"big rigs::falasteen flow": {
 		category: "insufficient_evidence",
 		confidence: "low",
@@ -71,8 +104,7 @@ export const solutionAspirationAnnotations: Record<
 			he: "המילים מוחות על שלילת זכויות ואובדן בתים בלי להציע הסדר מדיני.",
 		},
 		evidence: "مين هادم داري؟",
-		sourceUrl:
-			"https://lirik.web.id/m/maysa-daw/lirik-lagu-maysa-daw-enough/",
+		sourceUrl: "https://lirik.web.id/m/maysa-daw/lirik-lagu-maysa-daw-enough/",
 	},
 	"47soul (٤٧ سول)::intro to shamstep": {
 		category: "no_clear_resolution",
