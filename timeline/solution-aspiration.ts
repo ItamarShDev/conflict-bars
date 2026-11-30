@@ -48,7 +48,8 @@ export const solutionAspirationAnnotations: Record<
 			he: "העיבוד מעזה מאניש את המלחמה ומתאר זיכרונות טראומטיים בלי להציע פתרון מדיני.",
 		},
 		evidence: "Hello War, my old friend",
-		sourceUrl: "https://hsrealmusic.bandcamp.com/track/fear",
+		sourceUrl:
+			"https://hsrealmusic.bandcamp.com/track/fear#:~:text=Hello%20War%2C%20my%20old%20friend",
 	},
 	"bashar murad (بشار مراد)::itsahell!": {
 		category: "peaceful_resolution",
