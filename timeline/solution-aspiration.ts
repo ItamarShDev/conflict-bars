@@ -29,14 +29,14 @@ export const solutionAspirationAnnotations: Record<
 	SolutionAspirationAnnotation
 > = {
 	"free radicals::checkpoint / dompass / hajiz": {
-		category: "no_clear_resolution",
-		confidence: "high",
+		category: "exclusive_or_opposed",
+		confidence: "medium",
 		evidenceBasis: "full_lyrics",
 		rationale: {
-			en: "The verses criticize checkpoints and pass systems without specifying a political settlement.",
-			he: "בתי השיר מבקרים מחסומים ומשטרי אישורי מעבר, בלי להציע הסדר מדיני.",
+			en: "Prince Alfarra rejects peace under the conditions he describes and tells those he addresses not to expect to remain there forever.",
+			he: "פרינס אלפארה דוחה שלום בתנאים שהוא מתאר ואומר למי שאליהם הוא פונה שלא יצפו להישאר שם לנצח.",
 		},
-		evidence: "Checkpoint from here to Palestine",
+		evidence: "wish peace or surrender to its tyranny?",
 		sourceUrl:
 			"https://freeradicals.bandcamp.com/track/checkpoint-dompass-hajiz-feat-equality-jitsvinger-prince-alfarra-lindi-yeni-2",
 	},

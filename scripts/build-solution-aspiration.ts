@@ -31,13 +31,13 @@ const MANUAL_REVIEW_OVERRIDES: Record<
 	}
 > = {
 	"free radicals::checkpoint / dompass / hajiz": {
-		category: "no_clear_resolution",
-		confidence: "high",
+		category: "exclusive_or_opposed",
+		confidence: "medium",
 		rationaleEn:
-			"The verses criticize checkpoints and pass systems without specifying a political settlement.",
+			"Prince Alfarra rejects peace under the conditions he describes and tells those he addresses not to expect to remain there forever.",
 		rationaleHe:
-			"בתי השיר מבקרים מחסומים ומשטרי אישורי מעבר, בלי להציע הסדר מדיני.",
-		evidence: "Checkpoint from here to Palestine",
+			"פרינס אלפארה דוחה שלום בתנאים שהוא מתאר ואומר למי שאליהם הוא פונה שלא יצפו להישאר שם לנצח.",
+		evidence: "wish peace or surrender to its tyranny?",
 	},
 	"heartbeat::bukra fi mishmish": {
 		category: "peaceful_resolution",
