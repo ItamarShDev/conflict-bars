@@ -27,7 +27,8 @@ export const wariAbhmada2020s = [
 		},
 		links: {
 			lyrics: "https://manjam.bandcamp.com/track/naja",
-			song_info: "https://manjam.bandcamp.com/track/naja",
+			song_info:
+				"https://scenenoise.com/Features/Manjam-Records-Rebuilds-Outside-Gaza-With-Its-New-Cairo-Made-Project",
 		},
 	},
 ] satisfies FileSongList;
