@@ -67,11 +67,12 @@ export const solutionAspirationAnnotations: Record<
 		confidence: "low",
 		evidenceBasis: "catalog_excerpt",
 		rationale: {
-			en: "The recording is documented, but the lyrics could not be independently verified; no resolution category can be established.",
-			he: "ההקלטה מתועדת, אך מילות השיר לא אומתו באופן עצמאי; אי אפשר לקבוע קטגוריית פתרון.",
+			en: "The verified excerpt imagines children laughing; it does not describe a political settlement.",
+			he: "הקטע שאומת מדמיין ילדים צוחקים, אך אינו מתאר הסדר מדיני.",
 		},
-		evidence: "",
-		sourceUrl: undefined,
+		evidence: "The victory will be the children's laughter.",
+		sourceUrl:
+			"https://www.youtube.com/watch?v=-oxIWghgaaQ&lc=UgwFWm30P0aPl8iWtNN4AaABAg",
 	},
 	"urthboy & moe omran::father": {
 		category: "no_clear_resolution",
@@ -105,7 +106,7 @@ export const solutionAspirationAnnotations: Record<
 			he: "המילים מוחות על שלילת זכויות ואובדן בתים בלי להציע הסדר מדיני.",
 		},
 		evidence: "مين هادم داري؟",
-		sourceUrl: "https://lirik.web.id/m/maysa-daw/lirik-lagu-maysa-daw-enough/",
+		sourceUrl: "https://madrasafree.com/bikafi/",
 	},
 	"47soul (٤٧ سول)::intro to shamstep": {
 		category: "no_clear_resolution",
