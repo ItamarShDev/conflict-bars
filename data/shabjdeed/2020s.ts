@@ -34,7 +34,7 @@ export const shabjdeed2020s = [
 	{
 		name: "SLV (سلڤ)",
 		artist: "Shabjdeed (شبجديد)",
-		collaborators: ["SMOKAHOLIC"],
+		collaborators: ["Smokaholic"],
 		language: "Arabic",
 		published_date: "2026-08-01",
 		political_leaning: "unknown",
