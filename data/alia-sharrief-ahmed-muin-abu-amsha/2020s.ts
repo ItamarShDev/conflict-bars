@@ -3,7 +3,7 @@ export const aliaSharriefAhmedMuinAbuAmsha2020s = [
 		name: "Drone Song (Drones)",
 		artist: "Alia Sharrief, Ahmed Muin Abu Amsha & Gaza Birds Singing",
 		language: "Arabic/English",
-		published_date: "2025-09-17",
+		published_date: "2025-09-16",
 		political_leaning: "unknown",
 		lyric_sample: {
 			original_language: "en",
@@ -23,7 +23,7 @@ export const aliaSharriefAhmedMuinAbuAmsha2020s = [
 		},
 		links: {
 			lyrics: "https://www.youtube.com/watch?v=tU5l5GOtTWQ",
-			song_info: "https://www.youtube.com/watch?v=tU5l5GOtTWQ",
+			song_info: "https://music.apple.com/us/song/1839828166",
 		},
 	},
 ];
