@@ -108,6 +108,109 @@ export const solutionAspirationAnnotations: Record<
 		evidence: "مين هادم داري؟",
 		sourceUrl: "https://madrasafree.com/bikafi/",
 	},
+	"47soul (٤٧ سول)::gamar": {
+		category: "no_clear_resolution",
+		confidence: "medium",
+		evidenceBasis: "full_lyrics",
+		evidence: "بسرعه صدمت انا بمشروع استيطاني",
+		sourceUrl: "https://madrasafree.com/gamar/",
+		rationale: {
+			en: "The settlement allegory criticizes displacement without proposing a political settlement.",
+			he: "האלגוריה על ההתנחלות מותחת ביקורת על עקירה בלי להציע הסדר מדיני.",
+		},
+	},
+	"47soul (٤٧ سول)::machina": {
+		category: "no_clear_resolution",
+		confidence: "medium",
+		evidenceBasis: "partial_lyrics",
+		evidence: "It's a readable map when you look for our names",
+		sourceUrl: "https://www.songlyrics.com/47soul/machina-lyrics/",
+		rationale: {
+			en: "The image of recovering names on a map asserts belonging without specifying a political arrangement.",
+			he: "דימוי חיפוש השמות במפה מבטא שייכות בלי להגדיר הסדר מדיני.",
+		},
+	},
+	"47soul (٤٧ سول)::locked up shop": {
+		category: "no_clear_resolution",
+		confidence: "medium",
+		evidenceBasis: "partial_lyrics",
+		evidence: "Trim me up for war\nWon't die for a clean cut",
+		sourceUrl: "https://www.songlyrics.com/47soul/locked-up-shop-lyrics/",
+		rationale: {
+			en: "The juxtaposition of a wedding and wartime loss does not set out a political solution.",
+			he: "ההצבה של חתונה לצד אובדן במלחמה אינה מציעה פתרון מדיני.",
+		},
+	},
+	"47soul (٤٧ سول)::marked safe": {
+		category: "no_clear_resolution",
+		confidence: "medium",
+		evidenceBasis: "partial_lyrics",
+		evidence: "على أمل اني الدار الاقيها",
+		sourceUrl: "https://www.songlyrics.com/47soul/marked-safe-lyrics/",
+		rationale: {
+			en: "The hope of finding home conveys longing, not a specified political settlement.",
+			he: "התקווה למצוא את הבית מבטאת געגוע, לא הסדר מדיני מוגדר.",
+		},
+	},
+	"47soul (٤٧ سول)::ghazal (promised outro)": {
+		category: "no_clear_resolution",
+		confidence: "medium",
+		evidenceBasis: "partial_lyrics",
+		evidence: "انت يالغزالة الشاردة",
+		sourceUrl:
+			"https://www.songlyrics.com/47soul/ghazal-promised-outro-lyrics/",
+		rationale: {
+			en: "The allegory of exile and hoped-for reunion does not prescribe a political settlement.",
+			he: "האלגוריה על גלות והכמיהה למפגש מחדש אינה מציעה הסדר מדיני.",
+		},
+	},
+	"quami (קוואמי)::תה (te / tea time)": {
+		category: "peaceful_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "יהודי קם ערבי וערבי קם יהודי",
+		sourceUrl: "https://lyrks.com/lyrics/quami/te",
+		rationale: {
+			en: "The verse imagines Jews and Arabs trading places and living without racism, without proposing a political arrangement.",
+			he: "הבית מדמיין יהודים וערבים מתחלפים בזהותם וחיים בלי גזענות, בלי להציע הסדר מדיני.",
+		},
+	},
+	"tamer nafar (תאמר נפאר)::راجع عالبيت (raje‘ aal beit / i’m returning home)":
+		{
+			category: "no_clear_resolution",
+			confidence: "high",
+			evidenceBasis: "full_lyrics",
+			evidence: "شعب بحالو انطرد من الارض",
+			sourceUrl: "https://www.zochrot.org/videos/view/56563/ar",
+			rationale: {
+				en: "The song affirms refugee return without naming a governing arrangement or rejecting coexistence.",
+				he: "השיר מצדד בשיבת פליטים בלי להציג מבנה משטרי או לשלול דו־קיום.",
+			},
+		},
+	"tuna (טונה)::תחת אש (tachat esh / under fire)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: 'ואזעקות התחילו אין לנו ממ"ד',
+		sourceUrl:
+			"https://www.tab4u.com/lyrics/songs/77105_%D7%98%D7%95%D7%A0%D7%94_-_%D7%AA%D7%97%D7%AA_%D7%90%D7%A9.html",
+		rationale: {
+			en: "The narrator describes fear and intimacy under sirens without suggesting a political solution.",
+			he: "הדובר מתאר פחד ואינטימיות בצל האזעקות בלי להציע פתרון מדיני.",
+		},
+	},
+	"47soul (٤٧ سول)::mo light (رفّ الطّير)": {
+		category: "no_clear_resolution",
+		confidence: "medium",
+		evidenceBasis: "full_lyrics",
+		evidence: "This is really from the Nazareth",
+		sourceUrl:
+			"https://www.songtexte.com/songtext/47soul/mo-light-g638a52e7.html",
+		rationale: {
+			en: "The verses connect displacement with class and profit without endorsing a political settlement.",
+			he: "הבתים קושרים עקירה למעמד ולרווח כלכלי בלי לצדד בהסדר מדיני.",
+		},
+	},
 	"47soul (٤٧ سول)::intro to shamstep": {
 		category: "no_clear_resolution",
 		confidence: "high",
@@ -3734,6 +3837,53 @@ export const solutionAspirationAnnotations: Record<
 		rationale: {
 			en: "The lyrics address loss and displacement in Gaza without proposing a political settlement.",
 			he: "המילים עוסקות באובדן ובעקירה בעזה, בלי להציע הסדר מדיני.",
+		},
+	},
+	"daboor (دابور)::dolab (دولاب)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "ع سطوح في نص سلوان",
+		sourceUrl:
+			"https://lyrics.lol/artist/2709049-Daboor-%D8%B6%D8%A8%D9%88%D8%B1/lyrics/6755114-Dolab-%D8%AF%D9%88%D9%84%D8%A7%D8%A8",
+		rationale: {
+			en: "The lyrics mention Silwan and Mohammed Deif without proposing a settlement.",
+			he: "השיר מזכיר את סילוואן ואת מוחמד דף, אך אינו מציע הסדר לסכסוך.",
+		},
+	},
+	"lior ben-hur::there is another way": {
+		category: "peaceful_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "عالم واحد بلا حدود و العدل يسود",
+		sourceUrl:
+			"https://liorbenhur.bandcamp.com/track/there-is-another-way-feat-saz",
+		rationale: {
+			en: "The song calls for peace and justice without proposing a two-state arrangement.",
+			he: "השיר קורא לחיים בשלום ובצדק, אך אינו מציע חלוקה לשתי מדינות.",
+		},
+	},
+	"fawzi (فوزي)::ma6a6 (مطاط)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "مواليد الانتفاضة منع تجوال",
+		sourceUrl: "https://www.songlyrics.com/fawzi/ma6a6-lyrics/",
+		rationale: {
+			en: "The references to the Intifada and curfew describe lived conditions, not a settlement.",
+			he: "האזכור של האינתיפאדה והעוצר מתאר חוויית חיים, ולא מציע הסדר מדיני.",
+		},
+	},
+	"fawzi (فوزي)::jiftlek (جفتلك)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "في خيالي اطير",
+		sourceUrl:
+			"https://azlyrics.biz/other/%d9%81%d9%88%d8%b2%d9%8a-julmud-lyrics/%d9%81%d9%88%d8%b2%d9%8a-julmud-jiftlek-fawzi-pse-lyrics/",
+		rationale: {
+			en: "The contrast between a checkpoint crossing and imagined freedom does not amount to a settlement proposal.",
+			he: "הניגוד בין המעבר במחסום לחופש שבדמיון אינו הופך להצעה להסדר מדיני.",
 		},
 	},
 	"hatikva 6 (התקווה 6)::ויהי אור (vayehi or / let there be light)": {
