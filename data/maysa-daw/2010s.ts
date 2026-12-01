@@ -59,9 +59,9 @@ export const maysaDaw2010s = [
 			],
 		},
 		links: {
-			song_info: "https://music.apple.com/us/album/between-city-walls/1441103405",
-			lyrics:
-				"https://lirik.web.id/m/maysa-daw/lirik-lagu-maysa-daw-enough/",
+			song_info:
+				"https://music.apple.com/us/album/between-city-walls/1441103405",
+			lyrics: "https://madrasafree.com/bikafi/",
 		},
 	},
 ] satisfies FileSongList;
