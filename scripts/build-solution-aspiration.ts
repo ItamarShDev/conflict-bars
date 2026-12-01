@@ -28,6 +28,7 @@ const MANUAL_REVIEW_OVERRIDES: Record<
 		rationaleEn: string;
 		rationaleHe: string;
 		evidence?: string;
+		evidenceBasis?: EvidenceBasis;
 	}
 > = {
 	"aner (ענר)::יונה (yona / dove)": {
@@ -68,6 +69,7 @@ const MANUAL_REVIEW_OVERRIDES: Record<
 	"roy kornblum (רוי קורנבלום)::hey jew": {
 		category: "no_clear_resolution",
 		confidence: "high",
+		evidenceBasis: "full_lyrics",
 		rationaleEn:
 			"The verse makes a historical claim and calls for openly expressing Jewish identity, but proposes no settlement or future borders.",
 		rationaleHe:
@@ -78,6 +80,7 @@ const MANUAL_REVIEW_OVERRIDES: Record<
 		{
 			category: "no_clear_resolution",
 			confidence: "medium",
+			evidenceBasis: "full_lyrics",
 			rationaleEn:
 				"This rendition calls for solidarity and change without spelling out a conflict settlement.",
 			rationaleHe: "הגרסה קוראת לסולידריות ולשינוי בלי לפרט הסדר לסכסוך.",
@@ -1042,7 +1045,7 @@ async function main() {
 		return {
 			...reviewed,
 			evidence: reviewed.evidence.slice(0, 110),
-			basis: input.basis,
+			basis: reviewed.evidenceBasis ?? input.basis,
 			sourceUrl: input.song.links?.lyrics,
 		};
 	});
