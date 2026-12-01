@@ -23,8 +23,7 @@ export const noamTsuriely2020s = [
 			],
 		},
 		links: {
-			lyrics:
-				"https://shironet.mako.co.il/artist?lang=1&prfid=22957&type=lyrics&wrkid=67356",
+			lyrics: "https://www.youtube.com/watch?v=VPygPoaPgz0",
 			song_info:
 				"https://music.apple.com/il/song/%D7%9E%D7%99-%D7%90%D7%AA%D7%94/6804688176",
 		},

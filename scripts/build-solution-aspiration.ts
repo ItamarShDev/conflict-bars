@@ -177,6 +177,7 @@ const MANUAL_REVIEW_OVERRIDES: Record<
 	"noam tsuriely (נועם צוריאלי)::מי אתה (mi ata / who are you?)": {
 		category: "no_clear_resolution",
 		confidence: "high",
+		basis: "full_lyrics",
 		rationaleEn:
 			"The lyrics describe the personal cost of returning from war, not a political settlement.",
 		rationaleHe:
