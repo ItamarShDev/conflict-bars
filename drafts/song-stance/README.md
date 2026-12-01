@@ -13,6 +13,21 @@ node drafts/song-stance/server.mjs
 Open `http://localhost:4173`. Set `PORT` to override the port. Use
 `?lang=he&song=tofan` to open a particular example in Hebrew.
 
+If the environment already sets `PORT`, explicitly run
+`PORT=4173 node drafts/song-stance/server.mjs` in Bash.
+
+## Portable offline copy
+
+```sh
+node drafts/song-stance/build-standalone.mjs
+```
+
+Open the generated `drafts/song-stance/.cache/song-stance-standalone.html` directly in
+Chrome, Edge, Safari or Firefox, with no server or network required. It bundles
+the same data, styles and interactions into one file, omitting the optional
+online fonts. Source links still require internet. Rebuild after editing any
+draft source. The generated copy is gitignored and can be shared as a file.
+
 The six curated examples cover a peace appeal, hawkish framing, conflicting
 quoted slogans, Palestinian/Gaza themes outside the Israeli axis, and a
 cross-scene collective. Two Hadag Nahash tracks deliberately receive different

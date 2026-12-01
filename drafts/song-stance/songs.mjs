@@ -167,7 +167,8 @@ export const songs = [
 			he: "הנושא נתמך בקטע, אך העמדה לגבי הסדר מדיני נותרת לא ברורה. גאוגרפיה ועוצמת הראיות הן שדות נפרדים.",
 		},
 		lyrics: "https://soundcloud.com/tarek-vf/l582bg6bvgkk",
-		sceneSource: "https://iremam-base.cnrs.fr/gaza_rap/",
+		sceneSource:
+			"https://iremam-base.cnrs.fr/gaza_rap/gaza_rap16.htm#fire_music",
 		catalog: "data/tarek-faifty/2010s.ts",
 	},
 	{

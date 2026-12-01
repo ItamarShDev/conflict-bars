@@ -61,7 +61,7 @@ const copy = {
 		recording: "Recording / release ↗",
 		sceneSource: "Scene source ↗",
 		sourceNote:
-			"Excerpts and dates come from existing catalog records. The proposed readings have not changed the live archive.",
+			"Excerpts and dates come from existing catalog records. The proposed readings have not changed the live archive. Source sites may restrict access; links require internet.",
 		sourceRecord: "Catalog record ↗",
 		noRecording: "",
 		compare: "Compare the two models",
@@ -157,7 +157,7 @@ const copy = {
 		recording: "הקלטה / הוצאה ↖",
 		sceneSource: "מקור הסצנה ↖",
 		sourceNote:
-			"הקטעים והתאריכים מגיעים מרשומות קיימות בקטלוג. הקריאות המוצעות אינן משנות את הארכיון החי.",
+			"הקטעים והתאריכים מגיעים מרשומות קיימות בקטלוג. הקריאות המוצעות אינן משנות את הארכיון החי. אתרי המקור עשויים להגביל גישה; הקישורים מצריכים אינטרנט.",
 		sourceRecord: "הרשומה בקטלוג ↖",
 		noRecording: "",
 		compare: "השוואה בין שני המודלים",
