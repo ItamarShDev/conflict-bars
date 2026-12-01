@@ -23,6 +23,44 @@ const REQUEST_DELAY_MS = 150;
 const REVIEWED_ANNOTATIONS: Partial<
 	Record<string, Omit<Classification, "id" | "key"> & { basis: EvidenceBasis }>
 > = {
+	"shabjdeed (شبجديد)::tab hal (طب هل / so, is it?)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "في طوابير على الدور نتصفّت",
+		rationaleEn:
+			"The song questions Oslo's promises and depicts checkpoint queues without offering an alternative settlement.",
+		rationaleHe:
+			"השיר מפקפק בהבטחות של אוסלו ומתאר תורים במחסום, בלי להציע הסדר חלופי.",
+	},
+	"shiroto (שירוטו)::נמוך (namuch / low)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "ודייגים בעזה, עם סירות קשורות למזח",
+		rationaleEn:
+			"Criticism of occupation and restricted fishing does not specify a political settlement.",
+		rationaleHe: "הביקורת על הכיבוש והגבלות הדיג אינה כוללת הצעה להסדר מדיני.",
+	},
+	"shabjdeed (شبجديد)::jaw ard (جو أرض)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "في القيود والأغلال ومتاريس الجبال",
+		rationaleEn:
+			"The song expresses defiance against military forces without endorsing or ruling out a political settlement.",
+		rationaleHe:
+			"השיר מבטא התרסה כלפי כוחות צבאיים בלי לתמוך בהסדר מדיני או לשלול אותו.",
+	},
+	"shabjdeed (شبجديد)::slv (سلڤ)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "عشان تعرف بس قديش بحب بلادي",
+		rationaleEn:
+			"The song disputes cultural representation, not the terms of a political settlement.",
+		rationaleHe: "השיר עוסק במחלוקת על ייצוג תרבותי ולא בתנאי הסדר מדיני.",
+	},
 	"daboor (دابور)::daboor (ضبور)": {
 		category: "no_clear_resolution",
 		confidence: "high",

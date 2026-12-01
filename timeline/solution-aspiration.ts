@@ -28,6 +28,53 @@ export const solutionAspirationAnnotations: Record<
 	string,
 	SolutionAspirationAnnotation
 > = {
+	"shabjdeed (شبجديد)::tab hal (طب هل / so, is it?)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "في طوابير على الدور نتصفّت",
+		sourceUrl:
+			"https://www.lirikcinta.com/s/shabjdeed-%d8%b4%d8%a8-%d8%ac%d8%af%d9%8a%d8%af/tab-hal-%d8%b7%d8%a8-%d9%87%d9%84-shabjdeed-%d8%b4%d8%a8-%d8%ac%d8%af%d9%8a%d8%af/",
+		rationale: {
+			en: "The song questions Oslo's promises and depicts checkpoint queues without offering an alternative settlement.",
+			he: "השיר מפקפק בהבטחות של אוסלו ומתאר תורים במחסום, בלי להציע הסדר חלופי.",
+		},
+	},
+	"shiroto (שירוטו)::נמוך (namuch / low)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "ודייגים בעזה, עם סירות קשורות למזח",
+		sourceUrl:
+			"https://www.lirikcinta.com/s/shiroto-%d7%a9%d7%99%d7%a8%d7%95%d7%98%d7%95/namuch-%d7%a0%d7%9e%d7%95%d7%9a-shiroto-%d7%a9%d7%99%d7%a8%d7%95%d7%98%d7%95/",
+		rationale: {
+			en: "Criticism of occupation and restricted fishing does not specify a political settlement.",
+			he: "הביקורת על הכיבוש והגבלות הדיג אינה כוללת הצעה להסדר מדיני.",
+		},
+	},
+	"shabjdeed (شبجديد)::jaw ard (جو أرض)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "في القيود والأغلال ومتاريس الجبال",
+		sourceUrl: "https://songsear.ch/song/Shabjdeed-shb-jdyd/Jaw-Ard/5827642",
+		rationale: {
+			en: "The song expresses defiance against military forces without endorsing or ruling out a political settlement.",
+			he: "השיר מבטא התרסה כלפי כוחות צבאיים בלי לתמוך בהסדר מדיני או לשלול אותו.",
+		},
+	},
+	"shabjdeed (شبجديد)::slv (سلڤ)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "عشان تعرف بس قديش بحب بلادي",
+		sourceUrl:
+			"https://paroles2chansons.lemonde.fr/paroles-shabjdeed/paroles-slv.html",
+		rationale: {
+			en: "The song disputes cultural representation, not the terms of a political settlement.",
+			he: "השיר עוסק במחלוקת על ייצוג תרבותי ולא בתנאי הסדר מדיני.",
+		},
+	},
 	"aner (ענר)::יונה (yona / dove)": {
 		category: "peaceful_resolution",
 		confidence: "high",

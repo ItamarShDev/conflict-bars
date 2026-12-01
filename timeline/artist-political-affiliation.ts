@@ -6,6 +6,11 @@ export const artistPoliticalAffiliation: Record<
 		notes: string;
 	}
 > = {
+	"Shiroto (שירוטו)": {
+		era: "2020s",
+		affiliation: "Unknown",
+		notes: "Jerusalem hip-hop producer; no artist-level affiliation assigned.",
+	},
 	"Aner (ענר)": {
 		era: "2020s",
 		affiliation: "Unknown",
