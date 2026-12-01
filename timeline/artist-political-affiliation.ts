@@ -6,20 +6,15 @@ export const artistPoliticalAffiliation: Record<
 		notes: string;
 	}
 > = {
-	"Fawzi & Al Nather": {
-		era: "2020s",
+	Invincible: {
+		era: "2000s–present",
 		affiliation: "Unknown",
-		notes: "Palestinian rapper and producer collaborating through BLTNM.",
+		notes: "Detroit rapper who spent their early childhood in Israel.",
 	},
-	WARI: {
-		era: "2020s",
+	"Yair Elitzur (יאיר אלייצור)": {
+		era: "2010s–present",
 		affiliation: "Unknown",
-		notes: "Palestinian rapper from Gaza, also known as Wa3ri.",
-	},
-	"WARI & Abhmada": {
-		era: "2020s",
-		affiliation: "Unknown",
-		notes: "Palestinian collaborators on Gaza's Manjam Records.",
+		notes: "Israeli rapper and songwriter.",
 	},
 	"Big Rigs": {
 		era: "2020s",
@@ -743,5 +738,20 @@ export const artistPoliticalAffiliation: Record<
 		era: "2020s",
 		affiliation: "Palestine solidarity collaboration",
 		notes: "Pan-Arab charity collaboration featuring Palestinian performers.",
+	},
+	"Fawzi & Al Nather": {
+		era: "2020s",
+		affiliation: "Unknown",
+		notes: "Palestinian rapper and producer collaborating through BLTNM.",
+	},
+	WARI: {
+		era: "2020s",
+		affiliation: "Unknown",
+		notes: "Palestinian rapper from Gaza, also known as Wa3ri.",
+	},
+	"WARI & Abhmada": {
+		era: "2020s",
+		affiliation: "Unknown",
+		notes: "Palestinian collaborators on Gaza's Manjam Records.",
 	},
 } as const;
