@@ -7,8 +7,8 @@ export const aliaSharriefAhmedMuinAbuAmsha2020s = [
 		political_leaning: "unknown",
 		lyric_sample: {
 			original_language: "en",
-			english_translation: "A drone? A missile?",
-			hebrew: "רחפן? טיל?",
+			english_translation: "What's that flying in the air? A drone?",
+			hebrew: "מה זה שעף באוויר? רחפן?",
 		},
 		context: {
 			en: "The rap answers the question about what is flying overhead with the image of drones and missiles as a nightmare. The Hindu reports that the Gaza teacher and his students first sang over the sound of Israeli military drones; this version pairs their chorus with Sharrief's verses.",
@@ -22,7 +22,8 @@ export const aliaSharriefAhmedMuinAbuAmsha2020s = [
 			],
 		},
 		links: {
-			lyrics: "https://www.youtube.com/watch?v=tU5l5GOtTWQ",
+			lyrics:
+				"https://lirik.web.id/a/alia-sharrief/lirik-lagu-alia-sharrief-drone-song-drones/",
 			song_info: "https://music.apple.com/us/song/1839828166",
 		},
 	},

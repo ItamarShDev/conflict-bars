@@ -84,7 +84,7 @@ const MANUAL_REVIEW_OVERRIDES: Record<
 			rationaleEn:
 				"This rendition calls for solidarity and change without spelling out a conflict settlement.",
 			rationaleHe: "הגרסה קוראת לסולידריות ולשינוי בלי לפרט הסדר לסכסוך.",
-			evidence: "A drone? A missile?",
+			evidence: "What's that flying in the air? A drone?",
 		},
 	"regev baruch (רגב ברוך)::שואת עזה (sho'at aza / the gaza holocaust)": {
 		category: "no_clear_resolution",

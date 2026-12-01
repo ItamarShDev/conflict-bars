@@ -97,8 +97,9 @@ export const solutionAspirationAnnotations: Record<
 				en: "This rendition calls for solidarity and change without spelling out a conflict settlement.",
 				he: "הגרסה קוראת לסולידריות ולשינוי בלי לפרט הסדר לסכסוך.",
 			},
-			evidence: "A drone? A missile?",
-			sourceUrl: "https://www.youtube.com/watch?v=tU5l5GOtTWQ",
+			evidence: "What's that flying in the air? A drone?",
+			sourceUrl:
+				"https://lirik.web.id/a/alia-sharrief/lirik-lagu-alia-sharrief-drone-song-drones/",
 		},
 	"regev baruch (רגב ברוך)::שואת עזה (sho'at aza / the gaza holocaust)": {
 		category: "no_clear_resolution",
