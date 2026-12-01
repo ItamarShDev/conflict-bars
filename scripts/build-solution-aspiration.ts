@@ -20,6 +20,99 @@ const BATCH_SIZE = 6;
 const MAX_LYRICS_CHARS = 12_000;
 const REQUEST_DELAY_MS = 150;
 
+const REVIEWED_ANNOTATIONS: Partial<
+	Record<string, Omit<Classification, "id" | "key"> & { basis: EvidenceBasis }>
+> = {
+	"tamer nafar (תאמר נפאר)::bab al shams (باب الشمس / gate of the sun)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "طلعنا في باصات تنحضر زفافهم",
+		rationaleEn:
+			"The fictional wedding dramatizes a protest against settlement expansion, without proposing a political settlement.",
+		rationaleHe:
+			"החתונה הבדיונית ממחישה מחאה נגד הרחבת התנחלויות, בלי להציע הסדר מדיני.",
+	},
+	"tamer nafar (תאמר נפאר)::korsi (كرسي / chair)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "ممنوع يسوقو بلا بالغ بس مسموح يطخو ولادنا",
+		rationaleEn:
+			"The call to break cycles of revenge does not propose a political settlement.",
+		rationaleHe: "הקריאה לשבירת מעגל הנקמה אינה הצעה להסדר מדיני.",
+	},
+	"dam (דאם)::jasadik-hom (جسدكهم)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence:
+			"اذا انت بتقاوم بتمس في صهيونيتهم اذا انا بقاوم بمس كمان بذكوريتهم",
+		rationaleEn:
+			"The verse links national and gendered resistance without proposing a political settlement.",
+		rationaleHe: "הבית קושר בין מאבק לאומי ומגדרי בלי להציע הסדר מדיני.",
+	},
+	"bashar murad (بشار مراد)::antenne (انتين)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "بحاول افلت من واقع عندو عضة روتفايلر",
+		rationaleEn:
+			"The lyrics depict pressure and a desire to tune out, without proposing a political settlement.",
+		rationaleHe: "השיר מתאר לחץ ורצון להתנתק, ללא חזון להסדר מדיני.",
+	},
+	"lowkey::palestine will never die": {
+		category: "no_clear_resolution",
+		confidence: "medium",
+		basis: "full_lyrics",
+		evidence: "Do C-sections, no anaesthetics",
+		rationaleEn:
+			"The lyrics call for Palestinian freedom but do not specify a framework for a political agreement.",
+		rationaleHe:
+			"המילים קוראות לחירות פלסטינית, אך אינן מציעות מסגרת להסדר מדיני.",
+	},
+	"naïssam jalal, osloob & al akhareen::fight back": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "catalog_excerpt",
+		evidence: "والاحتلال شغال بشفط الاراضي",
+		rationaleEn:
+			"The song condemns occupation and land loss and raises refugee return without spelling out a political settlement.",
+		rationaleHe:
+			"השיר מגנה את הכיבוש ואת אובדן הקרקע ומעלה את שאלת שיבת הפליטים, בלי לפרט הסדר מדיני.",
+	},
+	"naïssam jalal, osloob & al akhareen::al akhareen (الآخرين / the others)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "catalog_excerpt",
+		evidence: "احنا موجودين هون",
+		rationaleEn:
+			"The song affirms the presence of displaced and marginalized people; it offers no political settlement.",
+		rationaleHe:
+			"השיר עומד על נוכחותם של עקורים ואנשים שנדחקו לשוליים, בלי להציע הסדר מדיני.",
+	},
+	"naïssam jalal, osloob & al akhareen::qalou (قالوا / they said)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "catalog_excerpt",
+		evidence: "وجدار يقطع الطريق يقطع الاحلام",
+		rationaleEn:
+			"The track depicts fragmented land and restricted movement without proposing a political settlement.",
+		rationaleHe: "השיר מתאר חלוקת שטח והגבלת תנועה בלי להציע הסדר מדיני.",
+	},
+	"naïssam jalal, osloob & al akhareen::mafraq tareeq (مفرق طريق / crossroads)":
+		{
+			category: "no_clear_resolution",
+			confidence: "high",
+			basis: "catalog_excerpt",
+			evidence: "ببلد معرفتش اكون منها",
+			rationaleEn:
+				"The narrative is about statelessness and insecure legal status, not a proposed resolution to the conflict.",
+			rationaleHe:
+				"השיר עוסק בחוסר אזרחות ובמעמד משפטי לא יציב, ולא מציע פתרון לסכסוך.",
+		},
+};
+
 const MANUAL_REVIEW_OVERRIDES: Record<
 	string,
 	{
@@ -1147,7 +1240,10 @@ async function main() {
 	>(classificationCachePath, {});
 
 	const missingFetches = songs.filter(
-		(song) => song.links?.lyrics && !lyricsCache[songKey(song)],
+		(song) =>
+			song.links?.lyrics &&
+			!REVIEWED_ANNOTATIONS[songKey(song)] &&
+			!lyricsCache[songKey(song)],
 	);
 	if (missingFetches.length > 0) {
 		console.log(`Fetching lyrics for ${missingFetches.length} songs`);
@@ -1162,7 +1258,9 @@ async function main() {
 	}
 
 	const lrclibTargets = songs.filter((song) => {
-		const entry = lyricsCache[songKey(song)];
+		const key = songKey(song);
+		if (REVIEWED_ANNOTATIONS[key]) return false;
+		const entry = lyricsCache[key];
 		return (
 			(entry?.textLength ?? 0) < 180 &&
 			entry?.strategy !== "lrclib" &&
@@ -1191,12 +1289,14 @@ async function main() {
 	const inputs = songs.map((song) => {
 		const key = songKey(song);
 		const entry = lyricsCache[key];
+		const review = REVIEWED_ANNOTATIONS[key];
 		return {
 			song,
 			key,
 			entry,
+			review,
 			lyrics: entry?.text ?? "",
-			basis: evidenceBasis(entry),
+			basis: review?.basis ?? evidenceBasis(entry),
 		};
 	});
 	const basisCounts = inputs.reduce<Record<string, number>>((counts, input) => {
@@ -1211,12 +1311,13 @@ async function main() {
 	const model = process.env.GOOGLE_CHAT_MODEL || "gemini-2.5-flash";
 	const smoke = process.argv.includes("--smoke");
 	const uncached = inputs.filter((input) => {
+		if (input.review) return false;
 		const cached = classificationCache[input.key];
 		return !cached || cached.model !== model;
 	});
 	const pending = smoke ? uncached.slice(0, BATCH_SIZE) : uncached;
 	console.log(
-		`Classifying ${pending.length} songs (${inputs.length - uncached.length} cached)`,
+		`Classifying ${pending.length} songs (${inputs.length - uncached.length} cached or reviewed)`,
 	);
 
 	for (let start = 0; start < pending.length; start += BATCH_SIZE) {
@@ -1259,7 +1360,7 @@ async function main() {
 	}
 
 	const records = inputs.map((input) => {
-		const classification = classificationCache[input.key];
+		const classification = input.review ?? classificationCache[input.key];
 		if (!classification) throw new Error(`No classification for ${input.key}`);
 		const reviewed = {
 			...classification,

@@ -73,6 +73,12 @@ export const artistPoliticalAffiliation: Record<
 		affiliation: "Unknown",
 		notes: "Palestinian collaborators on the Junction 48 soundtrack.",
 	},
+	"Naïssam Jalal, Osloob & Al Akhareen": {
+		era: "2010s",
+		affiliation: "Unknown",
+		notes:
+			"Hip-hop and jazz project co-led by Palestinian rapper Osloob and flautist Naïssam Jalal.",
+	},
 	"ABUL3EES (أبو العيس)": {
 		era: "2010s–present",
 		affiliation: "Unknown",
