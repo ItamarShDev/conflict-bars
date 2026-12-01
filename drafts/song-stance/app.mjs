@@ -47,6 +47,11 @@ const copy = {
 		atRelease: "SONG STANCE AT RELEASE",
 		scene: "SCENE / GEOGRAPHY",
 		provisional: "PROPOSED READING",
+		themeOutside: "Excerpt theme: outside axis",
+		themeScope: "Theme only · whole-song stance unassessed",
+		themeAtRelease: "DOCUMENTED EXCERPT THEME",
+		recordingCredits: "Linked recording credits",
+		audioLink: "Audio evidence · 0:30 ↗",
 		evidence: {
 			direct: "Direct wording · provisional reading",
 			mixed: "Quoted voices · stance unresolved",
@@ -88,7 +93,7 @@ const copy = {
 			],
 			[
 				"Outside the Israeli axis is not apolitical",
-				"The filter ‘Not on Israeli left–right axis’ means the evidenced political question is different, such as leaving home or local corruption—not merely that lyrics are sparse. This is a provisional reading per song; a performer's origin never determines it. Any scene can produce a song that does address Israeli dove/hawk policy.",
+				"The filter ‘Not on Israeli left–right axis’ groups a different evidenced question, such as leaving home or local corruption—not merely sparse lyrics. The two Gaza badges apply to the documented excerpt theme only; their whole-song stance is unassessed. Origin never determines the label, and any scene can produce songs addressing Israeli dove/hawk policy.",
 			],
 			[
 				"Scene is a separate dimension",
@@ -144,6 +149,11 @@ const copy = {
 		atRelease: "עמדת השיר בעת ההוצאה",
 		scene: "סצנה / גאוגרפיה",
 		provisional: "קריאה מוצעת",
+		themeOutside: "נושא הקטע: מחוץ לציר",
+		themeScope: "הנושא בלבד · עמדת השיר המלא לא הוערכה",
+		themeAtRelease: "הנושא המתועד בקטע",
+		recordingCredits: "קרדיטים בהקלטה המקושרת",
+		audioLink: "ראיית שמע · 0:30 ↖",
 		evidence: {
 			direct: "ניסוח ישיר · קריאה מוצעת",
 			mixed: "קולות מצוטטים · העמדה לא הוכרעה",
@@ -184,7 +194,7 @@ const copy = {
 			],
 			[
 				"מחוץ לציר הישראלי אינו א־פוליטי",
-				"המסנן ׳לא על ציר שמאל–ימין ישראלי׳ מציין שהשאלה הפוליטית הנתמכת בראיות שונה, למשל עזיבת הבית או שחיתות מקומית — ולא רק שהקטע קצר. זו קריאה זמנית לכל שיר; מוצא המבצע לעולם אינו קובע אותה. מכל סצנה יכול לצאת שיר שעוסק במדיניות ישראלית יונית או ניצית.",
+				"המסנן ׳לא על ציר שמאל–ימין ישראלי׳ מקבץ שאלה מתועדת אחרת, למשל עזיבת הבית או שחיתות מקומית — ולא רק קטע קצר. בשתי הדוגמאות מעזה התג מתייחס לנושא הקטע בלבד; עמדת השיר המלא לא הוערכה. המוצא לעולם אינו קובע את הסיווג, ומכל סצנה יכולים לצאת שירים העוסקים במדיניות ישראלית יונית או ניצית.",
 			],
 			[
 				"סצנה היא ממד נפרד",
@@ -265,6 +275,18 @@ function focusAndReveal(target, block = "start") {
 	});
 }
 
+function applyEvidenceScope(root, song) {
+	if (song.stance !== "outside") return;
+	const t = copy[lang];
+	root.querySelector(".stance-badge").textContent = t.themeOutside;
+	const header = root.querySelector(".detail-top .eyebrow");
+	if (header) header.textContent = t.themeAtRelease;
+	const note = document.createElement("p");
+	note.className = "stance-scope";
+	note.textContent = t.themeScope;
+	root.querySelector(".card-bottom, .badge-row").after(note);
+}
+
 function renderDetail(song) {
 	const t = copy[lang];
 	if (!song) {
@@ -274,6 +296,15 @@ function renderDetail(song) {
 	const translated = song.originalLang !== lang;
 	el("detail").innerHTML =
 		`<div class="evidence-panel"><div class="detail-top"><span class="eyebrow">${t.atRelease}</span><span class="detail-year">${song.year.slice(0, 4)}</span></div><h2 dir="auto">${escapeHtml(song.title[lang])}</h2><p class="detail-artist" dir="auto">${escapeHtml(song.artist)}</p><div class="badge-row"><span class="stance-badge ${song.stance}">${t.stances[song.stance]}</span><span class="provisional">${t.provisional}</span></div><p class="theme">${escapeHtml(song.theme[lang])}</p><div class="quote-section"><p class="eyebrow">${t.original}</p><blockquote lang="${song.originalLang}" dir="${song.originalLang === "en" ? "ltr" : "rtl"}">${escapeHtml(song.original)}</blockquote>${translated ? `<p class="translation-label">${t.translation}</p><p class="translation" dir="${lang === "he" ? "rtl" : "ltr"}">${escapeHtml(song.translation[lang])}</p>` : ""}<div class="evidence-strength"><span aria-hidden="true">◉</span> ${t.evidence[song.evidence]}</div></div><section class="reason"><h3>${t.why}</h3><p>${escapeHtml(song.explanation[lang])}</p></section><section class="release-context"><h3>${t.context}</h3><p>${escapeHtml(song.context[lang])}</p></section><section class="scene-box"><span class="eyebrow">${t.scene}</span><p>${t.scenes[song.scene]}</p>${link(song.sceneSource, t.sceneSource)}</section><details class="boundary"><summary>${t.boundary}</summary><p>${escapeHtml(song.boundary[lang])}</p></details><div class="source-links">${link(song.lyrics, t.lyricLink)}${song.recording ? link(song.recording, t.recording) : ""}${link(`https://github.com/ItamarShDev/conflict-bars/blob/71c8f7b/${song.catalog}`, t.sourceRecord)}</div><p class="source-note">${t.sourceNote}</p><details class="compare"><summary>${t.compare}</summary><div class="comparison"><div><h4>${t.old}</h4><p>${t.oldText}</p></div><div><h4>${t.next}</h4><p>${t.nextText}</p></div></div></details></div>`;
+	applyEvidenceScope(el("detail"), song);
+	if (song.recordingCredits) {
+		const credits = document.createElement("p");
+		credits.className = "recording-credits";
+		credits.textContent = `${t.recordingCredits}: ${song.recordingCredits[lang]}`;
+		el("detail").querySelector(".detail-artist").after(credits);
+	}
+	if (song.audioEvidence)
+		el("detail").querySelector(".source-links a").textContent = t.audioLink;
 	const heading = el("detail").querySelector("h2");
 	heading.id = "evidence-title";
 	heading.tabIndex = -1;
@@ -308,6 +339,10 @@ function renderResults() {
 		)
 		.join("");
 	for (const button of el("song-list").querySelectorAll("button")) {
+		applyEvidenceScope(
+			button,
+			songs.find((song) => song.id === button.dataset.song),
+		);
 		button.addEventListener("click", () => {
 			selectedId = button.dataset.song;
 			renderResults();

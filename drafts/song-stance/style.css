@@ -523,6 +523,13 @@ h1::first-line {
 	color: #687360;
 	margin: 0 0 20px;
 }
+.stance-scope,
+.recording-credits {
+	font-size: 11px;
+	line-height: 1.7;
+	color: var(--muted);
+	margin-block: 8px 14px;
+}
 .return-results {
 	min-height: 44px;
 	padding: 8px 12px;

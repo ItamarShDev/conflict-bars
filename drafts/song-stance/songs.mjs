@@ -3,6 +3,7 @@
 export const songs = [
 	{
 		id: "shalom",
+		recordingCredits: { en: "Hadag Nahash", he: "הדג נחש" },
 		year: "2000",
 		artist: "Hadag Nahash · הדג נחש",
 		scene: "israeli",
@@ -36,6 +37,10 @@ export const songs = [
 	},
 	{
 		id: "stickers",
+		recordingCredits: {
+			en: "Hadag Nahash with Ahuva Ozeri (linked version)",
+			he: "הדג נחש עם אהובה עוזרי (הגרסה המקושרת)",
+		},
 		year: "2004",
 		artist: "Hadag Nahash · הדג נחש",
 		scene: "israeli",
@@ -70,6 +75,10 @@ export const songs = [
 	},
 	{
 		id: "divide",
+		recordingCredits: {
+			en: "Subliminal & HaTzel featuring Sivan (linked version; the excerpt's voice is not attributed)",
+			he: "סאבלימינל והצל מארחים את סיוון (הגרסה המקושרת; אין ייחוס של קול הקטע לאדם מסוים)",
+		},
 		year: "2002",
 		artist: "Subliminal · סאבלימינל",
 		scene: "israeli",
@@ -77,8 +86,8 @@ export const songs = [
 		evidence: "direct",
 		title: { en: "Divide and Rule", he: "הפרד ומשול" },
 		theme: {
-			en: "Security / distrust of concessions",
-			he: "ביטחון / חשדנות כלפי ויתורים",
+			en: "Security / existential-threat framing",
+			he: "ביטחון / מסגור כאיום קיומי",
 		},
 		original: "אויבי מאוחדים רוצים להשמידי / אנחנו מניקים ומחמשים את השונאים",
 		originalLang: "he",
@@ -106,8 +115,9 @@ export const songs = [
 	},
 	{
 		id: "tofan",
+		recordingCredits: { en: "MC Adam", he: "MC Adam · אם סי אדם" },
 		year: "2012-06-23",
-		artist: "Tofan Gaza / MC Adam · طوفان غزة",
+		artist: "MC Adam · إم سي آدم",
 		scene: "palestinian",
 		stance: "outside",
 		evidence: "limited",
@@ -127,8 +137,8 @@ export const songs = [
 			he: "הפנייה למי ששוקלים לעזוב את פלסטין מציגה שאלה של שייכות וגלות ולא בחירה במדיניות ישראלית יונית או ניצית, ולכן הטיוטה מסמנת את הנושא — לא את זהות המבצע — כמחוץ לציר הזה.",
 		},
 		context: {
-			en: "A Gaza rap archive supplies the original text. The catalog links the release to exile and restrictions on movement; the excerpt itself names no faction.",
-			he: "ארכיון הראפ מעזה מספק את המקור. הקטלוג מקשר את השיר לגלות ולהגבלות תנועה; הקטע עצמו אינו מזכיר ארגון פוליטי.",
+			en: "The Tofan Gaza archive prints the surrounding text about leaving home, regret and occupation and links the MC Adam recording dated June 23, 2012. The archive heading is not a co-performer credit; the excerpt names no faction.",
+			he: "ארכיון Tofan Gaza מציג את המילים הסובבות על עזיבת הבית, חרטה וכיבוש ומקשר להקלטת MC Adam מ־23 ביוני 2012. כותרת הארכיון אינה קרדיט למבצע נוסף; הקטע אינו מזכיר ארגון פוליטי.",
 		},
 		boundary: {
 			en: "Outside this axis ≠ apolitical. Belonging/exile is the evidenced question here; the label is not a fallback for missing lyrics or a consequence of being Palestinian or from Gaza. Fuller lyrics that address Israeli dove/hawk policy could change this provisional reading. No settlement position, PLO membership or other faction affiliation is asserted.",
@@ -141,6 +151,10 @@ export const songs = [
 	},
 	{
 		id: "tarek",
+		recordingCredits: {
+			en: "Tarek Faifty / tarek vf",
+			he: "טארק פיפטי / tarek vf",
+		},
 		year: "2016-07-18",
 		artist: "Tarek Faifty · طارق فيفتي",
 		scene: "palestinian",
@@ -173,6 +187,8 @@ export const songs = [
 	},
 	{
 		id: "system",
+		recordingCredits: { en: "System Ali", he: "סיסטם עאלי" },
+		audioEvidence: true,
 		year: "2019-09-01",
 		artist: "System Ali · סיסטם עלי",
 		scene: "collaborative",
@@ -187,20 +203,18 @@ export const songs = [
 			he: "לא בשמי תלחמו עוד מלחמת נקם.",
 		},
 		explanation: {
-			en: "The speaker explicitly refuses another retaliatory war in her name, supporting an anti-war reading of this 2019 song without assigning one identity to the whole collective.",
-			he: "הדוברת מסרבת במפורש למלחמת נקם נוספת בשמה, באופן שתומך בקריאה אנטי־מלחמתית של השיר משנת 2019 בלי לייחס זהות אחת לכל ההרכב.",
+			en: "The line explicitly refuses another war of revenge, supporting a bounded anti-retaliatory-war reading without attributing the voice or private beliefs to an individual performer.",
+			he: "השורה מסרבת במפורש למלחמת נקם נוספת, באופן שתומך בקריאה תחומה נגד מלחמת נקם בלי לייחס את הקול או אמונות אישיות למבצע מסוים.",
 		},
 		context: {
-			en: "A multilingual Jaffa collective. The refrain calls for freedom in Hebrew and Arabic; the line does not identify a specific military operation.",
-			he: "הרכב רב־לשוני מיפו. הפזמון קורא לשחרור בעברית ובערבית; השורה אינה מזהה מבצע צבאי מסוים.",
+			en: "A multilingual Jaffa collective. The linked Bandcamp track page credits System Ali and dates the album September 1, 2019; the exact quoted line is audible at 0:30. No individual voice is identified here.",
+			he: "הרכב רב־לשוני מיפו. עמוד השיר המקושר בבנדקמפ נותן קרדיט לסיסטם עאלי ומתארך את האלבום ל־1 בספטמבר 2019; השורה המצוטטת נשמעת ב־0:30. אין כאן זיהוי של קול מסוים.",
 		},
 		boundary: {
-			en: "A cross-scene collective can have a song-level stance. Collaboration does not imply shared nationality, faction membership or identical beliefs.",
-			he: "להרכב חוצה סצנות יכולה להיות עמדה ברמת השיר. שיתוף פעולה אינו מעיד על לאום משותף, חברות בארגון או אמונות זהות.",
+			en: "Refusing retaliatory war does not establish opposition to all war. A collective can have a proposed song reading, but collaboration does not imply shared nationality, faction membership or identical beliefs.",
+			he: "סירוב למלחמת נקם אינו מוכיח התנגדות לכל מלחמה. גם לשיר של הרכב אפשר להציע קריאה, אך שיתוף פעולה אינו מעיד על לאום משותף, חברות בארגון או אמונות זהות.",
 		},
-		lyrics:
-			"https://shironet.mako.co.il/artist?lang=1&prfid=10680&type=lyrics&wrkid=49527",
-		recording: "https://levgroupmedia.bandcamp.com/album/-",
+		lyrics: "https://levgroupmedia.bandcamp.com/track/--16",
 		sceneSource: "https://he.wikipedia.org/wiki/סיסטם_עאלי",
 		catalog: "data/system-ali/2010s.ts",
 	},
