@@ -714,6 +714,21 @@ export const artistPoliticalAffiliation: Record<
 		affiliation: "Unknown",
 		notes: "Palestinian-American rapper and recording artist.",
 	},
+	"Fawzi & Al Nather": {
+		era: "2020s",
+		affiliation: "Unknown",
+		notes: "Palestinian rapper and producer collaborating through BLTNM.",
+	},
+	WARI: {
+		era: "2020s",
+		affiliation: "Unknown",
+		notes: "Palestinian rapper from Gaza, also known as Wa3ri.",
+	},
+	"WARI & Abhmada": {
+		era: "2020s",
+		affiliation: "Unknown",
+		notes: "Palestinian collaborators on Gaza's Manjam Records.",
+	},
 	"Abe Batshon": {
 		era: "2020s",
 		affiliation: "Unknown",
@@ -739,19 +754,19 @@ export const artistPoliticalAffiliation: Record<
 		affiliation: "Palestine solidarity collaboration",
 		notes: "Pan-Arab charity collaboration featuring Palestinian performers.",
 	},
-	"Fawzi & Al Nather": {
+	"DANNY JIN": {
 		era: "2020s",
-		affiliation: "Unknown",
-		notes: "Palestinian rapper and producer collaborating through BLTNM.",
+		affiliation: "Palestinian diaspora hip-hop",
+		notes: "Japanese-Palestinian rapper.",
 	},
-	WARI: {
+	"Hicats Sam": {
 		era: "2020s",
-		affiliation: "Unknown",
-		notes: "Palestinian rapper from Gaza, also known as Wa3ri.",
+		affiliation: "Palestinian hip-hop / Gaza",
+		notes: "Gaza rapper and filmmaker Loai Miqdad.",
 	},
-	"WARI & Abhmada": {
+	"Bashar Murad (بشار مراد)": {
 		era: "2020s",
-		affiliation: "Unknown",
-		notes: "Palestinian collaborators on Gaza's Manjam Records.",
+		affiliation: "Palestinian electronic pop / hip-hop collaboration",
+		notes: "Palestinian electronic pop artist and Tamer Nafar collaborator.",
 	},
 } as const;
