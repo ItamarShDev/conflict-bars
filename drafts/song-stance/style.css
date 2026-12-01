@@ -523,6 +523,22 @@ h1::first-line {
 	color: #687360;
 	margin: 0 0 20px;
 }
+.return-results {
+	min-height: 44px;
+	padding: 8px 12px;
+	margin-block: 0 16px;
+	background: #edf1e4;
+	border: 1px solid var(--line);
+	border-radius: 5px;
+	font-size: 12px;
+}
+.compare + .return-results {
+	margin-block: 20px 0;
+}
+#evidence-title:focus-visible {
+	outline: 3px solid #56871f;
+	outline-offset: 4px;
+}
 .badge-row {
 	display: flex;
 	gap: 10px;
@@ -1002,11 +1018,12 @@ dialog::backdrop {
 		gap: 8px;
 	}
 	.filters label {
-		width: calc(50% - 4px);
-		flex: auto;
+		width: 100%;
+		min-width: 0;
+		flex: 1 1 100%;
 	}
 	.filters select {
-		font-size: 10px;
+		font-size: 12px;
 		padding-inline: 7px 18px;
 	}
 	.reset {

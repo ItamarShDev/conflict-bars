@@ -103,6 +103,7 @@ const copy = {
 			"An isolated design experiment. No live classifications changed. No personal beliefs inferred.",
 		close: "Close reading notes",
 		detailLabel: "Selected song and lyric evidence",
+		backResults: "↑ Back to results",
 	},
 	he: {
 		draft: "טיוטה ניסיונית",
@@ -198,6 +199,7 @@ const copy = {
 			"ניסוי עיצובי נפרד. הסיווגים באתר החי לא השתנו. אין הסקה על אמונות אישיות.",
 		close: "סגירת הערות הקריאה",
 		detailLabel: "השיר הנבחר והראיות מהמילים",
+		backResults: "↑ חזרה לרשימת השירים",
 	},
 };
 
@@ -252,6 +254,17 @@ function syncUrl(mode = "replace") {
 	}
 }
 
+function focusAndReveal(target, block = "start") {
+	if (!target) return;
+	target.focus({ preventScroll: true });
+	target.scrollIntoView({
+		behavior: matchMedia("(prefers-reduced-motion: reduce)").matches
+			? "auto"
+			: "smooth",
+		block,
+	});
+}
+
 function renderDetail(song) {
 	const t = copy[lang];
 	if (!song) {
@@ -261,6 +274,24 @@ function renderDetail(song) {
 	const translated = song.originalLang !== lang;
 	el("detail").innerHTML =
 		`<div class="evidence-panel"><div class="detail-top"><span class="eyebrow">${t.atRelease}</span><span class="detail-year">${song.year.slice(0, 4)}</span></div><h2 dir="auto">${escapeHtml(song.title[lang])}</h2><p class="detail-artist" dir="auto">${escapeHtml(song.artist)}</p><div class="badge-row"><span class="stance-badge ${song.stance}">${t.stances[song.stance]}</span><span class="provisional">${t.provisional}</span></div><p class="theme">${escapeHtml(song.theme[lang])}</p><div class="quote-section"><p class="eyebrow">${t.original}</p><blockquote lang="${song.originalLang}" dir="${song.originalLang === "en" ? "ltr" : "rtl"}">${escapeHtml(song.original)}</blockquote>${translated ? `<p class="translation-label">${t.translation}</p><p class="translation" dir="${lang === "he" ? "rtl" : "ltr"}">${escapeHtml(song.translation[lang])}</p>` : ""}<div class="evidence-strength"><span aria-hidden="true">◉</span> ${t.evidence[song.evidence]}</div></div><section class="reason"><h3>${t.why}</h3><p>${escapeHtml(song.explanation[lang])}</p></section><section class="release-context"><h3>${t.context}</h3><p>${escapeHtml(song.context[lang])}</p></section><section class="scene-box"><span class="eyebrow">${t.scene}</span><p>${t.scenes[song.scene]}</p>${link(song.sceneSource, t.sceneSource)}</section><details class="boundary"><summary>${t.boundary}</summary><p>${escapeHtml(song.boundary[lang])}</p></details><div class="source-links">${link(song.lyrics, t.lyricLink)}${song.recording ? link(song.recording, t.recording) : ""}${link(`https://github.com/ItamarShDev/conflict-bars/blob/71c8f7b/${song.catalog}`, t.sourceRecord)}</div><p class="source-note">${t.sourceNote}</p><details class="compare"><summary>${t.compare}</summary><div class="comparison"><div><h4>${t.old}</h4><p>${t.oldText}</p></div><div><h4>${t.next}</h4><p>${t.nextText}</p></div></div></details></div>`;
+	const heading = el("detail").querySelector("h2");
+	heading.id = "evidence-title";
+	heading.tabIndex = -1;
+	for (const position of el("detail").querySelectorAll(
+		".detail-artist, .compare",
+	)) {
+		const button = document.createElement("button");
+		button.type = "button";
+		button.className = "return-results";
+		button.textContent = t.backResults;
+		button.addEventListener("click", () =>
+			focusAndReveal(
+				el("song-list").querySelector(`[data-song="${selectedId}"]`),
+				"center",
+			),
+		);
+		position.after(button);
+	}
 }
 
 function renderResults() {
@@ -281,11 +312,7 @@ function renderResults() {
 			selectedId = button.dataset.song;
 			renderResults();
 			syncUrl("push");
-			el("song-list")
-				.querySelector(`[data-song="${selectedId}"]`)
-				?.focus({ preventScroll: true });
-			if (matchMedia("(max-width: 800px)").matches)
-				el("detail").scrollIntoView({ behavior: "smooth", block: "start" });
+			focusAndReveal(el("evidence-title"));
 		});
 	}
 	renderDetail(visible.find((song) => song.id === selectedId));
