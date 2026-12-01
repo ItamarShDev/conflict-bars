@@ -121,8 +121,35 @@ const MANUAL_REVIEW_OVERRIDES: Record<
 		rationaleEn: string;
 		rationaleHe: string;
 		evidence?: string;
+		basis?: EvidenceBasis;
 	}
 > = {
+	"danny jin::bisan": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		rationaleEn:
+			"The verse connects diaspora and restricted movement without proposing a political settlement.",
+		rationaleHe: "הבית קושר בין עקירה להגבלות תנועה בלי להציע הסדר מדיני.",
+		evidence: "I ain't got no Visa",
+	},
+	"hicats sam::fear": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		rationaleEn:
+			"The Gaza reinterpretation personifies war and describes traumatic memories without proposing a political resolution.",
+		rationaleHe:
+			"העיבוד מעזה מאניש את המלחמה ומתאר זיכרונות טראומטיים בלי להציע פתרון מדיני.",
+		evidence: "Hello War, my old friend",
+	},
+	"bashar murad (بشار مراد)::itsahell!": {
+		category: "peaceful_resolution",
+		confidence: "high",
+		rationaleEn:
+			"The spoken passage imagines equal freedom across religious and other identities without prescribing borders or a state arrangement.",
+		rationaleHe:
+			"בקטע המדובר מתוארת חירות שווה לבעלי זהויות שונות, ללא קביעת גבולות או מבנה מדיני.",
+		evidence: "I dream of a place where we are all free",
+	},
 	"haykal (هيكل)::innahu": {
 		category: "exclusive_or_opposed",
 		confidence: "high",
@@ -156,14 +183,75 @@ const MANUAL_REVIEW_OVERRIDES: Record<
 		rationaleHe:
 			"מילות האחדות מתייחסות לפילוג הפלסטיני הפנימי ולהגנה עצמית, לא לפתרון ישראלי-פלסטיני משותף.",
 	},
+	"hatikva 6 (התקווה 6)::ויהי אור (vayehi or / let there be light)": {
+		category: "peaceful_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "וכולם יחזרו הביתה ולא נדע עוד מלחמה",
+		rationaleEn:
+			"The closing wish imagines everyone returning home and an end to war, without specifying a political settlement.",
+		rationaleHe:
+			"בסיום השיר מופיעה תקווה שכולם יחזרו הביתה ושלא תהיה עוד מלחמה, בלי לציין הסדר מדיני.",
+	},
+	"hatikva 6 (התקווה 6)::חופשת מלחמה (chufshat milchama / wartime break)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "ומה ציפורים עושות כשיש אזעקה",
+		rationaleEn:
+			"Children's questions describe daily life during wartime rather than proposing a way to resolve the conflict.",
+		rationaleHe:
+			"שאלות הילדים מתארות את החיים בזמן מלחמה ולא מציעות דרך ליישוב הסכסוך.",
+	},
+	"invincible::no compromises": {
+		category: "no_clear_resolution",
+		confidence: "medium",
+		basis: "full_lyrics",
+		evidence: "Apartheid wall / It's called a security fence",
+		rationaleEn:
+			"The verse criticizes the barrier, then broadens into a general vision of not having to fight; it does not describe what ending the Israeli–Palestinian conflict would mean.",
+		rationaleHe:
+			"הבית מבקר את הגדר ובהמשך מציג תקווה כללית ליום שבו לא יהיה עוד צורך להיאבק, בלי לתאר מה יהיה פירוש סיום הסכסוך הישראלי־פלסטיני.",
+	},
+	"invincible::people not places": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "But I see a man standing with a key and a deed in his hand",
+		rationaleEn:
+			"The song foregrounds displacement and the right of return without describing a political settlement for both peoples.",
+		rationaleHe:
+			"השיר מדגיש את העקירה ואת זכות השיבה, בלי לתאר הסדר מדיני לשני העמים.",
+	},
+	"yair elitzur (יאיר אלייצור)::אין נחמה (ein nechama / no consolation)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "אין שום נחמה יותר עכשיו רק גאולה",
+		rationaleEn:
+			"The lyric seeks religious redemption in wartime rather than proposing a political settlement.",
+		rationaleHe:
+			"המילים מבקשות גאולה במובן הדתי בזמן מלחמה ואינן מציעות הסדר מדיני.",
+	},
+	"yair elitzur (יאיר אלייצור)::המלחמה האחרונה (hamilchama haacharona / the last war)":
+		{
+			category: "peaceful_resolution",
+			confidence: "high",
+			basis: "full_lyrics",
+			evidence: "אני מתפלל שזאת תהיה המלחמה האחרונה",
+			rationaleEn:
+				"The chorus explicitly wishes for an end to war without naming a political settlement.",
+			rationaleHe:
+				"הפזמון מביע במפורש תקווה לסיום המלחמות, בלי להציע הסדר מדיני.",
+		},
 	"big rigs::falasteen flow": {
 		category: "insufficient_evidence",
 		confidence: "low",
+		basis: "catalog_excerpt",
 		rationaleEn:
-			"The recording is documented, but the lyrics could not be independently verified; no resolution category can be established.",
-		rationaleHe:
-			"ההקלטה מתועדת, אך מילות השיר לא אומתו באופן עצמאי; אי אפשר לקבוע קטגוריית פתרון.",
-		evidence: "",
+			"The verified excerpt imagines children laughing; it does not describe a political settlement.",
+		rationaleHe: "הקטע שאומת מדמיין ילדים צוחקים, אך אינו מתאר הסדר מדיני.",
+		evidence: "The victory will be the children's laughter.",
 	},
 	"urthboy & moe omran::father": {
 		category: "no_clear_resolution",
@@ -186,6 +274,7 @@ const MANUAL_REVIEW_OVERRIDES: Record<
 	"maysa daw (ميسا ضو)::enough": {
 		category: "no_clear_resolution",
 		confidence: "high",
+		basis: "full_lyrics",
 		rationaleEn:
 			"The lyrics challenge deprivation and loss of homes without proposing a political settlement.",
 		rationaleHe:
@@ -1081,7 +1170,7 @@ async function main() {
 		return {
 			...reviewed,
 			evidence: reviewed.evidence.slice(0, 110),
-			basis: input.basis,
+			basis: reviewed.basis ?? input.basis,
 			sourceUrl: input.song.links?.lyrics,
 		};
 	});

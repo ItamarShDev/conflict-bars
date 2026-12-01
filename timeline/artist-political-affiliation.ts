@@ -6,6 +6,16 @@ export const artistPoliticalAffiliation: Record<
 		notes: string;
 	}
 > = {
+	Invincible: {
+		era: "2000s–present",
+		affiliation: "Unknown",
+		notes: "Detroit rapper who spent their early childhood in Israel.",
+	},
+	"Yair Elitzur (יאיר אלייצור)": {
+		era: "2010s–present",
+		affiliation: "Unknown",
+		notes: "Israeli rapper and songwriter.",
+	},
 	"Big Rigs": {
 		era: "2020s",
 		affiliation: "Unknown",
@@ -25,11 +35,6 @@ export const artistPoliticalAffiliation: Record<
 		era: "2010s",
 		affiliation: "Unknown",
 		notes: "Palestinian collaborators on the Junction 48 soundtrack.",
-	},
-	"Bashar Murad (بشار مراد)": {
-		era: "2010s–present",
-		affiliation: "Unknown",
-		notes: "Palestinian artist and lead performer on Antenne with Tamer Nafar.",
 	},
 	"Naïssam Jalal, Osloob & Al Akhareen": {
 		era: "2010s",
@@ -739,5 +744,20 @@ export const artistPoliticalAffiliation: Record<
 		era: "2020s",
 		affiliation: "Palestine solidarity collaboration",
 		notes: "Pan-Arab charity collaboration featuring Palestinian performers.",
+	},
+	"DANNY JIN": {
+		era: "2020s",
+		affiliation: "Palestinian diaspora hip-hop",
+		notes: "Japanese-Palestinian rapper.",
+	},
+	"Hicats Sam": {
+		era: "2020s",
+		affiliation: "Palestinian hip-hop / Gaza",
+		notes: "Gaza rapper and filmmaker Loai Miqdad.",
+	},
+	"Bashar Murad (بشار مراد)": {
+		era: "2020s",
+		affiliation: "Palestinian electronic pop / hip-hop collaboration",
+		notes: "Palestinian electronic pop artist and Tamer Nafar collaborator.",
 	},
 } as const;
