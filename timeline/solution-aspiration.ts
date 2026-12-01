@@ -1185,6 +1185,75 @@ export const solutionAspirationAnnotations: Record<
 			he: "המילים מתארות טראומה אישית וצפייה בהרס בעזה מבלי להציע פתרון מדיני.",
 		},
 	},
+	"fawzi & al nather::visa (فيزا)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		rationale: {
+			en: "The lyrics criticize travel and touring barriers without proposing a political settlement.",
+			he: "המילים מבקרות מגבלות נסיעה והופעות בחו״ל, בלי להציע הסדר מדיני.",
+		},
+		evidence: "بعمان اصبح فنان بس الجسر بيعرفناش",
+		sourceUrl:
+			"https://azlyrics.biz/other/%d9%81%d9%88%d8%b2%d9%8a-lyrics/%d9%81%d9%88%d8%b2%d9%8a-visa-%d9%81%d9%8a%d8%b2%d8%a7-fawzi-pse-lyrics/",
+	},
+	"noam tsuriely (נועם צוריאלי)::מי אתה (mi ata / who are you?)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		rationale: {
+			en: "The lyrics describe the personal cost of returning from war, not a political settlement.",
+			he: "המילים מתארות את המחיר האישי של החזרה מהמלחמה, ולא מציעות הסדר מדיני.",
+		},
+		evidence: "אבל מי שאני מכיר יצא למלחמה ולא חזר",
+		sourceUrl:
+			"https://shironet.mako.co.il/artist?lang=1&prfid=22957&type=lyrics&wrkid=67356",
+	},
+	"ravid plotnik (רביד פלוטניק)::גלות לוס אנג'לס (galut los angeles / los angeles exile)":
+		{
+			category: "no_clear_resolution",
+			confidence: "high",
+			evidenceBasis: "full_lyrics",
+			rationale: {
+				en: "The lyrics ask what it costs to stay attached to a homeland but offer no settlement.",
+				he: "המילים שואלות מה מחיר הקשר למולדת, אך אינן מציעות הסדר מדיני.",
+			},
+			evidence: "מה מחיר האדמה? דם ומלחמה",
+			sourceUrl: "https://lyrks.com/lyrics/ravid-plotnik/galut-los-angeles",
+		},
+	"wari & abhmada::naja (نجا / survived)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		rationale: {
+			en: "The lyrics describe checkpoints and wartime survival without proposing a political resolution.",
+			he: "המילים מתארות מחסומים והישרדות במלחמה, בלי להציע פתרון מדיני.",
+		},
+		evidence: "مش ناقصنا حاجز نقطة تفتيش",
+		sourceUrl: "https://manjam.bandcamp.com/track/naja",
+	},
+	"wari::baseta": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		rationale: {
+			en: "The refrain describes blocked travel without proposing a political settlement.",
+			he: "הפזמון מתאר דרכי יציאה חסומות בלי להציע הסדר מדיני.",
+		},
+		evidence: "لا طُلنا معبر ولا مينا",
+		sourceUrl: "https://manjam.bandcamp.com/track/baseta",
+	},
+	"wari::7bib allah (حبيب الله)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		rationale: {
+			en: "The lyrics describe living through bombardment without proposing a political settlement.",
+			he: "המילים מתארות חיים תחת הפגזה בלי להציע הסדר מדיני.",
+		},
+		evidence: "توصفني ؟ فش وصِف من تحت القَصِف",
+		sourceUrl: "https://manjam.bandcamp.com/track/7bib-allah",
+	},
 	"haykal (هيكل)::innahu": {
 		category: "exclusive_or_opposed",
 		confidence: "high",

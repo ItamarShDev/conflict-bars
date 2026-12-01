@@ -1,5 +1,35 @@
 export const noamTsuriely2020s = [
 	{
+		name: "מי אתה (Mi Ata / Who Are You?)",
+		artist: "Noam Tsuriely (נועם צוריאלי)",
+		language: "Hebrew",
+		published_date: "2026-09-02",
+		political_leaning: "unknown",
+		lyric_sample: {
+			original_language: "he",
+			hebrew: "אבל מי שאני מכיר יצא למלחמה ולא חזר",
+			english_translation:
+				"But the person I knew went to war and never came back.",
+		},
+		context: {
+			en: "The narrator returns home but no longer recognizes himself; the person who did not return is his former self. Tsuriely wrote the song about readjusting to civilian life after serving as a reservist during the war that began in October 2023.",
+			he: "הדובר חוזר הביתה אבל כבר לא מזהה את עצמו; מי שלא חזר הוא האדם שהיה לפני המלחמה. צוריאלי כתב את השיר על החזרה לחיים האזרחיים אחרי שירות מילואים במלחמה שהחלה באוקטובר 2023.",
+			sources: [
+				{
+					url: "https://www.inn.co.il/news/705428",
+					en: "Arutz Sheva: the song and Tsuriely’s reserve service",
+					he: "ערוץ 7: השיר ושירות המילואים של צוריאלי",
+				},
+			],
+		},
+		links: {
+			lyrics:
+				"https://shironet.mako.co.il/artist?lang=1&prfid=22957&type=lyrics&wrkid=67356",
+			song_info:
+				"https://music.apple.com/il/song/%D7%9E%D7%99-%D7%90%D7%AA%D7%94/6804688176",
+		},
+	},
+	{
 		name: "עוד יום בעזה (Od Yom BeAza / Another Day in Gaza)",
 		artist: "Noam Tsuriely (נועם צוריאלי)",
 		language: "Hebrew",
