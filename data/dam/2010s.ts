@@ -1,5 +1,38 @@
 export const dam2010s = [
 	{
+		name: "Jasadik-Hom (جسدكهم)",
+		artist: "DAM (דאם)",
+		language: "Arabic",
+		published_date: "2019-03-08",
+		political_leaning: "left",
+		lyric_sample: {
+			original_language: "ar",
+			arabic:
+				"اذا انت بتقاوم بتمس في صهيونيتهم اذا انا بقاوم بمس كمان بذكوريتهم",
+			hebrew:
+				"כשאתה מתנגד, אתה פוגע בציונות שלהם; כשאני מתנגדת, אני פוגעת גם בגבריות שלהם.",
+			english_translation:
+				"When you resist, you challenge their Zionism; when I resist, I also challenge their masculinity.",
+		},
+		context: {
+			he: "בבית של מייסא דאו, ההתנגדות הפוליטית הפלסטינית כרוכה גם במאבק בסמכות גברית. הסינגל יצא ביום האישה הבין־לאומי ומציג מגדר וזהות לאומית כמקורות לחץ מצטלבים.",
+			en: "Maysa Daw’s verse links Palestinian political resistance to a second struggle against male authority. The single came out on International Women’s Day and presents gender and national identity as overlapping pressures.",
+			sources: [
+				{
+					url: "https://www.tandfonline.com/doi/full/10.1080/1369801X.2025.2493638",
+					he: "מחקר על מגדר והתנגדות בהיפ־הופ פלסטיני",
+					en: "Research on gender and resistance in Palestinian hip-hop",
+				},
+			],
+		},
+		links: {
+			lyrics:
+				"https://lyrics.lol/artist/39067-DAM/lyrics/4375966-JASADIK-HOM-%D8%AC%D8%B3%D8%AF%D9%83%D9%87%D9%85",
+			song_info:
+				"https://www.thenationalnews.com/arts-culture/music/da-arab-mcs-palestine-s-first-hip-hop-group-on-politics-feminism-and-their-third-album-1.846525",
+		},
+	},
+	{
 		name: "BROOKLYD (برووكليد)",
 		artist: "DAM (דאם)",
 		language: "Arabic/English",
