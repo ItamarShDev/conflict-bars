@@ -942,6 +942,13 @@ dialog::backdrop {
 	}
 }
 @media (max-width: 520px) {
+	.masthead {
+		flex-wrap: wrap;
+		gap: 12px;
+	}
+	.header-actions {
+		margin-inline-start: auto;
+	}
 	.brand-bars {
 		margin-right: 5px;
 		font-size: 17px;
