@@ -27,10 +27,6 @@ const bundled = html
 	.replace(
 		'<script type="module" src="./app.mjs"></script>',
 		() => `<script type="module">\n${script}\n</script>`,
-	)
-	.replace(
-		'href="./" aria-label="Conflict Bars home"',
-		'href="#top" aria-label="Conflict Bars home"',
 	);
 const cache = new URL(".cache/", import.meta.url);
 await mkdir(cache, { recursive: true });

@@ -201,11 +201,8 @@ const copy = {
 	},
 };
 
-const params = new URLSearchParams(location.search);
-let lang = params.get("lang") === "he" ? "he" : "en";
-let selectedId = songs.some((s) => s.id === params.get("song"))
-	? params.get("song")
-	: songs[0].id;
+let lang = "en";
+let selectedId = songs[0].id;
 let query = "";
 let scene = "all";
 let stance = "all";
@@ -221,11 +218,38 @@ const escapeHtml = (value) =>
 const link = (url, text) =>
 	`<a href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(text)}</a>`;
 
-function syncUrl() {
+function readUrl() {
+	const params = new URLSearchParams(location.search);
+	lang = params.get("lang") === "he" ? "he" : "en";
+	selectedId = songs.some((song) => song.id === params.get("song"))
+		? params.get("song")
+		: songs[0].id;
+	query = params.get("q") || "";
+	scene = Object.hasOwn(copy.en.scenes, params.get("scene"))
+		? params.get("scene")
+		: "all";
+	stance = Object.hasOwn(copy.en.stances, params.get("stance"))
+		? params.get("stance")
+		: "all";
+	el("search").value = query;
+}
+
+function syncUrl(mode = "replace") {
 	const url = new URL(location.href);
 	url.searchParams.set("lang", lang);
 	url.searchParams.set("song", selectedId);
-	history.replaceState(null, "", url);
+	for (const [key, value] of [
+		["q", query],
+		["scene", scene === "all" ? "" : scene],
+		["stance", stance === "all" ? "" : stance],
+	]) {
+		if (value) url.searchParams.set(key, value);
+		else url.searchParams.delete(key);
+	}
+	if (url.href !== location.href) {
+		if (mode === "push") history.pushState(null, "", url);
+		else history.replaceState(null, "", url);
+	}
 }
 
 function renderDetail(song) {
@@ -256,6 +280,7 @@ function renderResults() {
 		button.addEventListener("click", () => {
 			selectedId = button.dataset.song;
 			renderResults();
+			syncUrl("push");
 			el("song-list")
 				.querySelector(`[data-song="${selectedId}"]`)
 				?.focus({ preventScroll: true });
@@ -264,7 +289,6 @@ function renderResults() {
 		});
 	}
 	renderDetail(visible.find((song) => song.id === selectedId));
-	syncUrl();
 }
 
 function renderLocale() {
@@ -325,14 +349,17 @@ function renderLocale() {
 el("search").addEventListener("input", (event) => {
 	query = event.target.value;
 	renderResults();
+	syncUrl();
 });
 el("scene").addEventListener("change", (event) => {
 	scene = event.target.value;
 	renderResults();
+	syncUrl("push");
 });
 el("stance").addEventListener("change", (event) => {
 	stance = event.target.value;
 	renderResults();
+	syncUrl("push");
 });
 el("reset").addEventListener("click", () => {
 	query = "";
@@ -340,10 +367,12 @@ el("reset").addEventListener("click", () => {
 	stance = "all";
 	el("search").value = "";
 	renderLocale();
+	syncUrl("push");
 });
 el("locale").addEventListener("click", () => {
 	lang = lang === "en" ? "he" : "en";
 	renderLocale();
+	syncUrl("push");
 });
 el("method-open").addEventListener("click", () =>
 	el("method-dialog").showModal(),
@@ -361,4 +390,10 @@ el("method-dialog").addEventListener("click", (event) => {
 			event.target.close();
 	}
 });
+window.addEventListener("popstate", () => {
+	readUrl();
+	renderLocale();
+});
+readUrl();
 renderLocale();
+syncUrl();
