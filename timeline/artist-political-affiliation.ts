@@ -6,6 +6,27 @@ export const artistPoliticalAffiliation: Record<
 		notes: string;
 	}
 > = {
+	"Fawzi (فوزي)": {
+		era: "2020s–present",
+		affiliation: "Unknown",
+		notes: "Palestinian rapper with Ramallah-based label BLTNM.",
+	},
+	"Lior Ben-Hur": {
+		era: "2010s–present",
+		affiliation: "Unknown",
+		notes:
+			"Jerusalem-born reggae artist who collaborated with Palestinian rapper Saz.",
+	},
+	Invincible: {
+		era: "2000s–present",
+		affiliation: "Unknown",
+		notes: "Detroit rapper who spent their early childhood in Israel.",
+	},
+	"Yair Elitzur (יאיר אלייצור)": {
+		era: "2010s–present",
+		affiliation: "Unknown",
+		notes: "Israeli rapper and songwriter.",
+	},
 	"Big Rigs": {
 		era: "2020s",
 		affiliation: "Unknown",
@@ -733,5 +754,20 @@ export const artistPoliticalAffiliation: Record<
 		era: "2020s",
 		affiliation: "Palestine solidarity collaboration",
 		notes: "Pan-Arab charity collaboration featuring Palestinian performers.",
+	},
+	"DANNY JIN": {
+		era: "2020s",
+		affiliation: "Palestinian diaspora hip-hop",
+		notes: "Japanese-Palestinian rapper.",
+	},
+	"Hicats Sam": {
+		era: "2020s",
+		affiliation: "Palestinian hip-hop / Gaza",
+		notes: "Gaza rapper and filmmaker Loai Miqdad.",
+	},
+	"Bashar Murad (بشار مراد)": {
+		era: "2020s",
+		affiliation: "Palestinian electronic pop / hip-hop collaboration",
+		notes: "Palestinian electronic pop artist and Tamer Nafar collaborator.",
 	},
 } as const;
