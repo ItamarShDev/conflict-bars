@@ -154,7 +154,8 @@ export const solutionAspirationAnnotations: Record<
 			he: "המילים מוחות על שלילת זכויות ואובדן בתים בלי להציע הסדר מדיני.",
 		},
 		evidence: "مين هادم داري؟",
-		sourceUrl: "https://lirik.web.id/m/maysa-daw/lirik-lagu-maysa-daw-enough/",
+		sourceUrl:
+			"https://lirik.web.id/m/maysa-daw/lirik-lagu-maysa-daw-enough/",
 	},
 	"47soul (٤٧ سول)::intro to shamstep": {
 		category: "no_clear_resolution",
