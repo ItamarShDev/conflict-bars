@@ -1,67 +1,5 @@
 export const shabjdeed2020s = [
 	{
-		name: "Jaw Ard (جو أرض)",
-		artist: "Shabjdeed (شبجديد)",
-		collaborators: ["Molotof"],
-		language: "Arabic",
-		published_date: "2020-08-11",
-		political_leaning: "left",
-		lyric_sample: {
-			original_language: "ar",
-			arabic: "في القيود والأغلال ومتاريس الجبال",
-			hebrew: "בכבלים ובאזיקים ובמתרסי ההרים.",
-			english_translation:
-				"In chains and shackles, and among the mountain barricades.",
-		},
-		context: {
-			he: "דימויי הכבלים והמתרסים מופיעים בבית שמציב את הדובר בעימות עם חיילים. מאמר ב־Journal of Palestine Studies מפרש אותם כחיילים ישראלים וקושר את דמות הפלאחים בבית למסורת פלסטינית של זיקה לאדמה. השיר מבטא התנגדות בלי לפרט יעד מדיני.",
-			en: "Images of shackles and barricades sit in a verse that casts the speaker in confrontation with soldiers. A Journal of Palestine Studies article interprets them as Israeli soldiers and links the verse's peasants to a Palestinian tradition of attachment to the land. The song voices resistance without setting out a political outcome.",
-			sources: [
-				{
-					url: "https://doi.org/10.1080/0377919X.2025.2520187",
-					en: "Journal of Palestine Studies: the 2020 original and its confrontation with Israeli forces",
-					he: "Journal of Palestine Studies: ההקלטה המקורית מ־2020 והעימות עם כוחות ישראליים",
-				},
-			],
-		},
-		links: {
-			lyrics: "https://songsear.ch/song/Shabjdeed-shb-jdyd/Jaw-Ard/5827642",
-			song_info:
-				"https://scenenoise.com/New-Music/jaw-ard-molotof-and-shabjdeed-deliver-in-one-of-the-most-anticipated-collaborations-of-the-year",
-			youtube: "https://www.youtube.com/watch?v=yK35ix-eCqc",
-		},
-	},
-	{
-		name: "SLV (سلڤ)",
-		artist: "Shabjdeed (شبجديد)",
-		collaborators: ["Smokaholic"],
-		language: "Arabic",
-		published_date: "2026-08-01",
-		political_leaning: "unknown",
-		lyric_sample: {
-			original_language: "ar",
-			arabic: "عشان تعرف بس قديش بحب بلادي",
-			hebrew: "רק כדי שתדע כמה אני אוהב את ארצי.",
-			english_translation: "Just so you know how much I love my country.",
-		},
-		context: {
-			he: "בשיר העימות עם סיינט לבנט, שב ג׳דיד משתמש בדימוי של אבטיח כדי ללעוג לאופן שבו סמלים פלסטיניים מוצגים לקהל. לפי מידל איסט איי, השיר עורר ויכוח על מי מייצג פלסטינים החיים תחת כיבוש ומלחמה. העימות עוסק בייצוג תרבותי ואינו מציג עמדה מדינית ברורה.",
-			en: "In this diss aimed at Saint Levant, Shabjdeed uses watermelon imagery to mock how Palestinian symbols are presented to audiences. Middle East Eye documented the debate it sparked over who represents Palestinians living through occupation and war. The track disputes cultural representation without taking a clear policy position.",
-			sources: [
-				{
-					url: "https://www.middleeasteye.net/trending/shabjdeed-saint-levant-diss-track-who-gets-represent-palestine",
-					en: "Middle East Eye: how the track sparked a debate over Palestinian representation",
-					he: "מידל איסט איי: הוויכוח על ייצוג פלסטיני בעקבות השיר",
-				},
-			],
-		},
-		links: {
-			lyrics:
-				"https://paroles2chansons.lemonde.fr/paroles-shabjdeed/paroles-slv.html",
-			song_info: "https://music.apple.com/sg/album/slv-single/6795334026",
-		},
-	},
-	{
 		name: "Rad Saree3 (رد سريع / Quick Reply)",
 		artist: "Shabjdeed (شبجديد)",
 		collaborators: ["Al Nather (النثر)", "Riyadiyat"],
@@ -286,6 +224,68 @@ export const shabjdeed2020s = [
 		links: {
 			lyrics: "https://kalimat.anghami.com/lyrics/1148049046",
 			song_info: "https://bltnm.bandcamp.com/track/fein-el-dawa",
+		},
+	},
+	{
+		name: "Jaw Ard (جو أرض)",
+		artist: "Shabjdeed (شبجديد)",
+		collaborators: ["Molotof"],
+		language: "Arabic",
+		published_date: "2020-08-11",
+		political_leaning: "left",
+		lyric_sample: {
+			original_language: "ar",
+			arabic: "في القيود والأغلال ومتاريس الجبال",
+			hebrew: "בכבלים ובאזיקים ובמתרסי ההרים.",
+			english_translation:
+				"In chains and shackles, and among the mountain barricades.",
+		},
+		context: {
+			he: "דימויי הכבלים והמתרסים מופיעים בבית שמציב את הדובר בעימות עם חיילים. מאמר ב־Journal of Palestine Studies מפרש אותם כחיילים ישראלים וקושר את דמות הפלאחים בבית למסורת פלסטינית של זיקה לאדמה. השיר מבטא התנגדות בלי לפרט יעד מדיני.",
+			en: "Images of shackles and barricades sit in a verse that casts the speaker in confrontation with soldiers. A Journal of Palestine Studies article interprets them as Israeli soldiers and links the verse's peasants to a Palestinian tradition of attachment to the land. The song voices resistance without setting out a political outcome.",
+			sources: [
+				{
+					url: "https://doi.org/10.1080/0377919X.2025.2520187",
+					en: "Journal of Palestine Studies: the 2020 original and its confrontation with Israeli forces",
+					he: "Journal of Palestine Studies: ההקלטה המקורית מ־2020 והעימות עם כוחות ישראליים",
+				},
+			],
+		},
+		links: {
+			lyrics: "https://songsear.ch/song/Shabjdeed-shb-jdyd/Jaw-Ard/5827642",
+			song_info:
+				"https://scenenoise.com/New-Music/jaw-ard-molotof-and-shabjdeed-deliver-in-one-of-the-most-anticipated-collaborations-of-the-year",
+			youtube: "https://www.youtube.com/watch?v=yK35ix-eCqc",
+		},
+	},
+	{
+		name: "SLV (سلڤ)",
+		artist: "Shabjdeed (شبجديد)",
+		collaborators: ["Smokaholic"],
+		language: "Arabic",
+		published_date: "2026-08-01",
+		political_leaning: "unknown",
+		lyric_sample: {
+			original_language: "ar",
+			arabic: "عشان تعرف بس قديش بحب بلادي",
+			hebrew: "רק כדי שתדע כמה אני אוהב את ארצי.",
+			english_translation: "Just so you know how much I love my country.",
+		},
+		context: {
+			he: "בשיר העימות עם סיינט לבנט, שב ג׳דיד משתמש בדימוי של אבטיח כדי ללעוג לאופן שבו סמלים פלסטיניים מוצגים לקהל. לפי מידל איסט איי, השיר עורר ויכוח על מי מייצג פלסטינים החיים תחת כיבוש ומלחמה. העימות עוסק בייצוג תרבותי ואינו מציג עמדה מדינית ברורה.",
+			en: "In this diss aimed at Saint Levant, Shabjdeed uses watermelon imagery to mock how Palestinian symbols are presented to audiences. Middle East Eye documented the debate it sparked over who represents Palestinians living through occupation and war. The track disputes cultural representation without taking a clear policy position.",
+			sources: [
+				{
+					url: "https://www.middleeasteye.net/trending/shabjdeed-saint-levant-diss-track-who-gets-represent-palestine",
+					en: "Middle East Eye: how the track sparked a debate over Palestinian representation",
+					he: "מידל איסט איי: הוויכוח על ייצוג פלסטיני בעקבות השיר",
+				},
+			],
+		},
+		links: {
+			lyrics:
+				"https://paroles2chansons.lemonde.fr/paroles-shabjdeed/paroles-slv.html",
+			song_info: "https://music.apple.com/sg/album/slv-single/6795334026",
 		},
 	},
 ];
