@@ -28,7 +28,7 @@ const MANUAL_REVIEW_OVERRIDES: Record<
 		rationaleEn: string;
 		rationaleHe: string;
 		evidence?: string;
-		evidenceBasis?: EvidenceBasis;
+		basis?: EvidenceBasis;
 	}
 > = {
 	"aner (ענר)::יונה (yona / dove)": {
@@ -69,7 +69,7 @@ const MANUAL_REVIEW_OVERRIDES: Record<
 	"roy kornblum (רוי קורנבלום)::hey jew": {
 		category: "no_clear_resolution",
 		confidence: "high",
-		evidenceBasis: "full_lyrics",
+		basis: "full_lyrics",
 		rationaleEn:
 			"The verse makes a historical claim and calls for openly expressing Jewish identity, but proposes no settlement or future borders.",
 		rationaleHe:
@@ -80,7 +80,7 @@ const MANUAL_REVIEW_OVERRIDES: Record<
 		{
 			category: "no_clear_resolution",
 			confidence: "medium",
-			evidenceBasis: "full_lyrics",
+			basis: "full_lyrics",
 			rationaleEn:
 				"This rendition calls for solidarity and change without spelling out a conflict settlement.",
 			rationaleHe: "הגרסה קוראת לסולידריות ולשינוי בלי לפרט הסדר לסכסוך.",
@@ -131,11 +131,11 @@ const MANUAL_REVIEW_OVERRIDES: Record<
 	"big rigs::falasteen flow": {
 		category: "insufficient_evidence",
 		confidence: "low",
+		basis: "catalog_excerpt",
 		rationaleEn:
-			"The recording is documented, but the lyrics could not be independently verified; no resolution category can be established.",
-		rationaleHe:
-			"ההקלטה מתועדת, אך מילות השיר לא אומתו באופן עצמאי; אי אפשר לקבוע קטגוריית פתרון.",
-		evidence: "",
+			"The verified excerpt imagines children laughing; it does not describe a political settlement.",
+		rationaleHe: "הקטע שאומת מדמיין ילדים צוחקים, אך אינו מתאר הסדר מדיני.",
+		evidence: "The victory will be the children's laughter.",
 	},
 	"urthboy & moe omran::father": {
 		category: "no_clear_resolution",
@@ -158,6 +158,7 @@ const MANUAL_REVIEW_OVERRIDES: Record<
 	"maysa daw (ميسا ضو)::enough": {
 		category: "no_clear_resolution",
 		confidence: "high",
+		basis: "full_lyrics",
 		rationaleEn:
 			"The lyrics challenge deprivation and loss of homes without proposing a political settlement.",
 		rationaleHe:
@@ -1045,7 +1046,7 @@ async function main() {
 		return {
 			...reviewed,
 			evidence: reviewed.evidence.slice(0, 110),
-			basis: reviewed.evidenceBasis ?? input.basis,
+			basis: reviewed.basis ?? input.basis,
 			sourceUrl: input.song.links?.lyrics,
 		};
 	});

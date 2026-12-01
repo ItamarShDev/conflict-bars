@@ -7,9 +7,14 @@ export const bigRigs2020s = [
 		published_date: "2024-01-03",
 		language: "English",
 		political_leaning: "unknown",
+		lyric_sample: {
+			original_language: "en",
+			hebrew: "הניצחון יהיה צחוק הילדים.",
+			english_translation: "The victory will be the children's laughter.",
+		},
 		context: {
-			en: "Hot Press connects this hip-hop recording to the Palestinian family histories of Big Rigs (now billed as Steph Rigs) and producer Sereen, including displacement in 1948. The full lyrics have not been independently verified.",
-			he: "הוט פרס קושר את הקלטת ההיפ־הופ לסיפורי המשפחות הפלסטיניות של ביג ריגס (כיום סטף ריגס) ושל המפיקה סירין, לרבות עקירה ב־1948. מילות השיר המלאות לא אומתו באופן עצמאי.",
+			en: "The line imagines victory as children laughing. Hot Press connects the recording to the Palestinian family histories of Big Rigs (now billed as Steph Rigs) and producer Sereen, including displacement in 1948.",
+			he: "השורה מדמיינת ניצחון כצחוק של ילדים. הוט פרס קושר את ההקלטה לסיפורי המשפחות הפלסטיניות של ביג ריגס (כיום סטף ריגס) ושל המפיקה סירין, לרבות עקירה ב־1948.",
 			sources: [
 				{
 					url: "https://www.hotpress.com/music/watch-australia-based-irish-palestinian-rapper-big-rigs-shares-powerful-track-falasteen-flow-23005851",
@@ -19,6 +24,8 @@ export const bigRigs2020s = [
 			],
 		},
 		links: {
+			lyrics:
+				"https://www.youtube.com/watch?v=-oxIWghgaaQ&lc=UgwFWm30P0aPl8iWtNN4AaABAg",
 			song_info:
 				"https://music.apple.com/us/album/falasteen-flow-single/1724061553",
 		},
