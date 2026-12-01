@@ -21,6 +21,17 @@ export const artistPoliticalAffiliation: Record<
 		affiliation: "Unknown",
 		notes: "Rap collaboration with a Gaza music teacher and his students.",
 	},
+	"Free Radicals": {
+		era: "2020s",
+		affiliation: "Unknown",
+		notes: "Houston collective collaborating with Gaza rapper Prince Alfarra.",
+	},
+	HEARTBEAT: {
+		era: "2010s",
+		affiliation: "Unknown",
+		notes:
+			"Israeli–Palestinian youth music collective featuring rapper Moody Kablawi.",
+	},
 	"Fawzi (فوزي)": {
 		era: "2020s–present",
 		affiliation: "Unknown",

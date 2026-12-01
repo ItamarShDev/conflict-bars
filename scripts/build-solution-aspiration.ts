@@ -95,6 +95,50 @@ const MANUAL_REVIEW_OVERRIDES: Record<
 			"הרצועה קוראת להכרה, להנצחה ולמתן דין וחשבון, אך אינה מתווה הסדר מדיני.",
 		evidence: "יש היום בעזה כמה אלפי ירדן ביבסים",
 	},
+	"free radicals::checkpoint / dompass / hajiz": {
+		category: "exclusive_or_opposed",
+		confidence: "medium",
+		rationaleEn:
+			"Prince Alfarra rejects peace under the conditions he describes and tells those he addresses not to expect to remain there forever.",
+		rationaleHe:
+			"פרינס אלפארה דוחה שלום בתנאים שהוא מתאר ואומר למי שאליהם הוא פונה שלא יצפו להישאר שם לנצח.",
+		evidence: "wish peace or surrender to its tyranny?",
+	},
+	"heartbeat::bukra fi mishmish": {
+		category: "peaceful_resolution",
+		confidence: "medium",
+		rationaleEn:
+			"The verses envision people living together after walls come down, without proposing a political structure.",
+		rationaleHe:
+			"בתי השיר מדמיינים חיים משותפים לאחר נפילת החומות, בלי להציע מבנה מדיני.",
+		evidence: "We'll break down the walls",
+	},
+	"heartbeat::the wall": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		rationaleEn:
+			"The song objects to separation and fear but does not describe a settlement.",
+		rationaleHe: "השיר מתנגד להפרדה ולפחד, אך אינו מתאר הסדר מדיני.",
+		evidence: "The wall is built to keep us apart.",
+	},
+	"heartbeat::city rising": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		rationaleEn:
+			"The chorus favors a collective voice over gunfire, but the song does not propose a resolution to the conflict.",
+		rationaleHe:
+			"הפזמון מעדיף קול משותף על פני ירי, אך השיר אינו מציע פתרון לסכסוך.",
+		evidence: "a sound that is stronger than the gun",
+	},
+	"shabjdeed (شبجديد)::seer sa3 (سير صاع)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		rationaleEn:
+			"The fictional narrator is stopped by a soldier; the lyrics do not set out a political settlement.",
+		rationaleHe:
+			"חייל עוצר את הדובר בסצנה הבדיונית; המילים אינן מתוות הסדר מדיני.",
+		evidence: "كل يوم نرجع متر ورا",
+	},
 	"danny jin::bisan": {
 		category: "no_clear_resolution",
 		confidence: "high",
