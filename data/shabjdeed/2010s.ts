@@ -2,6 +2,41 @@ import type { FileSongList } from "../../timeline/types";
 
 export const shabjdeed2010s = [
 	{
+		name: "Tab Hal (طب هل / So, Is It?)",
+		artist: "Shabjdeed (شبجديد)",
+		collaborators: ["Dakn", "Al Nather (النثر)"],
+		language: "Arabic",
+		published_date: "2018-02-24",
+		political_leaning: "left",
+		lyric_sample: {
+			original_language: "ar",
+			arabic: "في طوابير على الدور نتصفّت",
+			hebrew: "יש תורים, ואנחנו מסתדרים בתור.",
+			english_translation: "There are queues; we line up for our turn.",
+		},
+		context: {
+			he: "הדובר מתאר יציאה לעבודה לפנות בוקר והמתנה בתור. החוקר לית׳ אבו אל־פול קורא את הסצנה כתיאור של מעבר יומיומי במחסום ישראלי, ומראה כיצד השיר מטיל ספק במה שהבטיח תהליך אוסלו. השיר אינו מציע הסדר חלופי.",
+			en: "The narrator gets up before dawn for work and waits in line. Researcher Laith Abu El Foul reads the scene as an account of a daily crossing at an Israeli checkpoint and shows how the song questions the promises of the Oslo process without offering an alternative settlement.",
+			sources: [
+				{
+					url: "https://doi.org/10.1080/0377919X.2025.2520187",
+					en: "Journal of Palestine Studies: checkpoint and Oslo imagery in Tab Hal",
+					he: "Journal of Palestine Studies: המחסום ותהליך אוסלו ב־Tab Hal",
+				},
+				{
+					url: "https://music.apple.com/il/song/tab-hal-feat-dakn/1472789073",
+					en: "Apple Music: later EP release and credits",
+					he: "אפל מיוזיק: ההוצאה המאוחרת באי־פי והקרדיטים",
+				},
+			],
+		},
+		links: {
+			lyrics:
+				"https://www.lirikcinta.com/s/shabjdeed-%d8%b4%d8%a8-%d8%ac%d8%af%d9%8a%d8%af/tab-hal-%d8%b7%d8%a8-%d9%87%d9%84-shabjdeed-%d8%b4%d8%a8-%d8%ac%d8%af%d9%8a%d8%af/",
+			song_info: "https://soundcloud.com/bltnm/bmgjq7blli72",
+		},
+	},
+	{
 		name: "Ya Balad (يا بلد / Oh Country)",
 		artist: "Shabjdeed (شبجديد)",
 		collaborators: ["Al Nather (النثر)"],
