@@ -1368,8 +1368,7 @@ export const solutionAspirationAnnotations: Record<
 			he: "המילים מתארות את המחיר האישי של החזרה מהמלחמה, ולא מציעות הסדר מדיני.",
 		},
 		evidence: "אבל מי שאני מכיר יצא למלחמה ולא חזר",
-		sourceUrl:
-			"https://shironet.mako.co.il/artist?lang=1&prfid=22957&type=lyrics&wrkid=67356",
+		sourceUrl: "https://www.youtube.com/watch?v=VPygPoaPgz0",
 	},
 	"ravid plotnik (רביד פלוטניק)::גלות לוס אנג'לס (galut los angeles / los angeles exile)":
 		{
