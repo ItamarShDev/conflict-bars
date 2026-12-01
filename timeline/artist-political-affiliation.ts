@@ -6,6 +6,21 @@ export const artistPoliticalAffiliation: Record<
 		notes: string;
 	}
 > = {
+	"Aner (ענר)": {
+		era: "2020s",
+		affiliation: "Unknown",
+		notes: "Israeli rapper Aner Shapira.",
+	},
+	"Roy Kornblum (רוי קורנבלום)": {
+		era: "2020s",
+		affiliation: "Unknown",
+		notes: "Israeli rapper Roy Kornblum.",
+	},
+	"Alia Sharrief, Ahmed Muin Abu Amsha & Gaza Birds Singing": {
+		era: "2020s",
+		affiliation: "Unknown",
+		notes: "Rap collaboration with a Gaza music teacher and his students.",
+	},
 	"Free Radicals": {
 		era: "2020s",
 		affiliation: "Unknown",
