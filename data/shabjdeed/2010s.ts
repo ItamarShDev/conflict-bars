@@ -15,8 +15,8 @@ export const shabjdeed2010s = [
 			english_translation: "There are queues; we line up for our turn.",
 		},
 		context: {
-			he: "הדובר מתאר יציאה לעבודה לפנות בוקר והמתנה בתור. החוקר לית׳ אבו אל־פול קורא את הסצנה כתיאור של מעבר יומיומי במחסום ישראלי, ומראה כיצד השיר מטיל ספק במה שהבטיח תהליך אוסלו. השיר אינו מציע הסדר חלופי.",
-			en: "The narrator gets up before dawn for work and waits in line. Researcher Laith Abu El Foul reads the scene as an account of a daily crossing at an Israeli checkpoint and shows how the song questions the promises of the Oslo process without offering an alternative settlement.",
+			he: "הדובר מתאר יציאה לעבודה לפנות בוקר והמתנה בתור. החוקר לוקמאן אבו אל־פול קורא את הסצנה כתיאור של מעבר יומיומי במחסום ישראלי, ומראה כיצד השיר מטיל ספק במה שהבטיח תהליך אוסלו. השיר אינו מציע הסדר חלופי.",
+			en: "The narrator gets up before dawn for work and waits in line. Researcher Luqman Abu El Foul reads the scene as an account of a daily crossing at an Israeli checkpoint and shows how the song questions the promises of the Oslo process without offering an alternative settlement.",
 			sources: [
 				{
 					url: "https://doi.org/10.1080/0377919X.2025.2520187",
