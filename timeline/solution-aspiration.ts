@@ -28,6 +28,89 @@ export const solutionAspirationAnnotations: Record<
 	string,
 	SolutionAspirationAnnotation
 > = {
+	"aner (ענר)::יונה (yona / dove)": {
+		category: "peaceful_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		rationale: {
+			en: "The narrator rejects taking up arms as a route to belonging and wishes for quiet, without proposing a settlement.",
+			he: "הדובר אינו רואה בנשיאת נשק דרך להרגיש שייך, והוא מייחל לשקט בלי להציע הסדר.",
+		},
+		evidence: "שנים אני חולם לראות הכל פה שקט",
+		sourceUrl:
+			"https://www.lirikcinta.com/a/aner-il-%d7%a2%d7%a0%d7%a8/yona-%d7%99%d7%95%d7%a0%d7%94-aner-il-%d7%a2%d7%a0%d7%a8/",
+	},
+	"aner (ענר)::עגלה בירידה (agala beyeridah / cart rolling downhill)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		rationale: {
+			en: "The song critiques a culture of war but does not propose a conflict settlement.",
+			he: "השיר מותח ביקורת על תרבות מלחמה, אך אינו מציע הסדר לסכסוך.",
+		},
+		evidence: "תרבות מלחמה זה לחיות או למות בחיים על החרב",
+		sourceUrl:
+			"https://www.lirikcinta.com/a/aner-il-%d7%a2%d7%a0%d7%a8/agala-beyerida-%d7%a2%d7%92%d7%9c%d7%94-%d7%91%d7%99%d7%a8%d7%99%d7%93%d7%94-aner-il-%d7%a2%d7%a0%d7%a8/",
+	},
+	"aner (ענר)::נשאר מאחור (nishar meachor / left behind)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		rationale: {
+			en: "The lyrics question individual military duty without advancing a collective political solution.",
+			he: "המילים מטילות ספק בחובת השירות של היחיד בלי להציע פתרון מדיני כולל.",
+		},
+		evidence: "אולי עריק זה פשוט נאמנות לעצמך",
+		sourceUrl:
+			"https://www.lirikcinta.com/a/aner-il-%d7%a2%d7%a0%d7%a8/nishar-meachor-aner-il-%d7%a2%d7%a0%d7%a8/",
+	},
+	"aner (ענר)::מאמין סתם (ma'amin stam / just believe)": {
+		category: "no_clear_resolution",
+		confidence: "medium",
+		evidenceBasis: "full_lyrics",
+		rationale: {
+			en: "The quoted lyrics reject hatred and appeal to humanity without specifying a settlement.",
+			he: "המילים המצוטטות דוחות שנאה ופונות לאנושיות המשותפת בלי לפרט הסדר מדיני.",
+		},
+		evidence: "למה כל המלחמה הרי בניכם מתים?",
+		sourceUrl:
+			"https://azlyrics.biz/other/%d7%a2%d7%a0%d7%a8-lyrics/%d7%a2%d7%a0%d7%a8-maamin-stam-aner-il-lyrics/",
+	},
+	"roy kornblum (רוי קורנבלום)::hey jew": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		rationale: {
+			en: "The verse makes a historical claim and calls for openly expressing Jewish identity, but proposes no settlement or future borders.",
+			he: "הבית מעלה טענה היסטורית וקורא לבטא זהות יהודית בגאווה, אך אינו מציע הסדר או גבולות עתידיים.",
+		},
+		evidence: "They'll call it war crimes, or Palestine, or the IDF",
+		sourceUrl:
+			"https://downloadmp3flac.com/songs/hey-jew-by-roy-kornblum-rvy-qvrnblvm",
+	},
+	"alia sharrief, ahmed muin abu amsha & gaza birds singing::drone song (drones)":
+		{
+			category: "no_clear_resolution",
+			confidence: "medium",
+			evidenceBasis: "full_lyrics",
+			rationale: {
+				en: "This rendition calls for solidarity and change without spelling out a conflict settlement.",
+				he: "הגרסה קוראת לסולידריות ולשינוי בלי לפרט הסדר לסכסוך.",
+			},
+			evidence: "A drone? A missile?",
+			sourceUrl: "https://www.youtube.com/watch?v=tU5l5GOtTWQ",
+		},
+	"regev baruch (רגב ברוך)::שואת עזה (sho'at aza / the gaza holocaust)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		rationale: {
+			en: "The track calls for recognition, remembrance and accountability without setting out a political settlement.",
+			he: "הרצועה קוראת להכרה, להנצחה ולמתן דין וחשבון, אך אינה מתווה הסדר מדיני.",
+		},
+		evidence: "יש היום בעזה כמה אלפי ירדן ביבסים",
+		sourceUrl: "https://www.antiwarsongs.org/canzone.php?id=70731&lang=en",
+	},
 	"big rigs::falasteen flow": {
 		category: "insufficient_evidence",
 		confidence: "low",
@@ -71,8 +154,7 @@ export const solutionAspirationAnnotations: Record<
 			he: "המילים מוחות על שלילת זכויות ואובדן בתים בלי להציע הסדר מדיני.",
 		},
 		evidence: "مين هادم داري؟",
-		sourceUrl:
-			"https://lirik.web.id/m/maysa-daw/lirik-lagu-maysa-daw-enough/",
+		sourceUrl: "https://lirik.web.id/m/maysa-daw/lirik-lagu-maysa-daw-enough/",
 	},
 	"47soul (٤٧ سول)::intro to shamstep": {
 		category: "no_clear_resolution",

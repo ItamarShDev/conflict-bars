@@ -30,6 +30,68 @@ const MANUAL_REVIEW_OVERRIDES: Record<
 		evidence?: string;
 	}
 > = {
+	"aner (ענר)::יונה (yona / dove)": {
+		category: "peaceful_resolution",
+		confidence: "high",
+		rationaleEn:
+			"The narrator rejects taking up arms as a route to belonging and wishes for quiet, without proposing a settlement.",
+		rationaleHe:
+			"הדובר אינו רואה בנשיאת נשק דרך להרגיש שייך, והוא מייחל לשקט בלי להציע הסדר.",
+		evidence: "שנים אני חולם לראות הכל פה שקט",
+	},
+	"aner (ענר)::עגלה בירידה (agala beyeridah / cart rolling downhill)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		rationaleEn:
+			"The song critiques a culture of war but does not propose a conflict settlement.",
+		rationaleHe: "השיר מותח ביקורת על תרבות מלחמה, אך אינו מציע הסדר לסכסוך.",
+		evidence: "תרבות מלחמה זה לחיות או למות בחיים על החרב",
+	},
+	"aner (ענר)::נשאר מאחור (nishar meachor / left behind)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		rationaleEn:
+			"The lyrics question individual military duty without advancing a collective political solution.",
+		rationaleHe:
+			"המילים מטילות ספק בחובת השירות של היחיד בלי להציע פתרון מדיני כולל.",
+		evidence: "אולי עריק זה פשוט נאמנות לעצמך",
+	},
+	"aner (ענר)::מאמין סתם (ma'amin stam / just believe)": {
+		category: "no_clear_resolution",
+		confidence: "medium",
+		rationaleEn:
+			"The quoted lyrics reject hatred and appeal to humanity without specifying a settlement.",
+		rationaleHe:
+			"המילים המצוטטות דוחות שנאה ופונות לאנושיות המשותפת בלי לפרט הסדר מדיני.",
+		evidence: "למה כל המלחמה הרי בניכם מתים?",
+	},
+	"roy kornblum (רוי קורנבלום)::hey jew": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		rationaleEn:
+			"The verse makes a historical claim and calls for openly expressing Jewish identity, but proposes no settlement or future borders.",
+		rationaleHe:
+			"הבית מעלה טענה היסטורית וקורא לבטא זהות יהודית בגאווה, אך אינו מציע הסדר או גבולות עתידיים.",
+		evidence: "They'll call it war crimes, or Palestine, or the IDF",
+	},
+	"alia sharrief, ahmed muin abu amsha & gaza birds singing::drone song (drones)":
+		{
+			category: "no_clear_resolution",
+			confidence: "medium",
+			rationaleEn:
+				"This rendition calls for solidarity and change without spelling out a conflict settlement.",
+			rationaleHe: "הגרסה קוראת לסולידריות ולשינוי בלי לפרט הסדר לסכסוך.",
+			evidence: "A drone? A missile?",
+		},
+	"regev baruch (רגב ברוך)::שואת עזה (sho'at aza / the gaza holocaust)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		rationaleEn:
+			"The track calls for recognition, remembrance and accountability without setting out a political settlement.",
+		rationaleHe:
+			"הרצועה קוראת להכרה, להנצחה ולמתן דין וחשבון, אך אינה מתווה הסדר מדיני.",
+		evidence: "יש היום בעזה כמה אלפי ירדן ביבסים",
+	},
 	"haykal (هيكل)::innahu": {
 		category: "exclusive_or_opposed",
 		confidence: "high",

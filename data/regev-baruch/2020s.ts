@@ -97,4 +97,37 @@ export const regevBaruch2020s = [
 			song_info: "https://regevbaruch.bandcamp.com/album/super-sparta",
 		},
 	},
+	{
+		name: "שואת עזה (Sho'at Aza / The Gaza Holocaust)",
+		artist: "Regev Baruch (רגב ברוך)",
+		language: "Hebrew",
+		published_date: "2026-08-16",
+		political_leaning: "left",
+		lyric_sample: {
+			original_language: "he",
+			hebrew: "יש היום בעזה כמה אלפי ירדן ביבסים",
+			english_translation:
+				"There are several thousand Yarden Bibases in Gaza today.",
+		},
+		context: {
+			en: "Baruch begins with his response to Israeli hostage Yarden Bibas returning from Gaza, then asks listeners to extend that empathy to bereaved Palestinians. The title's Holocaust analogy is Baruch's; +972 Magazine discusses how the track links Israeli and Palestinian grief.",
+			he: "ברוך פותח בתגובה שלו לחזרתו של החטוף הישראלי ירדן ביבס מעזה, ואז מבקש מהמאזינים להפנות אמפתיה דומה לפלסטינים שאיבדו את משפחותיהם. ההשוואה לשואה בשם השיר היא של ברוך; מגזין 972+ דן בחיבור שעושה הרצועה בין אבל ישראלי לפלסטיני.",
+			sources: [
+				{
+					url: "https://www.972mag.com/israeli-music-regev-baruch-super-sparta/",
+					en: "+972 Magazine: the track and album context",
+					he: "מגזין 972+: הרצועה והקשרה באלבום",
+				},
+				{
+					url: "https://www.bbc.com/news/articles/ce85enjjlzro",
+					en: "BBC: Bibas's release from captivity",
+					he: "בי־בי־סי: שחרורו של ביבס מהשבי",
+				},
+			],
+		},
+		links: {
+			lyrics: "https://www.antiwarsongs.org/canzone.php?id=70731&lang=en",
+			song_info: "https://regevbaruch.bandcamp.com/album/super-sparta",
+		},
+	},
 ] satisfies FileSongList;
