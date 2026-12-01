@@ -65,6 +65,35 @@ export const shabjdeed2010s = [
 		},
 	},
 	{
+		name: "Seer Sa3 (سير صاع)",
+		artist: "Shabjdeed (شبجديد)",
+		collaborators: ["Al Nather (النثر)"],
+		language: "Arabic",
+		published_date: "2017-12-23",
+		political_leaning: "unknown",
+		lyric_sample: {
+			original_language: "ar",
+			arabic: "كل يوم نرجع متر ورا",
+			hebrew: "כל יום אנחנו נסוגים מטר.",
+			english_translation: "Every day we move a meter back.",
+		},
+		context: {
+			en: "The line about losing ground sits alongside a soldier stopping the narrator and an image of a blue ID. In the context of Israeli movement controls in the West Bank, those details evoke being stopped and identified. The label describes the scene as fictional; the song does not set out a political program.",
+			he: "השורה על הנסיגה מופיעה לצד תיאור של חייל שעוצר את הדובר ודימוי של תעודת זהות כחולה. בהקשר של מגבלות התנועה שמטילה ישראל בגדה המערבית, הפרטים מעוררים תחושה של עצירה ובדיקת זהות. הלייבל מציג את הסצנה כבדיונית, והשיר אינו מתווה תוכנית מדינית.",
+			sources: [
+				{
+					url: "https://www.unocha.org/publications/report/occupied-palestinian-territory/humanitarian-impact-20-years-barrier-december-2022",
+					en: "UN OCHA: the West Bank barrier and movement restrictions",
+					he: "או״ם: גדר ההפרדה ומגבלות התנועה בגדה המערבית",
+				},
+			],
+		},
+		links: {
+			lyrics: "https://bltnm.bandcamp.com/track/seer-sa3",
+			song_info: "https://soundcloud.com/bltnm/seer_sa3",
+		},
+	},
+	{
 		name: "Mtaktak (متكتك)",
 		artist: "Shabjdeed (شبجديد)",
 		collaborators: ["Al Nather (النثر)"],
