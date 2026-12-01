@@ -57,6 +57,59 @@ const MANUAL_REVIEW_OVERRIDES: Record<
 			"בקטע המדובר מתוארת חירות שווה לבעלי זהויות שונות, ללא קביעת גבולות או מבנה מדיני.",
 		evidence: "I dream of a place where we are all free",
 	},
+	"fawzi & al nather::visa (فيزا)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		rationaleEn:
+			"The lyrics criticize travel and touring barriers without proposing a political settlement.",
+		rationaleHe:
+			"המילים מבקרות מגבלות נסיעה והופעות בחו״ל, בלי להציע הסדר מדיני.",
+		evidence: "بعمان اصبح فنان بس الجسر بيعرفناش",
+	},
+	"noam tsuriely (נועם צוריאלי)::מי אתה (mi ata / who are you?)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		rationaleEn:
+			"The lyrics describe the personal cost of returning from war, not a political settlement.",
+		rationaleHe:
+			"המילים מתארות את המחיר האישי של החזרה מהמלחמה, ולא מציעות הסדר מדיני.",
+		evidence: "אבל מי שאני מכיר יצא למלחמה ולא חזר",
+	},
+	"ravid plotnik (רביד פלוטניק)::גלות לוס אנג'לס (galut los angeles / los angeles exile)":
+		{
+			category: "no_clear_resolution",
+			confidence: "high",
+			rationaleEn:
+				"The lyrics ask what it costs to stay attached to a homeland but offer no settlement.",
+			rationaleHe:
+				"המילים שואלות מה מחיר הקשר למולדת, אך אינן מציעות הסדר מדיני.",
+			evidence: "מה מחיר האדמה? דם ומלחמה",
+		},
+	"wari & abhmada::naja (نجا / survived)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		rationaleEn:
+			"The lyrics describe checkpoints and wartime survival without proposing a political resolution.",
+		rationaleHe:
+			"המילים מתארות מחסומים והישרדות במלחמה, בלי להציע פתרון מדיני.",
+		evidence: "مش ناقصنا حاجز نقطة تفتيش",
+	},
+	"wari::baseta": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		rationaleEn:
+			"The refrain describes blocked travel without proposing a political settlement.",
+		rationaleHe: "הפזמון מתאר דרכי יציאה חסומות בלי להציע הסדר מדיני.",
+		evidence: "لا طُلنا معبر ولا مينا",
+	},
+	"wari::7bib allah (حبيب الله)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		rationaleEn:
+			"The lyrics describe living through bombardment without proposing a political settlement.",
+		rationaleHe: "המילים מתארות חיים תחת הפגזה בלי להציע הסדר מדיני.",
+		evidence: "توصفني ؟ فش وصِف من تحت القَصِف",
+	},
 	"haykal (هيكل)::innahu": {
 		category: "exclusive_or_opposed",
 		confidence: "high",

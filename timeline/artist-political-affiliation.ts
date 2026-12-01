@@ -725,6 +725,21 @@ export const artistPoliticalAffiliation: Record<
 		affiliation: "Unknown",
 		notes: "Palestinian-American rapper and recording artist.",
 	},
+	"Fawzi & Al Nather": {
+		era: "2020s",
+		affiliation: "Unknown",
+		notes: "Palestinian rapper and producer collaborating through BLTNM.",
+	},
+	WARI: {
+		era: "2020s",
+		affiliation: "Unknown",
+		notes: "Palestinian rapper from Gaza, also known as Wa3ri.",
+	},
+	"WARI & Abhmada": {
+		era: "2020s",
+		affiliation: "Unknown",
+		notes: "Palestinian collaborators on Gaza's Manjam Records.",
+	},
 	"Abe Batshon": {
 		era: "2020s",
 		affiliation: "Unknown",
