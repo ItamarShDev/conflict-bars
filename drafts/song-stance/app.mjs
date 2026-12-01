@@ -84,11 +84,11 @@ const copy = {
 			],
 			[
 				"Unclear is not center",
-				"Use unclear for insufficient evidence, satire or conflicting quoted voices. A centrist position would need positive evidence; it is not a fallback.",
+				"Use unclear when the Israeli dove/hawk question is relevant but the evidence does not establish a position, for example because lyrics are sparse, satirical or quote conflicting voices. Center needs positive evidence; it is not a fallback.",
 			],
 			[
-				"Not applicable is not apolitical",
-				"A Palestinian or Gazan song can be political without mapping to the Israeli axis. This decision is made per song, never automatically from an artist's origin.",
+				"Outside the Israeli axis is not apolitical",
+				"The filter ‘Not on Israeli left–right axis’ means the evidenced political question is different, such as leaving home or local corruption—not merely that lyrics are sparse. This is a provisional reading per song; a performer's origin never determines it. Any scene can produce a song that does address Israeli dove/hawk policy.",
 			],
 			[
 				"Scene is a separate dimension",
@@ -179,11 +179,11 @@ const copy = {
 			],
 			[
 				"לא ברור אינו מרכז",
-				"משתמשים בלא ברור כשהראיות חסרות, כשיש סאטירה או כשמצוטטים קולות מנוגדים. עמדת מרכז מצריכה ראיה חיובית; היא אינה ברירת מחדל.",
+				"משתמשים בלא ברור כשהשאלה על הציר הישראלי של יוניות מול ניציות רלוונטית, אך הראיות אינן מבססות עמדה, למשל כשהקטע קצר, סאטירי או מצטט קולות מנוגדים. עמדת מרכז מצריכה ראיה חיובית; היא אינה ברירת מחדל.",
 			],
 			[
-				"לא ישים אינו א־פוליטי",
-				"שיר פלסטיני או עזתי יכול להיות פוליטי בלי להתאים לציר הישראלי. זו החלטה לכל שיר, ולא מסקנה אוטומטית ממוצא האמן.",
+				"מחוץ לציר הישראלי אינו א־פוליטי",
+				"המסנן ׳לא על ציר שמאל–ימין ישראלי׳ מציין שהשאלה הפוליטית הנתמכת בראיות שונה, למשל עזיבת הבית או שחיתות מקומית — ולא רק שהקטע קצר. זו קריאה זמנית לכל שיר; מוצא המבצע לעולם אינו קובע אותה. מכל סצנה יכול לצאת שיר שעוסק במדיניות ישראלית יונית או ניצית.",
 			],
 			[
 				"סצנה היא ממד נפרד",

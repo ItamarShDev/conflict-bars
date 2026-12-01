@@ -123,16 +123,16 @@ export const songs = [
 			he: "לכל מי שרוצה לעזוב את פלסטין.",
 		},
 		explanation: {
-			en: "The address to people considering leaving Palestine supports a theme of belonging and exile; this excerpt does not justify placing the song on Israel's left–right axis.",
-			he: "הפנייה למי ששוקלים לעזוב את פלסטין תומכת בזיהוי שייכות וגלות כנושא; הקטע אינו מצדיק מיקום של השיר על ציר השמאל–ימין הישראלי.",
+			en: "The address to people considering leaving Palestine poses a belonging/exile question rather than an Israeli dove/hawk policy choice, so the draft places this subject—not the performer's identity—outside that axis.",
+			he: "הפנייה למי ששוקלים לעזוב את פלסטין מציגה שאלה של שייכות וגלות ולא בחירה במדיניות ישראלית יונית או ניצית, ולכן הטיוטה מסמנת את הנושא — לא את זהות המבצע — כמחוץ לציר הזה.",
 		},
 		context: {
 			en: "A Gaza rap archive supplies the original text. The catalog links the release to exile and restrictions on movement; the excerpt itself names no faction.",
 			he: "ארכיון הראפ מעזה מספק את המקור. הקטלוג מקשר את השיר לגלות ולהגבלות תנועה; הקטע עצמו אינו מזכיר ארגון פוליטי.",
 		},
 		boundary: {
-			en: "Outside this axis ≠ apolitical. Gaza / Palestinian scene is separate from ideology; no PLO or other faction affiliation is asserted.",
-			he: "מחוץ לציר אינו א־פוליטי. סצנה עזתית / פלסטינית נפרדת מאידאולוגיה; אין כאן קביעה על שיוך לאש״ף או לארגון אחר.",
+			en: "Outside this axis ≠ apolitical. Belonging/exile is the evidenced question here; the label is not a fallback for missing lyrics or a consequence of being Palestinian or from Gaza. Fuller lyrics that address Israeli dove/hawk policy could change this provisional reading. No settlement position, PLO membership or other faction affiliation is asserted.",
+			he: "מחוץ לציר אינו א־פוליטי. שייכות וגלות הן השאלה הנתמכת כאן; הסיווג אינו ברירת מחדל למילים חסרות ואינו תוצאה של זהות פלסטינית או מוצא מעזה. מילים נוספות העוסקות במדיניות ישראלית יונית או ניצית עשויות לשנות את הקריאה הזמנית. אין כאן קביעה על עמדה לגבי הסדר מדיני, חברות באש״ף או שיוך לארגון אחר.",
 		},
 		lyrics: "https://iremam-base.cnrs.fr/gaza_rap/tofangaza.htm",
 		recording: "https://www.youtube.com/watch?v=enGqBVQyrzk",
@@ -155,16 +155,16 @@ export const songs = [
 			he: "וכתם השחיתות נמצא אצלנו בכל מקום.",
 		},
 		explanation: {
-			en: "The line criticizes corruption around the speaker, but does not establish an Israeli left–right position or identify which political organization he supports.",
-			he: "השורה מבקרת שחיתות סביב הדובר, אך אינה מבססת מיקום בציר השמאל–ימין הישראלי או מזהה ארגון פוליטי שבו הוא תומך.",
+			en: "The line's local-corruption criticism cuts across Israeli dove/hawk positions, so the draft places this subject—not the performer's identity—outside that axis.",
+			he: "הביקורת בשורה על שחיתות מקומית חוצה עמדות יוניות וניציות בישראל, ולכן הטיוטה מסמנת את הנושא — לא את זהות המבצע — כמחוץ לציר הזה.",
 		},
 		context: {
 			en: "The Gaza track also invokes the blockade in its chorus, according to the catalog; criticism of local governance is not evidence of faction membership.",
 			he: "לפי הקטלוג, השיר העזתי מזכיר גם את המצור בפזמון; ביקורת על ממשל מקומי אינה ראיה לחברות בארגון.",
 		},
 		boundary: {
-			en: "The theme is evidenced, but any position on a political settlement remains unclear. Geography and evidence strength are independent fields.",
-			he: "הנושא נתמך בקטע, אך העמדה לגבי הסדר מדיני נותרת לא ברורה. גאוגרפיה ועוצמת הראיות הן שדות נפרדים.",
+			en: "‘Outside’ describes a different political question—accountability for local corruption—not insufficient evidence of an Israeli dove/hawk position. The excerpt leaves settlement policy and faction affiliation unassessed; those unknowns are not the reason for this label. The same subject would get this provisional reading regardless of the performer's identity; fuller lyrics addressing Israeli dove/hawk policy would require reassessment.",
+			he: "׳מחוץ לציר׳ מתאר שאלה פוליטית אחרת — אחריות לשחיתות מקומית — ולא חוסר ראיות לעמדה יונית או ניצית בישראל. הקטע אינו מאפשר להעריך מדיניות לגבי הסדר מדיני או שיוך ארגוני; הפרטים החסרים האלה אינם הסיבה לסיווג. אותו נושא היה מקבל את הקריאה הזמנית הזאת בלי קשר לזהות המבצע; מילים נוספות העוסקות במדיניות ישראלית יונית או ניצית יחייבו בחינה מחדש.",
 		},
 		lyrics: "https://soundcloud.com/tarek-vf/l582bg6bvgkk",
 		sceneSource:
