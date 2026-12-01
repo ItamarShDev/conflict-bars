@@ -8,7 +8,7 @@ export const shiroto2020s = [
 		political_leaning: "left",
 		lyric_sample: {
 			original_language: "he",
-			hebrew: "ודייגים בעזה עם סירות קשורות למזח",
+			hebrew: "ודייגים בעזה, עם סירות קשורות למזח",
 			english_translation: "And fishermen in Gaza with boats tied to the pier.",
 		},
 		context: {
@@ -23,7 +23,8 @@ export const shiroto2020s = [
 			],
 		},
 		links: {
-			lyrics: "https://patiphon.co.il/music/llk2275DLD",
+			lyrics:
+				"https://www.lirikcinta.com/s/shiroto-%d7%a9%d7%99%d7%a8%d7%95%d7%98%d7%95/namuch-%d7%a0%d7%9e%d7%95%d7%9a-shiroto-%d7%a9%d7%99%d7%a8%d7%95%d7%98%d7%95/",
 			song_info: "https://open.spotify.com/album/68YGRVl4fF4whGfSP0Arj0",
 		},
 	},

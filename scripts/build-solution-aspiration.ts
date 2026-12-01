@@ -37,7 +37,7 @@ const REVIEWED_ANNOTATIONS: Partial<
 		category: "no_clear_resolution",
 		confidence: "high",
 		basis: "full_lyrics",
-		evidence: "ודייגים בעזה עם סירות קשורות למזח",
+		evidence: "ודייגים בעזה, עם סירות קשורות למזח",
 		rationaleEn:
 			"Criticism of occupation and restricted fishing does not specify a political settlement.",
 		rationaleHe: "הביקורת על הכיבוש והגבלות הדיג אינה כוללת הצעה להסדר מדיני.",

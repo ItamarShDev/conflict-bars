@@ -44,8 +44,9 @@ export const solutionAspirationAnnotations: Record<
 		category: "no_clear_resolution",
 		confidence: "high",
 		evidenceBasis: "full_lyrics",
-		evidence: "ודייגים בעזה עם סירות קשורות למזח",
-		sourceUrl: "https://patiphon.co.il/music/llk2275DLD",
+		evidence: "ודייגים בעזה, עם סירות קשורות למזח",
+		sourceUrl:
+			"https://www.lirikcinta.com/s/shiroto-%d7%a9%d7%99%d7%a8%d7%95%d7%98%d7%95/namuch-%d7%a0%d7%9e%d7%95%d7%9a-shiroto-%d7%a9%d7%99%d7%a8%d7%95%d7%98%d7%95/",
 		rationale: {
 			en: "Criticism of occupation and restricted fishing does not specify a political settlement.",
 			he: "הביקורת על הכיבוש והגבלות הדיג אינה כוללת הצעה להסדר מדיני.",
