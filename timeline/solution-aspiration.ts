@@ -78,7 +78,7 @@ export const solutionAspirationAnnotations: Record<
 			confidence: "medium",
 			evidenceBasis: "full_lyrics",
 			evidence: "שאולי לא יגדלו למלחמות, בצל הזכרונות",
-			sourceUrl: "https://patiphon.co.il/music/ufu1071RJZ",
+			sourceUrl: "https://www.youtube.com/watch?v=MzfbQp4MEUs",
 			rationale: {
 				en: "The song hopes children will not grow up with war but does not set out a political settlement.",
 				he: "השיר מביע תקווה שילדים לא יגדלו למלחמות, אך אינו מציע הסדר מדיני.",
@@ -90,7 +90,7 @@ export const solutionAspirationAnnotations: Record<
 		evidenceBasis: "full_lyrics",
 		evidence: "כל לילה אני קם שוב מאותו חלום",
 		sourceUrl:
-			"https://shironet.mako.co.il/artist?lang=1&prfid=15552&type=lyrics&wrkid=62137",
+			"https://www.nagnu.co.il/%D7%90%D7%95%D7%9E%D7%A0%D7%99%D7%9D/%D7%90%D7%95%D7%94%D7%91/%D7%A9%D7%AA%D7%99_%D7%98%D7%99%D7%A4%D7%95%D7%AA",
 		rationale: {
 			en: "The track recounts combat, loss and recurring nightmares rather than proposing a resolution.",
 			he: "השיר מתאר לחימה, אובדן וסיוטים חוזרים ואינו מציע פתרון מדיני.",
@@ -102,7 +102,7 @@ export const solutionAspirationAnnotations: Record<
 		evidenceBasis: "full_lyrics",
 		evidence: "נלחמת לי על הבית",
 		sourceUrl:
-			"https://shironet.mako.co.il/artist?lang=1&prfid=25493&type=lyrics&wrkid=62144",
+			"https://www.nagnu.co.il/%D7%90%D7%95%D7%9E%D7%A0%D7%99%D7%9D/%D7%90%D7%95%D7%94%D7%91/%D7%90%D7%95%D7%94%D7%91_-_%D7%A9%D7%99%D7%A8_%D7%A2%D7%9C_%D7%A9%D7%99%D7%A8",
 		rationale: {
 			en: "The lyric commemorates a person killed in the attack; it does not advocate a political outcome.",
 			he: "השיר מנציח את אילת שנהרגה במתקפה ואינו מקדם תוצאה מדינית.",

@@ -24,7 +24,7 @@ export const ohavGivati2020s = [
 			],
 		},
 		links: {
-			lyrics: "https://patiphon.co.il/music/ufu1071RJZ",
+			lyrics: "https://www.youtube.com/watch?v=MzfbQp4MEUs",
 			song_info: "https://www.qobuz.com/us-en/album/-featuring-/wz0qx08nusgga",
 		},
 	},
@@ -52,7 +52,7 @@ export const ohavGivati2020s = [
 		},
 		links: {
 			lyrics:
-				"https://shironet.mako.co.il/artist?lang=1&prfid=15552&type=lyrics&wrkid=62137",
+				"https://www.nagnu.co.il/%D7%90%D7%95%D7%9E%D7%A0%D7%99%D7%9D/%D7%90%D7%95%D7%94%D7%91/%D7%A9%D7%AA%D7%99_%D7%98%D7%99%D7%A4%D7%95%D7%AA",
 			song_info: "https://www.deezer.com/sv/album/663537061",
 		},
 	},
@@ -85,7 +85,7 @@ export const ohavGivati2020s = [
 		},
 		links: {
 			lyrics:
-				"https://shironet.mako.co.il/artist?lang=1&prfid=25493&type=lyrics&wrkid=62144",
+				"https://www.nagnu.co.il/%D7%90%D7%95%D7%9E%D7%A0%D7%99%D7%9D/%D7%90%D7%95%D7%94%D7%91/%D7%90%D7%95%D7%94%D7%91_-_%D7%A9%D7%99%D7%A8_%D7%A2%D7%9C_%D7%A9%D7%99%D7%A8",
 			song_info:
 				"https://music.apple.com/us/song/%D7%A9%D7%99%D7%A8-%D7%A2%D7%9C-%D7%A9%D7%99%D7%A8/1777027600",
 		},
