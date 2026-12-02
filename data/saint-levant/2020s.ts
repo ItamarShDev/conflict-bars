@@ -1,5 +1,32 @@
 export const saintLevant2020s = [
 	{
+		name: "Nasser",
+		artist: "Saint Levant (سانت ليفانت)",
+		language: "Arabic/English/French",
+		published_date: "2022-01-25",
+		political_leaning: "unknown",
+		lyric_sample: {
+			original_language: "en",
+			hebrew: "ב־2048 אנחנו חוזרים הביתה",
+			english_translation: "2048 we going home",
+		},
+		context: {
+			he: "הפזמון מדמיין חזרה הביתה בשנת 2048. בריאיון מ־2022 הסביר סנט ליוואנט שהשנה הזאת מסמנת מאה שנה לנכבה. כך הפזמון נקשר לעקירה ולשיבה הפלסטינית בלי לפרט כיצד השיבה תתאפשר.",
+			en: "The refrain imagines going home in 2048. In a 2022 interview, Saint Levant explained that he uses 2048 to mark a century since the Nakba, connecting the refrain to Palestinian displacement and return without specifying how return would work.",
+			sources: [
+				{
+					url: "https://www.milleworld.com/conversation-with-saint-levant-music/",
+					he: "ריאיון מ־2022 על משמעות שנת 2048",
+					en: "2022 interview on the meaning of 2048",
+				},
+			],
+		},
+		links: {
+			lyrics: "https://www.letras.com/saint-levant/nasser/",
+			song_info: "https://music.apple.com/us/album/nasser-single/1605488112",
+		},
+	},
+	{
 		name: "Jerusalem Freestyle",
 		artist: "Saint Levant (سانت ليفانت)",
 		language: "English/French",
