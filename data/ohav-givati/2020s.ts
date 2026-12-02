@@ -1,5 +1,96 @@
 export const ohavGivati2020s = [
 	{
+		name: "הגיבורים של יולי (HaGiborim Shel Yuli / July’s Heroes)",
+		artist: "Ohav Givati (אוהב גבעתי)",
+		collaborators: ["Moshe Korsia (משה כורסיה)"],
+		language: "Hebrew",
+		published_date: "2020-04-07",
+		political_leaning: "unknown",
+		lyric_sample: {
+			original_language: "he",
+			hebrew: "שאולי לא יגדלו למלחמות, בצל הזכרונות",
+			english_translation:
+				"Who might not grow up to wars, in the shadow of memories",
+		},
+		context: {
+			he: "גבעתי סיפר ל־ynet שכתב את השיר לזכר חיילים שנהרגו במבצע צוק איתן. הדובר מקווה שהדור הבא לא יגדל למלחמות, גם כשהזיכרונות מהנופלים נשארים.",
+			en: "Givati told Ynet he wrote the song to commemorate Israeli soldiers killed in the 2014 Gaza war. The narrator hopes the next generation will not grow up with wars, even as memories of the dead persist.",
+			sources: [
+				{
+					url: "https://www.ynet.co.il/health/article/sj5i2dag3",
+					he: "גבעתי על השיר לזכר חללי צוק איתן",
+					en: "Givati on the song commemorating soldiers killed in the 2014 Gaza war",
+				},
+			],
+		},
+		links: {
+			lyrics: "https://patiphon.co.il/music/ufu1071RJZ",
+			song_info: "https://www.qobuz.com/us-en/album/-featuring-/wz0qx08nusgga",
+		},
+	},
+	{
+		name: "שתי טיפות (Shtei Tipot / Two Drops)",
+		artist: "Ohav Givati (אוהב גבעתי)",
+		language: "Hebrew",
+		published_date: "2024-11-27",
+		political_leaning: "unknown",
+		lyric_sample: {
+			original_language: "he",
+			hebrew: "כל לילה אני קם שוב מאותו חלום",
+			english_translation: "Every night I wake again from the same dream",
+		},
+		context: {
+			he: "החלום החוזר ממחיש כיצד הקרב רודף את הדובר גם בשינה. לפי ישראל היום, השיר נכתב בהשראת חוויות הלחימה של חברי הצוות של סגן עמרי שוורץ, שנהרג בקרב בעזה.",
+			en: "The recurring dream shows the battle following the narrator into sleep. Israel Hayom reports that the song draws on the combat experiences of the squad of Israeli lieutenant Omri Schwartz, who was killed fighting in Gaza.",
+			sources: [
+				{
+					url: "https://www.israelhayom.co.il/news/local/article/16787959",
+					he: "ישראל היום על האלבום והסיפורים שמאחורי השירים",
+					en: "Israel Hayom on the album and the stories behind the songs",
+				},
+			],
+		},
+		links: {
+			lyrics:
+				"https://shironet.mako.co.il/artist?lang=1&prfid=15552&type=lyrics&wrkid=62137",
+			song_info: "https://www.deezer.com/sv/album/663537061",
+		},
+	},
+	{
+		name: "שיר על שיר (Shir al Shir / A Song for Shir)",
+		artist: "Ohav Givati (אוהב גבעתי)",
+		language: "Hebrew",
+		published_date: "2024-11-27",
+		political_leaning: "unknown",
+		lyric_sample: {
+			original_language: "he",
+			hebrew: "נלחמת לי על הבית",
+			english_translation: "You fought for my home",
+		},
+		context: {
+			he: "הדובר פונה לשיר אילת ואומר לה שנלחמה למען ביתו. גבעתי הקדיש את השיר לאילת, מפקדת התצפיתניות שנהרגה במוצב נחל עוז במתקפה בהובלת חמאס ב־7 באוקטובר 2023.",
+			en: "The singer remembers Shir Eilat by telling her she fought for his home. Givati dedicated the song to Eilat, the commander killed at the Nahal Oz base in the Hamas-led attack on October 7, 2023.",
+			sources: [
+				{
+					url: "https://www.israelhayom.co.il/news/local/article/16787959",
+					he: "ישראל היום על האלבום והסיפורים שמאחורי השירים",
+					en: "Israel Hayom on the album and the stories behind the songs",
+				},
+				{
+					url: "https://www.timesofisrael.com/cpt-shir-eilat-20-selfless-observation-soldiers-commander/",
+					he: "על שיר אילת ומותה בנחל עוז",
+					en: "On Shir Eilat and her death at Nahal Oz",
+				},
+			],
+		},
+		links: {
+			lyrics:
+				"https://shironet.mako.co.il/artist?lang=1&prfid=25493&type=lyrics&wrkid=62144",
+			song_info:
+				"https://music.apple.com/us/song/%D7%A9%D7%99%D7%A8-%D7%A2%D7%9C-%D7%A9%D7%99%D7%A8/1777027600",
+		},
+	},
+	{
 		name: "שרפנו קרשים (Sarafnu Krashim / We Burned Boards)",
 		artist: "Ohav Givati (אוהב גבעתי)",
 		collaborators: ["Amir Dadon (אמיר דדון)"],

@@ -777,6 +777,11 @@ export const artistPoliticalAffiliation: Record<
 		affiliation: "Unknown",
 		notes: "Palestinian rapper from Gaza, also known as Wa3ri.",
 	},
+	BSHNDY: {
+		era: "2020s",
+		affiliation: "Unknown",
+		notes: "Palestinian rapper from Gaza and a founding member of Vent.",
+	},
 	"WARI & Abhmada": {
 		era: "2020s",
 		affiliation: "Unknown",
