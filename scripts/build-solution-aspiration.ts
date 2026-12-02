@@ -23,6 +23,54 @@ const REQUEST_DELAY_MS = 150;
 const REVIEWED_ANNOTATIONS: Partial<
 	Record<string, Omit<Classification, "id" | "key"> & { basis: EvidenceBasis }>
 > = {
+	"saint levant (سانت ليفانت)::nasser": {
+		category: "no_clear_resolution",
+		confidence: "medium",
+		basis: "full_lyrics",
+		evidence: "2048 we going home",
+		rationaleEn:
+			"The refrain imagines return but does not say how it would be achieved or governed.",
+		rationaleHe: "הפזמון מדמיין שיבה, אך אינו מציע כיצד לממש או להסדיר אותה.",
+	},
+	"47soul (٤٧ سول)::sghar el balad (صغار البلد)": {
+		category: "no_clear_resolution",
+		confidence: "medium",
+		basis: "full_lyrics",
+		evidence: "Everything that I left behind I know is mine",
+		rationaleEn:
+			"The refrain affirms continued belonging after departure but does not propose a settlement.",
+		rationaleHe:
+			"הפזמון עומד על שייכות שנמשכת אחרי העזיבה, בלי להציע הסדר מדיני.",
+	},
+	"47soul (٤٧ سول)::ya kho (يخو / my brother)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "ما عرفنا نغنيلك كلمة تواسيكي",
+		rationaleEn:
+			"The song mourns loss and questions who gets heard without proposing a political settlement.",
+		rationaleHe: "השיר מבטא אבל ושואל למי מקשיבים, בלי להציע הסדר מדיני.",
+	},
+	"47soul (٤٧ سول)::ghost town (جوست تاون)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "I’ve been streaming it live to give you some context",
+		rationaleEn:
+			"The lyrics document destruction and protest occupation but give no terms for a settlement.",
+		rationaleHe:
+			"המילים מתעדות הרס ומוחות נגד הכיבוש בלי לפרט תנאים להסדר מדיני.",
+	},
+	"47soul (٤٧ سول)::the signal (ذا سيجنال)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "can you see us after the protest",
+		rationaleEn:
+			"The song calls for sustained visibility for Palestinian protest without proposing a political settlement.",
+		rationaleHe:
+			"השיר מבקש להמשיך לראות את המחאה הפלסטינית ואינו מציע הסדר מדיני.",
+	},
 	"dam (דאם)::milliardat (ملياردات / billions)": {
 		category: "no_clear_resolution",
 		confidence: "high",

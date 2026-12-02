@@ -28,6 +28,61 @@ export const solutionAspirationAnnotations: Record<
 	string,
 	SolutionAspirationAnnotation
 > = {
+	"saint levant (سانت ليفانت)::nasser": {
+		category: "no_clear_resolution",
+		confidence: "medium",
+		evidenceBasis: "full_lyrics",
+		evidence: "2048 we going home",
+		sourceUrl: "https://www.letras.com/saint-levant/nasser/",
+		rationale: {
+			en: "The refrain imagines return but does not say how it would be achieved or governed.",
+			he: "הפזמון מדמיין שיבה, אך אינו מציע כיצד לממש או להסדיר אותה.",
+		},
+	},
+	"47soul (٤٧ سول)::sghar el balad (صغار البلد)": {
+		category: "no_clear_resolution",
+		confidence: "medium",
+		evidenceBasis: "full_lyrics",
+		evidence: "Everything that I left behind I know is mine",
+		sourceUrl: "https://www.youtube.com/watch?v=njh5lL7ooZ0",
+		rationale: {
+			en: "The refrain affirms continued belonging after departure but does not propose a settlement.",
+			he: "הפזמון עומד על שייכות שנמשכת אחרי העזיבה, בלי להציע הסדר מדיני.",
+		},
+	},
+	"47soul (٤٧ سول)::ya kho (يخو / my brother)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "ما عرفنا نغنيلك كلمة تواسيكي",
+		sourceUrl: "https://www.youtube.com/watch?v=9_0ZJlLDjC0",
+		rationale: {
+			en: "The song mourns loss and questions who gets heard without proposing a political settlement.",
+			he: "השיר מבטא אבל ושואל למי מקשיבים, בלי להציע הסדר מדיני.",
+		},
+	},
+	"47soul (٤٧ سول)::ghost town (جوست تاون)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "I’ve been streaming it live to give you some context",
+		sourceUrl: "https://www.youtube.com/watch?v=zxMn7dlzFWE",
+		rationale: {
+			en: "The lyrics document destruction and protest occupation but give no terms for a settlement.",
+			he: "המילים מתעדות הרס ומוחות נגד הכיבוש בלי לפרט תנאים להסדר מדיני.",
+		},
+	},
+	"47soul (٤٧ سول)::the signal (ذا سيجنال)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "can you see us after the protest",
+		sourceUrl: "https://www.youtube.com/watch?v=V6Ao8tf1I3w",
+		rationale: {
+			en: "The song calls for sustained visibility for Palestinian protest without proposing a political settlement.",
+			he: "השיר מבקש להמשיך לראות את המחאה הפלסטינית ואינו מציע הסדר מדיני.",
+		},
+	},
 	"dam (דאם)::milliardat (ملياردات / billions)": {
 		category: "no_clear_resolution",
 		confidence: "high",
