@@ -92,7 +92,7 @@ export const fortySevenSoul2020s = [
 		artist: "47Soul (٤٧ سول)",
 		language: "Arabic/English",
 		published_date: "2026-03-27",
-		political_leaning: "left",
+		political_leaning: "unknown",
 		lyric_sample: {
 			original_language: "en",
 			hebrew: "אתם רואים אותנו גם אחרי ההפגנה?",
