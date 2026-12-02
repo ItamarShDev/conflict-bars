@@ -28,6 +28,86 @@ export const solutionAspirationAnnotations: Record<
 	string,
 	SolutionAspirationAnnotation
 > = {
+	"dam (דאם)::milliardat (ملياردات / billions)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "وملياردات الدولارات عشان نعيش في شتات",
+		sourceUrl: "https://www.lyricdown.com/lyrics/dam-milliardat-6942053",
+		rationale: {
+			en: "The lyrics link money and diaspora without proposing terms for a settlement.",
+			he: "המילים קושרות בין כסף לחיים בפזורה בלי להציע תנאים להסדר.",
+		},
+	},
+	"dam (דאם)::dathiruni (دثروني / cover me)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "الأمس شهيد اليوم رهينة",
+		sourceUrl: "https://www.lyricdown.com/lyrics/dam-dathiruni-7157206",
+		rationale: {
+			en: "The lyric uses images of loss and captivity but names no settlement.",
+			he: "השיר משתמש בדימויים של אובדן ושבי בלי להציע הסדר.",
+		},
+	},
+	"bshndy::msafer (prod. nabsboi)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "خبرة حرب بس مفش انتصار",
+		sourceUrl: "https://ventrecords.bandcamp.com/track/msafer-prod-nabsboi",
+		rationale: {
+			en: "The song reflects on living through war rather than proposing its resolution.",
+			he: "השיר מתאר חיים בזמן מלחמה ואינו מציע כיצד לסיים אותה.",
+		},
+	},
+	"bshndy::fesh wagt (prod. nabsboi)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "مات بغارة",
+		sourceUrl: "https://ventrecords.bandcamp.com/track/fesh-wagt-prod-nabsboi",
+		rationale: {
+			en: "The lyrics depict loss under bombardment and do not lay out a settlement.",
+			he: "המילים מתארות אובדן תחת הפצצות ואינן מציעות הסדר.",
+		},
+	},
+	"ohav givati (אוהב גבעתי)::הגיבורים של יולי (hagiborim shel yuli / july’s heroes)":
+		{
+			category: "peaceful_resolution",
+			confidence: "medium",
+			evidenceBasis: "full_lyrics",
+			evidence: "שאולי לא יגדלו למלחמות, בצל הזכרונות",
+			sourceUrl: "https://patiphon.co.il/music/ufu1071RJZ",
+			rationale: {
+				en: "The song hopes children will not grow up with war but does not set out a political settlement.",
+				he: "השיר מביע תקווה שילדים לא יגדלו למלחמות, אך אינו מציע הסדר מדיני.",
+			},
+		},
+	"ohav givati (אוהב גבעתי)::שתי טיפות (shtei tipot / two drops)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "כל לילה אני קם שוב מאותו חלום",
+		sourceUrl:
+			"https://shironet.mako.co.il/artist?lang=1&prfid=15552&type=lyrics&wrkid=62137",
+		rationale: {
+			en: "The track recounts combat, loss and recurring nightmares rather than proposing a resolution.",
+			he: "השיר מתאר לחימה, אובדן וסיוטים חוזרים ואינו מציע פתרון מדיני.",
+		},
+	},
+	"ohav givati (אוהב גבעתי)::שיר על שיר (shir al shir / a song for shir)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "נלחמת לי על הבית",
+		sourceUrl:
+			"https://shironet.mako.co.il/artist?lang=1&prfid=25493&type=lyrics&wrkid=62144",
+		rationale: {
+			en: "The lyric commemorates a person killed in the attack; it does not advocate a political outcome.",
+			he: "השיר מנציח את אילת שנהרגה במתקפה ואינו מקדם תוצאה מדינית.",
+		},
+	},
 	"shabjdeed (شبجديد)::tab hal (طب هل / so, is it?)": {
 		category: "no_clear_resolution",
 		confidence: "high",

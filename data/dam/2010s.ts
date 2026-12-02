@@ -1,5 +1,61 @@
 export const dam2010s = [
 	{
+		name: "Milliardat (ملياردات / Billions)",
+		artist: "DAM (דאם)",
+		language: "Arabic",
+		published_date: "2019-06-07",
+		political_leaning: "unknown",
+		lyric_sample: {
+			original_language: "ar",
+			arabic: "وملياردات الدولارات عشان نعيش في شتات",
+			hebrew: "ומיליארדי דולרים כדי שנחיה בפזורה",
+			english_translation: "And billions of dollars so we live in diaspora",
+		},
+		context: {
+			he: "דאם מעמידים מיליארדי דולרים מול חיים בפזורה. הבית מזכיר את לוד, דמשק ועין אל־חילווה, וכך נותן לפזורה הפלסטינית שבפזמון הקשר גאוגרפי ממשי.",
+			en: "DAM contrasts billions of dollars with life in diaspora. The verse names Lydd, Damascus and Ain al-Hilweh, giving the Palestinian diaspora in the refrain a concrete geography.",
+			sources: [
+				{
+					url: "https://www.academia.edu/165332539/Blood_Guns_and_Words_Response_to_Violence_in_Palestinian_and_Kashmiri_Rap_Music_Videos",
+					he: "ניתוח הקליפ של דאם בהקשר של אלימות פוליטית",
+					en: "Analysis of DAM’s video in the context of political violence",
+				},
+			],
+		},
+		links: {
+			lyrics: "https://www.lyricdown.com/lyrics/dam-milliardat-6942053",
+			song_info: "https://damofficialband.bandcamp.com/track/milliardat",
+		},
+	},
+	{
+		name: "Dathiruni (دثروني / Cover Me)",
+		artist: "DAM (דאם)",
+		language: "Arabic",
+		published_date: "2019-06-07",
+		political_leaning: "unknown",
+		lyric_sample: {
+			original_language: "ar",
+			arabic: "الأمس شهيد اليوم رهينة",
+			hebrew: "האתמול הוא שהיד, היום הוא בן ערובה",
+			english_translation: "Yesterday is a martyr; today is a hostage",
+		},
+		context: {
+			he: "הפזמון מצייר את האתמול כשהיד ואת היום כבן ערובה. מגזין New Internationalist מציין את כוחו הפוליטי של השיר באלבום על חיי הפלסטינים בישראל ובשטחים הכבושים; השורה אינה מצביעה על אירוע מסוים.",
+			en: "The refrain personifies yesterday as a martyr and today as a hostage. New Internationalist singles out the track’s political force in an album about Palestinian life in Israel and the occupied territories; the line does not name a specific incident.",
+			sources: [
+				{
+					url: "https://newint.org/features/2019/06/19/mixed-media-music",
+					he: "ביקורת על השיר וההקשר הפלסטיני של האלבום",
+					en: "Review of the song and the album’s Palestinian context",
+				},
+			],
+		},
+		links: {
+			lyrics: "https://www.lyricdown.com/lyrics/dam-dathiruni-7157206",
+			song_info: "https://damofficialband.bandcamp.com/track/dathiruni",
+		},
+	},
+	{
 		name: "Jasadik-Hom (جسدكهم)",
 		artist: "DAM (דאם)",
 		language: "Arabic",
