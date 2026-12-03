@@ -4,7 +4,7 @@ export const haykal2010s = [
 	{
 		name: "Vespa",
 		artist: "Haykal (هيكل)",
-		published_date: "2019-12-18",
+		published_date: "2019-08-01",
 		language: "Arabic",
 		political_leaning: "unknown",
 		lyric_sample: {
@@ -26,7 +26,7 @@ export const haykal2010s = [
 		},
 		links: {
 			lyrics: "https://haykal.bandcamp.com/track/haykal-vespa",
-			song_info: "https://haykal.bandcamp.com/track/haykal-vespa",
+			song_info: "https://music.apple.com/us/album/vespa-single/1475082527",
 		},
 	},
 	{
