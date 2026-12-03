@@ -59,7 +59,7 @@ export const docJazz2010s = [
 		name: "Stare It In The Face",
 		artist: "Doc Jazz",
 		language: "English",
-		published_date: "2015-10-10",
+		published_date: "2015-10-02",
 		political_leaning: "unknown",
 		lyric_sample: {
 			original_language: "en",
@@ -67,20 +67,20 @@ export const docJazz2010s = [
 			english_translation: "And that’s my insubordination and my dignity",
 		},
 		context: {
-			he: "הדובר מצמיד את הסירוב להיכנע לכבודו. המילים אינן נוקבות בשם מקום; בפרסום הרשמי דוק ג׳אז קושר את הקליפ למחאות פלסטיניות נגד הכיבוש באוקטובר 2015.",
-			en: "The narrator pairs refusal to submit with dignity. The lyric does not name a place; in the official release, Doc Jazz links the video to Palestinian protests against occupation in October 2015.",
+			he: "הדובר מצמיד את הסירוב להיכנע לכבודו. המילים אינן נוקבות בשם מקום; בהודעה על יציאת הקליפ ב־10 באוקטובר 2015, דוק ג׳אז קושר אותו למחאות פלסטיניות נגד הכיבוש.",
+			en: "The narrator pairs refusal to submit with dignity. The lyric does not name a place; when announcing the video on October 10, 2015, Doc Jazz linked it to Palestinian protests against occupation.",
 			sources: [
 				{
 					url: "https://www.un.org/unispal/document/auto-insert-210326/",
-					he: "דוח האו״ם על האירועים בשבוע יציאת השיר",
-					en: "UN report on events during the week of release",
+					he: "דוח האו״ם על האירועים בשבוע יציאת הקליפ",
+					en: "UN report on events during the week of the video premiere",
 				},
 			],
 		},
 		links: {
 			lyrics: "https://www.docjazz.com/new-music-video-stare-it-in-the-face/",
 			song_info:
-				"https://www.docjazz.com/new-music-video-stare-it-in-the-face/",
+				"https://www.soundclick.com/track/13223887/doc-jazz/stare-it-in-the-face",
 		},
 	},
 ] satisfies FileSongList;
