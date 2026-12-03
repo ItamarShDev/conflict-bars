@@ -6,6 +6,12 @@ export const artistPoliticalAffiliation: Record<
 		notes: string;
 	}
 > = {
+	"Doc Jazz": {
+		era: "2000s–present",
+		affiliation: "Unknown",
+		notes:
+			"Palestinian musician Tariq Shadid; no artist-level affiliation assigned.",
+	},
 	"Shiroto (שירוטו)": {
 		era: "2020s",
 		affiliation: "Unknown",

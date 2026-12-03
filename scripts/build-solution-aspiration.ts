@@ -23,6 +23,46 @@ const REQUEST_DELAY_MS = 150;
 const REVIEWED_ANNOTATIONS: Partial<
 	Record<string, Omit<Classification, "id" | "key"> & { basis: EvidenceBasis }>
 > = {
+	"doc jazz::intifada": {
+		category: "peaceful_resolution",
+		confidence: "medium",
+		basis: "full_lyrics",
+		evidence: "Just to live their life in peace",
+		rationaleEn:
+			"The chorus explicitly aspires to life in peace under no occupation, without proposing a governing arrangement.",
+		rationaleHe:
+			"הפזמון מבקש במפורש חיים בשלום ללא כיבוש, בלי להציע הסדר שלטוני.",
+	},
+	"doc jazz::wake up!": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "That sometimes silence is complicity",
+		rationaleEn:
+			"The song calls on listeners to speak out against wartime harm, without proposing a resolution to the conflict.",
+		rationaleHe:
+			"השיר קורא למאזינים להשמיע קול נגד פגיעה בזמן לחימה, בלי להציע פתרון לסכסוך.",
+	},
+	"doc jazz::hungry": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "Freedom and human rights are on my list",
+		rationaleEn:
+			"The narrator demands freedom and human rights as a hunger striker, without proposing a political settlement.",
+		rationaleHe:
+			"הדובר דורש חירות וזכויות אדם כשובת רעב, בלי להציע הסדר מדיני.",
+	},
+	"doc jazz::stare it in the face": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "And that’s my insubordination and my dignity",
+		rationaleEn:
+			"The song calls for defiance and dignity without specifying a political end state.",
+		rationaleHe:
+			"השיר קורא לעמידה על הכבוד ולסירוב להיכנע, בלי להגדיר יעד מדיני.",
+	},
 	"saint levant (سانت ليفانت)::nasser": {
 		category: "no_clear_resolution",
 		confidence: "medium",
