@@ -778,6 +778,16 @@ export const artistPoliticalAffiliation: Record<
 		affiliation: "Unknown",
 		notes: "Palestinian rapper and producer collaborating through BLTNM.",
 	},
+	"Fawzi & Smokaholic": {
+		era: "2020s",
+		affiliation: "Unknown",
+		notes: "Rapper and producer collaborating through Ramallah’s BLTNM label.",
+	},
+	Kallemi: {
+		era: "2020s",
+		affiliation: "Unknown",
+		notes: "Multilingual ensemble formed through a music exchange in Ramallah.",
+	},
 	WARI: {
 		era: "2020s",
 		affiliation: "Unknown",

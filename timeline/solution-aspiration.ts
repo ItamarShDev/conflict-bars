@@ -28,6 +28,75 @@ export const solutionAspirationAnnotations: Record<
 	string,
 	SolutionAspirationAnnotation
 > = {
+	"haykal (هيكل)::vespa": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "هذا بعْد ما انتهى الاجتياح",
+		sourceUrl: "https://haykal.bandcamp.com/track/haykal-vespa",
+		rationale: {
+			en: "The song recalls a military incursion without proposing an outcome for the conflict.",
+			he: "השיר נזכר בפלישה צבאית בלי להציע פתרון לסכסוך.",
+		},
+	},
+	"haykal (هيكل)::tatreez (تطريز)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "عمو جندي قنبلتك ريحتها بتقتل",
+		sourceUrl:
+			"https://azlyrics.biz/h/haykal-%d9%87%d9%8a%d9%92%d9%83%d9%84-lyrics/haykal-%d9%87%d9%8a%d9%92%d9%83%d9%84-tatreez-%d8%aa%d8%b7%d8%b1%d9%8a%d8%b2-lyrics/",
+		rationale: {
+			en: "The verse confronts a soldier without proposing how the conflict should end.",
+			he: "הבית פונה לחייל בלי להציע כיצד לסיים את הסכסוך.",
+		},
+	},
+	"haykal (هيكل)::sot ramallah (صوت رام الله)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "أوسلو ، انتفاضة ، اجتياح ، فلتان",
+		sourceUrl:
+			"https://azlyrics.biz/h/haykal-%d9%87%d9%8a%d9%92%d9%83%d9%84-lyrics/haykal-%d9%87%d9%8a%d9%92%d9%83%d9%84-sot-ramallah-%d8%b5%d9%88%d8%aa-%d8%b1%d8%a7%d9%85-%d8%a7%d9%84%d9%84%d9%87-lyrics/",
+		rationale: {
+			en: "The verse invokes Oslo among earlier upheavals, without endorsing an agreement or proposing a solution.",
+			he: "הבית מזכיר את אוסלו בין טלטלות העבר, בלי לתמוך בהסכם או להציע פתרון.",
+		},
+	},
+	"haykal (هيكل)::belef bedoor (بلف بدور)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "السفر صعب في هيك جواز",
+		sourceUrl:
+			"https://azlyrics.biz/h/haykal-%d9%87%d9%8a%d9%92%d9%83%d9%84-lyrics/haykal-%d9%87%d9%8a%d9%92%d9%83%d9%84-belef-bedoor-lyrics/",
+		rationale: {
+			en: "The narrator describes travel difficulties but proposes no solution to the conflict.",
+			he: "הדובר מתאר קשיי נסיעה אבל אינו מציע פתרון לסכסוך.",
+		},
+	},
+	"fawzi & smokaholic::fish majal (فش مجال)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "ليش نازلين تهريب عبلادي",
+		sourceUrl: "https://bltnm.bandcamp.com/track/fish-majal",
+		rationale: {
+			en: "The song questions having to sneak into one’s homeland without naming a desired settlement.",
+			he: "השיר תוהה על הצורך להתגנב אל המולדת בלי לתאר הסדר רצוי.",
+		},
+	},
+	"kallemi::one day": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "اننا للأرض وإليها راجعون",
+		sourceUrl: "https://kallemi.bandcamp.com/track/one-day",
+		rationale: {
+			en: "The verse imagines a return home but does not propose how it would happen or what political arrangement would follow.",
+			he: "הבית מדמיין שיבה הביתה אך אינו מציע כיצד תתרחש או איזה הסדר מדיני יבוא בעקבותיה.",
+		},
+	},
 	"doc jazz::intifada": {
 		category: "peaceful_resolution",
 		confidence: "medium",
