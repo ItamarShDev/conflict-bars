@@ -2,6 +2,35 @@ import type { FileSongList } from "../../timeline/types";
 
 export const haykal2020s = [
 	{
+		name: "Belef Bedoor (بلف بدور)",
+		artist: "Haykal (هيكل)",
+		published_date: "2020-03-03",
+		language: "Arabic",
+		political_leaning: "unknown",
+		lyric_sample: {
+			original_language: "ar",
+			arabic: "السفر صعب في هيك جواز",
+			hebrew: "קשה לנסוע עם דרכון כזה",
+			english_translation: "It’s hard to travel with a passport like this",
+		},
+		context: {
+			en: "The verse puts difficulty traveling with a passport alongside money worries and obstacles to making room for oneself. UN reporting documents movement controls affecting Palestinians in the West Bank; the song does not name a border crossing or permit rule.",
+			he: "הבית מציב את הקושי לנסוע עם דרכון לצד דאגות כלכליות ומכשולים בדרך ליצירת מרחב אישי. האו״ם תיעד מגבלות תנועה על פלסטינים בגדה המערבית; השיר אינו מציין מעבר גבול או נוהל היתרים מסוים.",
+			sources: [
+				{
+					url: "https://www.ochaopt.org/content/over-700-road-obstacles-control-palestinian-movement-within-west-bank",
+					en: "UN reporting on West Bank movement controls",
+					he: "תיעוד האו״ם על מגבלות התנועה בגדה המערבית",
+				},
+			],
+		},
+		links: {
+			lyrics:
+				"https://azlyrics.biz/h/haykal-%d9%87%d9%8a%d9%92%d9%83%d9%84-lyrics/haykal-%d9%87%d9%8a%d9%92%d9%83%d9%84-belef-bedoor-lyrics/",
+			song_info: "https://haykal.bandcamp.com/album/hobbi-mish-kafi",
+		},
+	},
+	{
 		name: "Ma Btiji (ما بتيجي)",
 		artist: "Haykal (هيكل)",
 		published_date: "2026-05-22",
