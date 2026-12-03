@@ -28,6 +28,50 @@ export const solutionAspirationAnnotations: Record<
 	string,
 	SolutionAspirationAnnotation
 > = {
+	"doc jazz::intifada": {
+		category: "peaceful_resolution",
+		confidence: "medium",
+		evidenceBasis: "full_lyrics",
+		evidence: "Just to live their life in peace",
+		sourceUrl: "https://www.docjazz.com/freesongintifada/",
+		rationale: {
+			en: "The chorus explicitly aspires to life in peace under no occupation, without proposing a governing arrangement.",
+			he: "הפזמון מבקש במפורש חיים בשלום ללא כיבוש, בלי להציע הסדר שלטוני.",
+		},
+	},
+	"doc jazz::wake up!": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "That sometimes silence is complicity",
+		sourceUrl: "https://www.docjazz.com/wake-up-re-recorded/",
+		rationale: {
+			en: "The song calls on listeners to speak out against wartime harm, without proposing a resolution to the conflict.",
+			he: "השיר קורא למאזינים להשמיע קול נגד פגיעה בזמן לחימה, בלי להציע פתרון לסכסוך.",
+		},
+	},
+	"doc jazz::hungry": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "Freedom and human rights are on my list",
+		sourceUrl: "https://www.docjazz.com/new-song-hungry-samer-issawi/",
+		rationale: {
+			en: "The narrator demands freedom and human rights as a hunger striker, without proposing a political settlement.",
+			he: "הדובר דורש חירות וזכויות אדם כשובת רעב, בלי להציע הסדר מדיני.",
+		},
+	},
+	"doc jazz::stare it in the face": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "And that’s my insubordination and my dignity",
+		sourceUrl: "https://www.docjazz.com/new-music-video-stare-it-in-the-face/",
+		rationale: {
+			en: "The song calls for defiance and dignity without specifying a political end state.",
+			he: "השיר קורא לעמידה על הכבוד ולסירוב להיכנע, בלי להגדיר יעד מדיני.",
+		},
+	},
 	"saint levant (سانت ليفانت)::nasser": {
 		category: "no_clear_resolution",
 		confidence: "medium",
