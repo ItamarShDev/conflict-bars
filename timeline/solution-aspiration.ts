@@ -33,7 +33,8 @@ export const solutionAspirationAnnotations: Record<
 		confidence: "high",
 		evidenceBasis: "full_lyrics",
 		evidence: "על חומותייך עיר דויד הפקדתי שומרים",
-		sourceUrl: "https://shironet.mako.co.il/artist?lang=1&prfid=1118&type=lyrics&wrkid=51747",
+		sourceUrl:
+			"https://shironet.mako.co.il/artist?lang=1&prfid=1118&type=lyrics&wrkid=51747",
 		rationale: {
 			en: "The song invokes guards on Jerusalem’s walls and calls to bring down walls of prejudice, without proposing an Israeli–Palestinian settlement.",
 			he: "השיר מזכיר שומרים על חומות ירושלים וקורא להפיל חומות של דעות קדומות, אך אינו מציע הסדר ישראלי־פלסטיני.",

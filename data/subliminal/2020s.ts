@@ -156,7 +156,7 @@ export const subliminal2020s = [
 			english_translation: "On your walls, City of David, I have set guards",
 		},
 		context: {
-			he: "הפזמון מצטט את \"על חומותייך עיר דויד הפקדתי שומרים\", ובית אחר מתאר כדורים שורקים בין חומות. סאבלימינל מציג את רוב החומות כדעות קדומות ופחד, ומסיים בכך ש\"בעיר דויד אנחנו השומרים\". הראפ הוקלט ב־1999, והסינגל יצא ב־2021 עם פזמון חדש.",
+			he: 'הפזמון מצטט את "על חומותייך עיר דויד הפקדתי שומרים", ובית אחר מתאר כדורים שורקים בין חומות. סאבלימינל מציג את רוב החומות כדעות קדומות ופחד, ומסיים בכך ש"בעיר דויד אנחנו השומרים". הראפ הוקלט ב־1999, והסינגל יצא ב־2021 עם פזמון חדש.',
 			en: "The chorus quotes “On your walls, City of David, I have set guards,” and one verse describes bullets whistling among walls. Subliminal mostly presents the walls as prejudice and fear, then closes with “in the City of David we are the guards.” The rap was recorded in 1999, and the single was released in 2021 with a new chorus.",
 			sources: [
 				{
@@ -172,7 +172,8 @@ export const subliminal2020s = [
 			],
 		},
 		links: {
-			lyrics: "https://shironet.mako.co.il/artist?lang=1&prfid=1118&type=lyrics&wrkid=51747",
+			lyrics:
+				"https://shironet.mako.co.il/artist?lang=1&prfid=1118&type=lyrics&wrkid=51747",
 			youtube: "https://www.youtube.com/watch?v=IfG529GxhgA",
 		},
 	},
