@@ -28,6 +28,18 @@ export const solutionAspirationAnnotations: Record<
 	string,
 	SolutionAspirationAnnotation
 > = {
+	"hillel gutman & young buta (הילל גוטמן ויאנג בוטה)::איזה יום (eize yom / what a day)":
+		{
+			category: "no_clear_resolution",
+			confidence: "high",
+			evidenceBasis: "full_lyrics",
+			evidence: "עכשיו הם יראו אותנו נכנסים / עם טנקים ועם מטוסים",
+			sourceUrl: "https://www.youtube.com/watch?v=8d3rPnwBD-k",
+			rationale: {
+				en: "The lyrics support military action and national solidarity after October 7, but do not propose a political settlement or an end-state for the conflict.",
+				he: "המילים תומכות בפעולה צבאית ובלכידות לאומית לאחר 7 באוקטובר, אך אינן מציעות הסדר מדיני או מצב סיום לסכסוך.",
+			},
+		},
 	"the shadow (הצל)::צל המוות (tzel hamavet / shadow of death)": {
 		category: "no_clear_resolution",
 		confidence: "high",
