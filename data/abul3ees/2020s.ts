@@ -72,4 +72,32 @@ export const abul3ees2020s = [
 				"https://crackmagazine.net/article/profiles/abul3ees-interview/",
 		},
 	},
+	{
+		name: "S7eet (صحيت ما ماليش)",
+		artist: "ABUL3EES (أبو العيس)",
+		published_date: "2020-09-24",
+		political_leaning: "unknown",
+		language: "Arabic",
+		lyric_sample: {
+			original_language: "ar",
+			arabic: "الدار إنهدت",
+			hebrew: "הבית נהרס",
+			english_translation: "The house was demolished",
+		},
+		context: {
+			en: "The verse names Jerusalem and describes a house being demolished. UN reporting documents demolitions affecting Palestinians in East Jerusalem around the release; the verse does not identify a particular house or incident.",
+			he: "הבית בשיר מזכיר את ירושלים ומתאר הריסה של בית מגורים. האו״ם תיעד הריסות שפגעו בפלסטינים במזרח ירושלים סביב מועד יציאת השיר; המילים אינן מזהות בית מסוים או תקרית מסוימת.",
+			sources: [
+				{
+					url: "https://www.unocha.org/publications/report/occupied-palestinian-territory/west-bank-demolitions-and-displacement-overview-september-2020",
+					en: "UN OCHA: September 2020 demolitions and displacement",
+					he: "או״ם: הריסות ועקירה בספטמבר 2020",
+				},
+			],
+		},
+		links: {
+			lyrics: "https://abul3ees.bandcamp.com/track/s7eet",
+			song_info: "https://abul3ees.bandcamp.com/track/s7eet",
+		},
+	},
 ] satisfies FileSongList;

@@ -143,4 +143,39 @@ export const subliminal2020s = [
 			song_info: "https://www.deezer.com/en/album/771500251",
 		},
 	},
+	{
+		name: "חומות (Homot / Walls)",
+		artist: "Subliminal (סאבלימינל)",
+		collaborators: ["Daniel Saadon (דניאל סעדון)"],
+		language: "Hebrew",
+		published_date: "2021-04-15",
+		political_leaning: "unknown",
+		lyric_sample: {
+			original_language: "he",
+			hebrew:
+				"כדורים שורקים באויר ומסביב חומות / על חומותייך עיר דויד הפקדתי שומרים",
+			english_translation:
+				"Bullets whistle through the air, and walls surround us / Upon your walls, City of David, I have stationed guards.",
+		},
+		context: {
+			he: "דימויי ירי וחומות ברחובות מתחברים לפזמון על שמירה על עיר דוד. בהמשך השיר החומות הן גם דעות קדומות וחסמים בפני ההיפ־הופ המקומי; אין כאן הצעה לפתרון מדיני. ההקלטה שיצאה ב־2021 משלבת ראפ מ־1999 ופזמון חדש של דניאל סעדון, ולא מהווה הוכחה ליציאת השיר ב־1999.",
+			en: "Street gunfire and enclosing walls lead into a refrain about guarding the City of David. Later, the walls also mean prejudice and barriers facing local hip-hop; the song offers no political settlement. Released in 2021, this recording combines a 1999 rap vocal with Daniel Saadon's new chorus, not evidence of a 1999 release.",
+			sources: [
+				{
+					url: "https://www.youtube.com/watch?v=IfG529GxhgA",
+					en: "Official video: 2021 release date and credits",
+					he: "הסרטון הרשמי: תאריך היציאה ב־2021 והקרדיטים",
+				},
+				{
+					url: "https://www.mako.co.il/music-Magazine/specials/Article-a6e881532990971027.htm",
+					en: "Mako: interview about the 1999 recording and 2021 single",
+					he: "mako: ראיון על ההקלטה מ־1999 והסינגל מ־2021",
+				},
+			],
+		},
+		links: {
+			lyrics: "https://www.youtube.com/watch?v=IfG529GxhgA",
+			youtube: "https://www.youtube.com/watch?v=IfG529GxhgA",
+		},
+	},
 ];

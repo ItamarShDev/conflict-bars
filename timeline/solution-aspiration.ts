@@ -28,6 +28,40 @@ export const solutionAspirationAnnotations: Record<
 	string,
 	SolutionAspirationAnnotation
 > = {
+	"subliminal (סאבלימינל)::חומות (homot / walls)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "כל אדם עם דיעה קדומה - לבנה / כל פחד שמונע הצלחה - לבנה",
+		sourceUrl: "https://www.youtube.com/watch?v=IfG529GxhgA",
+		rationale: {
+			en: "The lyric joins security imagery and a City of David refrain to walls as prejudice and barriers to local hip-hop. It proposes no specific Israeli–Palestinian political resolution; the call to bring down walls does not establish a stance on a particular border or separation barrier.",
+			he: "המילים מחברות דימויי ביטחון ופזמון על עיר דוד לחומות כדעות קדומות וחסמים בפני ההיפ־הופ המקומי. אין בהן הצעה לפתרון מדיני ישראלי־פלסטיני מסוים; הקריאה להפלת חומות אינה מעידה על עמדה כלפי גבול או מכשול הפרדה מסוים.",
+		},
+	},
+	"abul3ees (أبو العيس)::s7eet (صحيت ما ماليش)": {
+		category: "no_clear_resolution",
+		confidence: "medium",
+		evidenceBasis: "full_lyrics",
+		evidence: "الدار إنهدت",
+		sourceUrl: "https://abul3ees.bandcamp.com/track/s7eet",
+		rationale: {
+			en: "The verse links Jerusalem to an image of demolition without proposing a political resolution.",
+			he: "הבית קושר בין ירושלים להריסת בית, בלי להציע הסדר מדיני.",
+		},
+	},
+	"bigsam (بيج سام)::حارتي (harti / my neighborhood)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "دبحنا الطغيان وسنين الاستيطان",
+		sourceUrl:
+			"https://arablyrics.com/artist/%D8%A8%D9%8A%D8%AC-%D8%B3%D8%A7%D9%85/%D8%AD%D8%A7%D8%B1%D8%AA%D9%8A/",
+		rationale: {
+			en: "The chorus links neighborhood loss to years of settlement but does not propose a political resolution.",
+			he: "הפזמון קושר את אובדן השכונה לשנות התנחלות, אך אינו מציע הסדר מדיני.",
+		},
+	},
 	"hillel gutman & young buta (הילל גוטמן ויאנג בוטה)::איזה יום (eize yom / what a day)":
 		{
 			category: "no_clear_resolution",
