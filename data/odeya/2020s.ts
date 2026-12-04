@@ -22,8 +22,13 @@ export const odeya2020s = [
 				},
 				{
 					url: "https://daletra.com/23253/lyrics/khurf-23.html",
-					he: "מקור מילים נוסף של אותה יצירה",
-					en: "Additional lyric source for the same work",
+					he: "מקור מילים נוסף לאותה הקלטה",
+					en: "Additional lyric source for the same recording",
+				},
+				{
+					url: "https://www.maariv.co.il/culture/music/article-1139495",
+					he: "מעריב: אודיה ואיזי תחת האיות ״חורף 23׳״",
+					en: "Maariv: Odeya and Izzy under the alternate title spelling",
 				},
 			],
 		},
