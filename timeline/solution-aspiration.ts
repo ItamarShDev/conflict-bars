@@ -34,7 +34,7 @@ export const solutionAspirationAnnotations: Record<
 		evidenceBasis: "full_lyrics",
 		evidence: "אז למה אנשים פוחדים ונשארים בבית",
 		sourceUrl:
-			"https://shironet.mako.co.il/artist?lang=1&prfid=4061&type=lyrics&wrkid=12850",
+			"https://www.tab4u.com/lyrics/songs/105_%D7%90%D7%91%D7%99_%D7%9E%D7%A1%D7%99%D7%A7%D7%94_%D7%95%D7%90%D7%95%D7%A8%D7%98%D7%9C_%D7%90%D7%95%D7%A4%D7%A7_-_%D7%99%D7%93_%D7%91%D7%99%D7%93.html",
 		rationale: {
 			en: "The song calls for solidarity and relief from fear but does not say how to resolve the conflict.",
 			he: "השיר קורא ללכידות ולחיים ללא פחד, אך אינו מציע דרך ליישוב הסכסוך.",

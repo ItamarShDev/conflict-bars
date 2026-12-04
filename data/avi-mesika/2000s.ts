@@ -26,7 +26,7 @@ export const aviMesika2000s = [
 		},
 		links: {
 			lyrics:
-				"https://shironet.mako.co.il/artist?lang=1&prfid=4061&type=lyrics&wrkid=12850",
+				"https://www.tab4u.com/lyrics/songs/105_%D7%90%D7%91%D7%99_%D7%9E%D7%A1%D7%99%D7%A7%D7%94_%D7%95%D7%90%D7%95%D7%A8%D7%98%D7%9C_%D7%90%D7%95%D7%A4%D7%A7_-_%D7%99%D7%93_%D7%91%D7%99%D7%93.html",
 			song_info: "https://stereo-ve-mono.com/6093",
 		},
 	},
