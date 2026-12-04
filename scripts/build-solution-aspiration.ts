@@ -23,6 +23,26 @@ const REQUEST_DELAY_MS = 150;
 const REVIEWED_ANNOTATIONS: Partial<
 	Record<string, Omit<Classification, "id" | "key"> & { basis: EvidenceBasis }>
 > = {
+	"avi mesika (אבי מסיקה)::יד ביד (yad beyad / hand in hand)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "אז למה אנשים פוחדים ונשארים בבית",
+		rationaleEn:
+			"The song calls for solidarity and relief from fear but does not say how to resolve the conflict.",
+		rationaleHe:
+			"השיר קורא ללכידות ולחיים ללא פחד, אך אינו מציע דרך ליישוב הסכסוך.",
+	},
+	"diwon & kosha dillz::no more war (drums of peace)": {
+		category: "peaceful_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "we both want peace and it’s still getting sorted",
+		rationaleEn:
+			"The song imagines a mutual desire for peace and explicitly calls for an end to war without proposing terms.",
+		rationaleHe:
+			"השיר מציג רצון הדדי בשלום וקורא במפורש לסיום המלחמה בלי להציע תנאים להסדר.",
+	},
 	"subliminal (סאבלימינל)::חומות (homot / walls)": {
 		category: "no_clear_resolution",
 		confidence: "high",

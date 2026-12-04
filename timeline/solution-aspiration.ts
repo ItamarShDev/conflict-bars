@@ -28,6 +28,30 @@ export const solutionAspirationAnnotations: Record<
 	string,
 	SolutionAspirationAnnotation
 > = {
+	"avi mesika (אבי מסיקה)::יד ביד (yad beyad / hand in hand)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "אז למה אנשים פוחדים ונשארים בבית",
+		sourceUrl:
+			"https://shironet.mako.co.il/artist?lang=1&prfid=4061&type=lyrics&wrkid=12850",
+		rationale: {
+			en: "The song calls for solidarity and relief from fear but does not say how to resolve the conflict.",
+			he: "השיר קורא ללכידות ולחיים ללא פחד, אך אינו מציע דרך ליישוב הסכסוך.",
+		},
+	},
+	"diwon & kosha dillz::no more war (drums of peace)": {
+		category: "peaceful_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "we both want peace and it’s still getting sorted",
+		sourceUrl:
+			"https://azlyrics.biz/k/kosha-dillz-lyrics/kosha-dillz-no-more-war-drums-of-peace-lyrics/",
+		rationale: {
+			en: "The song imagines a mutual desire for peace and explicitly calls for an end to war without proposing terms.",
+			he: "השיר מציג רצון הדדי בשלום וקורא במפורש לסיום המלחמה בלי להציע תנאים להסדר.",
+		},
+	},
 	"subliminal (סאבלימינל)::חומות (homot / walls)": {
 		category: "no_clear_resolution",
 		confidence: "high",
