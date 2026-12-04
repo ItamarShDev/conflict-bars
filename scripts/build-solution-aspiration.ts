@@ -23,6 +23,17 @@ const REQUEST_DELAY_MS = 150;
 const REVIEWED_ANNOTATIONS: Partial<
 	Record<string, Omit<Classification, "id" | "key"> & { basis: EvidenceBasis }>
 > = {
+	"hillel gutman & young buta (הילל גוטמן ויאנג בוטה)::איזה יום (eize yom / what a day)":
+		{
+			category: "no_clear_resolution",
+			confidence: "high",
+			basis: "full_lyrics",
+			evidence: "עכשיו הם יראו אותנו נכנסים / עם טנקים ועם מטוסים",
+			rationaleEn:
+				"The lyrics support military action and national solidarity after October 7, but do not propose a political settlement or an end-state for the conflict.",
+			rationaleHe:
+				"המילים תומכות בפעולה צבאית ובלכידות לאומית לאחר 7 באוקטובר, אך אינן מציעות הסדר מדיני או מצב סיום לסכסוך.",
+		},
 	"the shadow (הצל)::צל המוות (tzel hamavet / shadow of death)": {
 		category: "no_clear_resolution",
 		confidence: "high",
