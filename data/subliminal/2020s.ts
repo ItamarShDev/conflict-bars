@@ -174,8 +174,7 @@ export const subliminal2020s = [
 			],
 		},
 		links: {
-			lyrics:
-				"https://shironet.mako.co.il/artist?lang=1&prfid=1118&type=lyrics&wrkid=51747",
+			lyrics: "https://www.youtube.com/watch?v=IfG529GxhgA",
 			youtube: "https://www.youtube.com/watch?v=IfG529GxhgA",
 		},
 	},
