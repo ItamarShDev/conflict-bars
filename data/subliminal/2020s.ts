@@ -143,4 +143,37 @@ export const subliminal2020s = [
 			song_info: "https://www.deezer.com/en/album/771500251",
 		},
 	},
+	{
+		name: "חומות (Homot / Walls)",
+		artist: "Subliminal (סאבלימינל)",
+		collaborators: ["Daniel Saadon (דניאל סעדון)"],
+		language: "Hebrew",
+		published_date: "2021-04-15",
+		political_leaning: "unknown",
+		lyric_sample: {
+			original_language: "he",
+			hebrew: "על חומותייך עיר דויד הפקדתי שומרים",
+			english_translation: "On your walls, City of David, I have set guards",
+		},
+		context: {
+			he: "הפזמון מצטט את \"על חומותייך עיר דויד הפקדתי שומרים\", ובית אחר מתאר כדורים שורקים בין חומות. סאבלימינל מציג את רוב החומות כדעות קדומות ופחד, ומסיים בכך ש\"בעיר דויד אנחנו השומרים\". הראפ הוקלט ב־1999, והסינגל יצא ב־2021 עם פזמון חדש.",
+			en: "The chorus quotes “On your walls, City of David, I have set guards,” and one verse describes bullets whistling among walls. Subliminal mostly presents the walls as prejudice and fear, then closes with “in the City of David we are the guards.” The rap was recorded in 1999, and the single was released in 2021 with a new chorus.",
+			sources: [
+				{
+					url: "https://www.youtube.com/watch?v=IfG529GxhgA",
+					en: "Official video: 2021 release date and credits",
+					he: "הסרטון הרשמי: תאריך היציאה ב־2021 והקרדיטים",
+				},
+				{
+					url: "https://www.mako.co.il/music-Magazine/specials/Article-a6e881532990971027.htm",
+					en: "Mako: interview about the 1999 recording and 2021 single",
+					he: "mako: ראיון על ההקלטה מ־1999 והסינגל מ־2021",
+				},
+			],
+		},
+		links: {
+			lyrics: "https://shironet.mako.co.il/artist?lang=1&prfid=1118&type=lyrics&wrkid=51747",
+			youtube: "https://www.youtube.com/watch?v=IfG529GxhgA",
+		},
+	},
 ];

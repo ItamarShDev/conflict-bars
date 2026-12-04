@@ -470,6 +470,16 @@ const MANUAL_REVIEW_OVERRIDES: Record<
 		basis?: EvidenceBasis;
 	}
 > = {
+	"subliminal (סאבלימינל)::חומות (homot / walls)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "על חומותייך עיר דויד הפקדתי שומרים",
+		rationaleEn:
+			"The song invokes guards on Jerusalem’s walls and calls to bring down walls of prejudice, without proposing an Israeli–Palestinian settlement.",
+		rationaleHe:
+			"השיר מזכיר שומרים על חומות ירושלים וקורא להפיל חומות של דעות קדומות, אך אינו מציע הסדר ישראלי־פלסטיני.",
+	},
 	"abul3ees (أبو العيس)::s7eet (صحيت ما ماليش)": {
 		category: "no_clear_resolution",
 		confidence: "medium",
