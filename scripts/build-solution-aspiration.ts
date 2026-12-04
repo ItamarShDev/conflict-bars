@@ -23,6 +23,27 @@ const REQUEST_DELAY_MS = 150;
 const REVIEWED_ANNOTATIONS: Partial<
 	Record<string, Omit<Classification, "id" | "key"> & { basis: EvidenceBasis }>
 > = {
+	"subliminal (סאבלימינל)::חומות (homot / walls)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "כל אדם עם דיעה קדומה - לבנה / כל פחד שמונע הצלחה - לבנה",
+		rationaleEn:
+			"The lyric joins security imagery and a City of David refrain to walls as prejudice and barriers to local hip-hop. It proposes no specific Israeli–Palestinian political resolution; the call to bring down walls does not establish a stance on a particular border or separation barrier.",
+		rationaleHe:
+			"המילים מחברות דימויי ביטחון ופזמון על עיר דוד לחומות כדעות קדומות וחסמים בפני ההיפ־הופ המקומי. אין בהן הצעה לפתרון מדיני ישראלי־פלסטיני מסוים; הקריאה להפלת חומות אינה מעידה על עמדה כלפי גבול או מכשול הפרדה מסוים.",
+	},
+	"hillel gutman & young buta (הילל גוטמן ויאנג בוטה)::איזה יום (eize yom / what a day)":
+		{
+			category: "no_clear_resolution",
+			confidence: "high",
+			basis: "full_lyrics",
+			evidence: "עכשיו הם יראו אותנו נכנסים / עם טנקים ועם מטוסים",
+			rationaleEn:
+				"The lyrics support military action and national solidarity after October 7, but do not propose a political settlement or an end-state for the conflict.",
+			rationaleHe:
+				"המילים תומכות בפעולה צבאית ובלכידות לאומית לאחר 7 באוקטובר, אך אינן מציעות הסדר מדיני או מצב סיום לסכסוך.",
+		},
 	"the shadow (הצל)::צל המוות (tzel hamavet / shadow of death)": {
 		category: "no_clear_resolution",
 		confidence: "high",
@@ -470,16 +491,6 @@ const MANUAL_REVIEW_OVERRIDES: Record<
 		basis?: EvidenceBasis;
 	}
 > = {
-	"subliminal (סאבלימינל)::חומות (homot / walls)": {
-		category: "no_clear_resolution",
-		confidence: "high",
-		basis: "full_lyrics",
-		evidence: "על חומותייך עיר דויד הפקדתי שומרים",
-		rationaleEn:
-			"The song invokes guards on Jerusalem’s walls and calls to bring down walls of prejudice, without proposing an Israeli–Palestinian settlement.",
-		rationaleHe:
-			"השיר מזכיר שומרים על חומות ירושלים וקורא להפיל חומות של דעות קדומות, אך אינו מציע הסדר ישראלי־פלסטיני.",
-	},
 	"abul3ees (أبو العيس)::s7eet (صحيت ما ماليش)": {
 		category: "no_clear_resolution",
 		confidence: "medium",

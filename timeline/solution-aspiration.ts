@@ -32,11 +32,11 @@ export const solutionAspirationAnnotations: Record<
 		category: "no_clear_resolution",
 		confidence: "high",
 		evidenceBasis: "full_lyrics",
-		evidence: "על חומותייך עיר דויד הפקדתי שומרים",
+		evidence: "כל אדם עם דיעה קדומה - לבנה / כל פחד שמונע הצלחה - לבנה",
 		sourceUrl: "https://www.youtube.com/watch?v=IfG529GxhgA",
 		rationale: {
-			en: "The song invokes guards on Jerusalem’s walls and calls to bring down walls of prejudice, without proposing an Israeli–Palestinian settlement.",
-			he: "השיר מזכיר שומרים על חומות ירושלים וקורא להפיל חומות של דעות קדומות, אך אינו מציע הסדר ישראלי־פלסטיני.",
+			en: "The lyric joins security imagery and a City of David refrain to walls as prejudice and barriers to local hip-hop. It proposes no specific Israeli–Palestinian political resolution; the call to bring down walls does not establish a stance on a particular border or separation barrier.",
+			he: "המילים מחברות דימויי ביטחון ופזמון על עיר דוד לחומות כדעות קדומות וחסמים בפני ההיפ־הופ המקומי. אין בהן הצעה לפתרון מדיני ישראלי־פלסטיני מסוים; הקריאה להפלת חומות אינה מעידה על עמדה כלפי גבול או מכשול הפרדה מסוים.",
 		},
 	},
 	"abul3ees (أبو العيس)::s7eet (صحيت ما ماليش)": {
@@ -62,6 +62,18 @@ export const solutionAspirationAnnotations: Record<
 			he: "הפזמון קושר את אובדן השכונה לשנות התנחלות, אך אינו מציע הסדר מדיני.",
 		},
 	},
+	"hillel gutman & young buta (הילל גוטמן ויאנג בוטה)::איזה יום (eize yom / what a day)":
+		{
+			category: "no_clear_resolution",
+			confidence: "high",
+			evidenceBasis: "full_lyrics",
+			evidence: "עכשיו הם יראו אותנו נכנסים / עם טנקים ועם מטוסים",
+			sourceUrl: "https://www.youtube.com/watch?v=8d3rPnwBD-k",
+			rationale: {
+				en: "The lyrics support military action and national solidarity after October 7, but do not propose a political settlement or an end-state for the conflict.",
+				he: "המילים תומכות בפעולה צבאית ובלכידות לאומית לאחר 7 באוקטובר, אך אינן מציעות הסדר מדיני או מצב סיום לסכסוך.",
+			},
+		},
 	"the shadow (הצל)::צל המוות (tzel hamavet / shadow of death)": {
 		category: "no_clear_resolution",
 		confidence: "high",
