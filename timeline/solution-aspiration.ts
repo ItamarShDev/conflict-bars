@@ -52,6 +52,50 @@ export const solutionAspirationAnnotations: Record<
 			he: "השיר מציג רצון הדדי בשלום וקורא במפורש לסיום המלחמה בלי להציע תנאים להסדר.",
 		},
 	},
+	"nemesh (נמש)::עבדים (avadim / slaves)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "הסכסוך עם השכנים שלי כבר ייפתר",
+		sourceUrl: "https://lyricsweb.com/song/nemesh/nemesh-avadim",
+		rationale: {
+			en: "The verse mourns the prospect of another generation fighting, without calling for particular terms or proposing a way to end the conflict.",
+			he: "הבית מביע צער על האפשרות שדור נוסף יילחם, בלי לקרוא לתנאים מסוימים או להציע דרך לסיום הסכסוך.",
+		},
+	},
+	"nemesh (נמש)::רוחות של חיילים (ruchot shel hayalim / ghosts of soldiers)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "ראש הממשלה אנ'לא נלחם ת'מלחמה שלך",
+		sourceUrl: "https://lyricsweb.com/song/nemesh/nemesh-ruchot-shel-hayalim",
+		rationale: {
+			en: "The verse questions whose war the soldier is fighting and the chorus calls for change, but neither proposes a resolution to the conflict.",
+			he: "הבית שואל במלחמתו של מי החייל נלחם והפזמון קורא לשינוי, אך אינם מציעים פתרון לסכסוך.",
+		},
+	},
+	"nemesh (נמש)::שומר ישראלי (shomer yisraeli / israeli guard)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "שחמט גנרלים, משחקים פה בגופנו",
+		sourceUrl: "https://lyricsweb.com/song/nemesh/nemesh-shomer-israel",
+		rationale: {
+			en: "The song questions how leaders use soldiers and recalls previous withdrawals without proposing how the conflict should end.",
+			he: "השיר מבקר את האופן שבו מנהיגים משתמשים בחיילים ומזכיר נסיגות קודמות, בלי להציע כיצד לסיים את הסכסוך.",
+		},
+	},
+	"nemesh & shuliyat hakosem (נמש ושוליית הקוסם)::ישראל (yisrael / israel)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "לא רוצה למות מרקטה, בסדר?",
+		sourceUrl: "https://nemesh.bandcamp.com/track/--3",
+		rationale: {
+			en: "The dialogue weighs life in Israel against fears of rocket fire and military loss. Neither speaker proposes a resolution to the conflict.",
+			he: "הדיאלוג מציב את החיים בישראל מול החשש מירי רקטות ומשכול צבאי. אף אחת מהדמויות אינה מציעה פתרון לסכסוך.",
+		},
+	},
 	"subliminal (סאבלימינל)::חומות (homot / walls)": {
 		category: "no_clear_resolution",
 		confidence: "high",

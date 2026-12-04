@@ -16,6 +16,16 @@ export const artistPoliticalAffiliation: Record<
 		affiliation: "Unknown",
 		notes: "Hip-hop collaboration; no artist-level affiliation assigned.",
 	},
+	"Nemesh (נמש)": {
+		era: "2010s–present",
+		affiliation: "Unknown",
+		notes: "Israeli rapper Ron Cohen; no artist-level affiliation assigned.",
+	},
+	"Nemesh & Shuliyat HaKosem (נמש ושוליית הקוסם)": {
+		era: "2010s",
+		affiliation: "Unknown",
+		notes: "Israeli hip-hop duo; no artist-level affiliation assigned.",
+	},
 	"Hillel Gutman & Young Buta (הילל גוטמן ויאנג בוטה)": {
 		era: "2020s",
 		affiliation: "Unknown",
