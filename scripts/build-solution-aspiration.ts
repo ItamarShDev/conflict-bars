@@ -23,6 +23,44 @@ const REQUEST_DELAY_MS = 150;
 const REVIEWED_ANNOTATIONS: Partial<
 	Record<string, Omit<Classification, "id" | "key"> & { basis: EvidenceBasis }>
 > = {
+	"the shadow (הצל)::צל המוות (tzel hamavet / shadow of death)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "החיים הם חור שחור כשמביטים בתוך קנה",
+		rationaleEn:
+			"The song reflects on combat deaths and grief without proposing how the conflict should end.",
+		rationaleHe: "השיר עוסק במוות בקרב ובשכול בלי להציע דרך לסיים את הסכסוך.",
+	},
+	"subliminal (סאבלימינל)::peace in the middle east": {
+		category: "peaceful_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "We need peace in the Middle East",
+		rationaleEn:
+			"The chorus explicitly calls for peace and an end to religious violence without naming a political arrangement.",
+		rationaleHe:
+			"הפזמון קורא במפורש לשלום ולהפסקת האלימות בשם הדת בלי להציע הסדר מדיני.",
+	},
+	"shai 360 (שי 360)::forgive & forget": {
+		category: "peaceful_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "Extend our hands out and put our arms down.",
+		rationaleEn:
+			"The outro urges reconciliation and laying down arms without naming a political arrangement.",
+		rationaleHe: "בסיום השיר יש קריאה לפיוס ולהנחת הנשק בלי להציע הסדר מדיני.",
+	},
+	"shai 360 (שי 360)::חיילים אלמונים (unknown soldiers)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "חיילים אלמונים הננו, בלי מדים",
+		rationaleEn:
+			"The adaptation reprises a pre-state underground anthem without setting out a present-day political settlement.",
+		rationaleHe:
+			"העיבוד חוזר להמנון מחתרתי מתקופת המנדט בלי להציע הסדר מדיני בהווה.",
+	},
 	"haykal (هيكل)::vespa": {
 		category: "no_clear_resolution",
 		confidence: "high",

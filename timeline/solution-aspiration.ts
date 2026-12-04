@@ -28,6 +28,51 @@ export const solutionAspirationAnnotations: Record<
 	string,
 	SolutionAspirationAnnotation
 > = {
+	"the shadow (הצל)::צל המוות (tzel hamavet / shadow of death)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "החיים הם חור שחור כשמביטים בתוך קנה",
+		sourceUrl:
+			"https://shironet.mako.co.il/artist?lang=1&prfid=10254&type=lyrics&wrkid=21279",
+		rationale: {
+			en: "The song reflects on combat deaths and grief without proposing how the conflict should end.",
+			he: "השיר עוסק במוות בקרב ובשכול בלי להציע דרך לסיים את הסכסוך.",
+		},
+	},
+	"subliminal (סאבלימינל)::peace in the middle east": {
+		category: "peaceful_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "We need peace in the Middle East",
+		sourceUrl: "https://hebrewsongs.com/?song=peaceinthemiddleeast",
+		rationale: {
+			en: "The chorus explicitly calls for peace and an end to religious violence without naming a political arrangement.",
+			he: "הפזמון קורא במפורש לשלום ולהפסקת האלימות בשם הדת בלי להציע הסדר מדיני.",
+		},
+	},
+	"shai 360 (שי 360)::forgive & forget": {
+		category: "peaceful_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "Extend our hands out and put our arms down.",
+		sourceUrl: "https://shi360.bandcamp.com/track/forgive-forget",
+		rationale: {
+			en: "The outro urges reconciliation and laying down arms without naming a political arrangement.",
+			he: "בסיום השיר יש קריאה לפיוס ולהנחת הנשק בלי להציע הסדר מדיני.",
+		},
+	},
+	"shai 360 (שי 360)::חיילים אלמונים (unknown soldiers)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "חיילים אלמונים הננו, בלי מדים",
+		sourceUrl: "https://shi360.bandcamp.com/track/unknown-soldiers",
+		rationale: {
+			en: "The adaptation reprises a pre-state underground anthem without setting out a present-day political settlement.",
+			he: "העיבוד חוזר להמנון מחתרתי מתקופת המנדט בלי להציע הסדר מדיני בהווה.",
+		},
+	},
 	"haykal (هيكل)::vespa": {
 		category: "no_clear_resolution",
 		confidence: "high",
