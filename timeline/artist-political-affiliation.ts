@@ -6,6 +6,12 @@ export const artistPoliticalAffiliation: Record<
 		notes: string;
 	}
 > = {
+	"Hillel Gutman & Young Buta (הילל גוטמן ויאנג בוטה)": {
+		era: "2020s",
+		affiliation: "Unknown",
+		notes:
+			"Israeli rappers collaborating through HIPHOP FROM ISRAEL; no artist-level political affiliation assigned.",
+	},
 	"Doc Jazz": {
 		era: "2000s–present",
 		affiliation: "Unknown",
