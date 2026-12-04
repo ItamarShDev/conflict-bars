@@ -57,7 +57,8 @@ export const solutionAspirationAnnotations: Record<
 		confidence: "high",
 		evidenceBasis: "full_lyrics",
 		evidence: "הסכסוך עם השכנים שלי כבר ייפתר",
-		sourceUrl: "https://lyricsweb.com/song/nemesh/nemesh-avadim",
+		sourceUrl:
+			"https://azlyrics.biz/n/nemesh-%d7%a0%d7%9e%d7%a9-lyrics/nemesh-%d7%a0%d7%9e%d7%a9-avadim-%d7%a2%d7%91%d7%93%d7%99%d7%9d-lyrics/",
 		rationale: {
 			en: "The verse mourns the prospect of another generation fighting, without calling for particular terms or proposing a way to end the conflict.",
 			he: "הבית מביע צער על האפשרות שדור נוסף יילחם, בלי לקרוא לתנאים מסוימים או להציע דרך לסיום הסכסוך.",
@@ -68,7 +69,8 @@ export const solutionAspirationAnnotations: Record<
 		confidence: "high",
 		evidenceBasis: "full_lyrics",
 		evidence: "ראש הממשלה אנ'לא נלחם ת'מלחמה שלך",
-		sourceUrl: "https://lyricsweb.com/song/nemesh/nemesh-ruchot-shel-hayalim",
+		sourceUrl:
+			"https://www.lirikcinta.com/n/nemesh-%d7%a0%d7%9e%d7%a9/ruchot-shel-hayalim-%d7%a8%d7%95%d7%97%d7%95%d7%aa-%d7%a9%d7%9c-%d7%97%d7%99%d7%99%d7%9c%d7%99%d7%9d-nemesh-%d7%a0%d7%9e%d7%a9/",
 		rationale: {
 			en: "The verse questions whose war the soldier is fighting and the chorus calls for change, but neither proposes a resolution to the conflict.",
 			he: "הבית שואל במלחמתו של מי החייל נלחם והפזמון קורא לשינוי, אך אינם מציעים פתרון לסכסוך.",
@@ -79,7 +81,8 @@ export const solutionAspirationAnnotations: Record<
 		confidence: "high",
 		evidenceBasis: "full_lyrics",
 		evidence: "שחמט גנרלים, משחקים פה בגופנו",
-		sourceUrl: "https://lyricsweb.com/song/nemesh/nemesh-shomer-israel",
+		sourceUrl:
+			"https://azlyrics.biz/n/nemesh-%d7%a0%d7%9e%d7%a9-lyrics/nemesh-%d7%a0%d7%9e%d7%a9-shomer-israel-%d7%a9%d7%95%d7%9e%d7%a8-%d7%99%d7%a9%d7%a8%d7%90%d7%9c-lyrics/",
 		rationale: {
 			en: "The song questions how leaders use soldiers and recalls previous withdrawals without proposing how the conflict should end.",
 			he: "השיר מבקר את האופן שבו מנהיגים משתמשים בחיילים ומזכיר נסיגות קודמות, בלי להציע כיצד לסיים את הסכסוך.",
