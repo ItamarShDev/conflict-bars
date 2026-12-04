@@ -28,6 +28,29 @@ export const solutionAspirationAnnotations: Record<
 	string,
 	SolutionAspirationAnnotation
 > = {
+	"abul3ees (أبو العيس)::s7eet (صحيت ما ماليش)": {
+		category: "no_clear_resolution",
+		confidence: "medium",
+		evidenceBasis: "full_lyrics",
+		evidence: "الدار إنهدت",
+		sourceUrl: "https://abul3ees.bandcamp.com/track/s7eet",
+		rationale: {
+			en: "The verse links Jerusalem to an image of demolition without proposing a political resolution.",
+			he: "הבית קושר בין ירושלים להריסת בית, בלי להציע הסדר מדיני.",
+		},
+	},
+	"bigsam (بيج سام)::حارتي (harti / my neighborhood)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "دبحنا الطغيان وسنين الاستيطان",
+		sourceUrl:
+			"https://arablyrics.com/artist/%D8%A8%D9%8A%D8%AC-%D8%B3%D8%A7%D9%85/%D8%AD%D8%A7%D8%B1%D8%AA%D9%8A/",
+		rationale: {
+			en: "The chorus links neighborhood loss to years of settlement but does not propose a political resolution.",
+			he: "הפזמון קושר את אובדן השכונה לשנות התנחלות, אך אינו מציע הסדר מדיני.",
+		},
+	},
 	"the shadow (הצל)::צל המוות (tzel hamavet / shadow of death)": {
 		category: "no_clear_resolution",
 		confidence: "high",

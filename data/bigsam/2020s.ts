@@ -32,4 +32,34 @@ export const bigSam2020s = [
 			youtube: "https://www.youtube.com/watch?v=SJKeDG8lw04",
 		},
 	},
+	{
+		name: "حارتي (Harti / My Neighborhood)",
+		artist: "BiGSaM (بيج سام)",
+		published_date: "2021-05-19",
+		political_leaning: "unknown",
+		language: "Arabic",
+		lyric_sample: {
+			original_language: "ar",
+			arabic: "دبحنا الطغيان وسنين الاستيطان",
+			hebrew: "העריצות ושנות ההתנחלות טבחו בנו",
+			english_translation: "Tyranny and years of settlement slaughtered us",
+		},
+		context: {
+			en: "BiGSaM links the loss of his neighborhood to what he calls years of settlement. The single came out during the May 2021 escalation in Gaza, Israel and the West Bank, including East Jerusalem; the lyrics do not identify a particular neighborhood or propose a political settlement.",
+			he: "בי־ג׳י סאם קושר את אובדן השכונה שלו למה שהוא מכנה שנות התנחלות. הסינגל יצא בזמן ההסלמה במאי 2021 בעזה, בישראל ובגדה המערבית, כולל מזרח ירושלים; המילים אינן מזהות שכונה מסוימת ואינן מציעות הסדר מדיני.",
+			sources: [
+				{
+					url: "https://www.unocha.org/publications/report/occupied-palestinian-territory/occupied-palestinian-territory-opt-flash-update-9-escalation",
+					en: "UN OCHA: escalation update for May 19, 2021",
+					he: "או״ם: עדכון על ההסלמה ב־19 במאי 2021",
+				},
+			],
+		},
+		links: {
+			lyrics:
+				"https://arablyrics.com/artist/%D8%A8%D9%8A%D8%AC-%D8%B3%D8%A7%D9%85/%D8%AD%D8%A7%D8%B1%D8%AA%D9%8A/",
+			song_info:
+				"https://music.apple.com/bh/album/%D8%AD%D8%A7%D8%B1%D8%AA%D9%8A-single/1737859038",
+		},
+	},
 ] satisfies FileSongList;

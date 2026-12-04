@@ -470,6 +470,25 @@ const MANUAL_REVIEW_OVERRIDES: Record<
 		basis?: EvidenceBasis;
 	}
 > = {
+	"abul3ees (أبو العيس)::s7eet (صحيت ما ماليش)": {
+		category: "no_clear_resolution",
+		confidence: "medium",
+		basis: "full_lyrics",
+		evidence: "الدار إنهدت",
+		rationaleEn:
+			"The verse links Jerusalem to an image of demolition without proposing a political resolution.",
+		rationaleHe: "הבית קושר בין ירושלים להריסת בית, בלי להציע הסדר מדיני.",
+	},
+	"bigsam (بيج سام)::حارتي (harti / my neighborhood)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "دبحنا الطغيان وسنين الاستيطان",
+		rationaleEn:
+			"The chorus links neighborhood loss to years of settlement but does not propose a political resolution.",
+		rationaleHe:
+			"הפזמון קושר את אובדן השכונה לשנות התנחלות, אך אינו מציע הסדר מדיני.",
+	},
 	"aner (ענר)::יונה (yona / dove)": {
 		category: "peaceful_resolution",
 		confidence: "high",
