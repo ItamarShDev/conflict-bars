@@ -1,0 +1,156 @@
+.panel {
+	max-width: 68rem;
+	padding: clamp(1rem, 3vw, 2rem);
+	border: 1px solid var(--pass-rule);
+	border-radius: clamp(1.25rem, 3vw, 1.75rem);
+	background: var(--pass-paper-hi);
+	color: var(--pass-ink);
+}
+
+.panel h2 {
+	margin: 0;
+	font-family: "Pass It On Serif", Georgia, serif;
+	font-size: clamp(1.5rem, 3.5vw, 2.55rem);
+	font-weight: 700;
+	line-height: 1.15;
+}
+
+.panel p {
+	margin: 0;
+	color: var(--pass-muted);
+}
+
+.panel p.intro {
+	max-width: 58ch;
+	margin-block-start: 0.5rem;
+}
+
+.rows,
+.collaborations,
+.artists {
+	display: grid;
+	margin: 0;
+	padding: 0;
+}
+
+.rows,
+.collaborations {
+	gap: 0.7rem;
+	margin-block-start: 1.25rem;
+}
+
+.rows > li,
+.collaborations > li {
+	display: grid;
+	gap: 0.65rem;
+	min-width: 0;
+	padding: clamp(0.75rem, 2vw, 1.15rem);
+	border: 1px solid var(--pass-rule);
+	border-radius: 0.85rem;
+	background: var(--pass-paper);
+}
+
+.panel h3 {
+	margin: 0;
+	font-size: clamp(1.05rem, 2.5vw, 1.3rem);
+	font-weight: 800;
+	line-height: 1.25;
+}
+
+.row {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+	align-items: baseline;
+	gap: 0.5rem 1rem;
+}
+
+.value {
+	display: grid;
+	color: var(--pass-muted);
+	font-size: 0.83rem;
+	font-variant-numeric: tabular-nums;
+}
+
+.value strong {
+	color: var(--pass-ink);
+	font-size: clamp(1.15rem, 2.6vw, 1.55rem);
+	line-height: 1.2;
+}
+
+.bar {
+	height: 0.44rem;
+	overflow: hidden;
+	border-radius: 999px;
+	background: color-mix(in srgb, var(--pass-muted) 16%, transparent);
+}
+
+.bar span {
+	display: block;
+	height: 100%;
+	border-radius: inherit;
+	background: var(--pass-muted);
+}
+
+.featured .bar span {
+	background: var(--pass-yellow);
+}
+
+.links {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 0.25rem 0.85rem;
+	font-size: 0.85rem;
+	font-weight: 700;
+}
+
+.links a {
+	padding-block: 0.22rem;
+	color: var(--pass-ink);
+	text-decoration: underline;
+	text-underline-offset: 0.2em;
+}
+
+.links span {
+	border-radius: 999px;
+	padding: 0.18rem 0.6rem;
+	background: var(--pass-yellow);
+	color: #2b241d;
+}
+
+.panel p.method {
+	margin-block-start: 1rem;
+	font-size: 0.87rem;
+}
+
+.collaborations {
+	grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+}
+
+.collaborations > li {
+	grid-template-rows: auto auto auto 1fr auto;
+	align-items: start;
+}
+
+.collaborations time {
+	color: var(--pass-muted);
+	font-size: 0.85rem;
+	font-weight: 700;
+	font-variant-numeric: tabular-nums;
+}
+
+.artists {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.3rem;
+	font-size: 0.8rem;
+	font-weight: 700;
+}
+
+.artists li {
+	display: block;
+	padding: 0.18rem 0.55rem;
+	border: 1px solid var(--pass-rule);
+	border-radius: 999px;
+}

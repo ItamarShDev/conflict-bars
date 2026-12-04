@@ -196,12 +196,17 @@ export const translations = {
 		languageToggle: "עברית",
 		stats: {
 			title: "Catalog statistics",
-			subtitle: "Political patterns across the archive",
+			subtitle: "The archive in numbers",
 			description:
-				"Two complementary charts: release volume by political leaning, and the changing presence of coexistence and two-state aspirations in the lyrics.",
+				"Explore political themes, release timing, chart performance, and collaborations across the archive.",
 			tabsLabel: "Statistics views",
-			resolutionTab: "Resolution aspirations",
-			leaningTab: "Releases by leaning",
+			tabs: {
+				resolution: "Resolution aspirations",
+				leaning: "Releases by leaning",
+				response: "Conflict response",
+				popularity: "Popularity",
+				collaborations: "Collaborations",
+			},
 			resolutionChartTitle: "Shared-resolution aspirations over time",
 			resolutionChartDescription:
 				"Each bubble counts songs classified as aspiring to peaceful coexistence or a shared political resolution. Circle area is proportional to the count; solid inner circles mark explicit two-state support. Small dots mark exclusive or anti-compromise songs in the same year and leaning.",
@@ -415,12 +420,17 @@ export const translations = {
 		languageToggle: "English",
 		stats: {
 			title: "קצת מספרים",
-			subtitle: "דפוסים פוליטיים לאורך הארכיון",
+			subtitle: "הארכיון במספרים",
 			description:
-				"שני תרשימים משלימים: היקף שירים לפי נטייה פוליטית, והשתנות נוכחות הכמיהה לדו־קיום ולפתרון שתי המדינות במילים.",
+				"נושאים פוליטיים, זמני יציאה, הישגים במצעדים ושיתופי פעולה מתוך הארכיון.",
 			tabsLabel: "תצוגות סטטיסטיקה",
-			resolutionTab: "כמיהה לפתרון",
-			leaningTab: "שירים לפי נטייה",
+			tabs: {
+				resolution: "כמיהה לפתרון",
+				leaning: "שירים לפי נטייה",
+				response: "תגובה לסכסוך",
+				popularity: "פופולריות",
+				collaborations: "שיתופי פעולה",
+			},
 			resolutionChartTitle: "כמיהה לפתרון משותף לאורך זמן",
 			resolutionChartDescription:
 				"כל בועה סופרת שירים שסווגו כמבטאים כמיהה לדו־קיום שלום או לפתרון מדיני משותף. שטח העיגול יחסי לכמות; עיגול פנימי מלא מסמן תמיכה מפורשת בשתי מדינות. נקודות קטנות מסמנות שירים בלעדיים או מתנגדי פשרה באותה שנה ונטייה.",

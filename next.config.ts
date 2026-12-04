@@ -30,12 +30,8 @@ const nextConfig: NextConfig = {
 				destination: "/he/stats",
 			},
 			{
-				source: "/stats/leaning",
-				destination: "/he/stats/leaning",
-			},
-			{
-				source: "/stats/resolution",
-				destination: "/he/stats/resolution",
+				source: "/stats/:tab",
+				destination: "/he/stats/:tab",
 			},
 		];
 	},

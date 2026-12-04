@@ -1,30 +1,26 @@
 import Link from "next/link";
 import { translations } from "@/components/timeline/translations";
+import { type StatsTab, statsHref, statsTabs } from "./stats-routes";
 
 interface StatsTabsProps {
 	lang: "en" | "he";
-	active: "leaning" | "resolution";
+	active: StatsTab;
 }
 
 export function StatsTabs({ lang, active }: StatsTabsProps) {
-	const t = translations[lang];
-	const prefix = lang === "he" ? "/stats" : `/${lang}/stats`;
+	const t = translations[lang].stats;
 	return (
-		<nav className="stats-tabs" aria-label={t.stats.tabsLabel}>
-			<Link
-				href={prefix}
-				aria-current={active === "resolution" ? "page" : undefined}
-				className={active === "resolution" ? "active" : ""}
-			>
-				{t.stats.resolutionTab}
-			</Link>
-			<Link
-				href={`${prefix}/leaning`}
-				aria-current={active === "leaning" ? "page" : undefined}
-				className={active === "leaning" ? "active" : ""}
-			>
-				{t.stats.leaningTab}
-			</Link>
+		<nav className="stats-tabs" aria-label={t.tabsLabel}>
+			{statsTabs.map((tab) => (
+				<Link
+					key={tab}
+					href={statsHref(lang, tab)}
+					aria-current={active === tab ? "page" : undefined}
+					className={active === tab ? "active" : undefined}
+				>
+					{t.tabs[tab]}
+				</Link>
+			))}
 		</nav>
 	);
 }

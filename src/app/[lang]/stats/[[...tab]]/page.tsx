@@ -2,33 +2,32 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { BubbleChart } from "@/components/bubble/BubbleChart";
 import { getConflictBands } from "@/components/bubble/conflict-bands";
+import {
+	Collaborations,
+	ConflictResponse,
+	Popularity,
+} from "@/components/stats/CatalogEvidence";
 import { SolutionShiftChart } from "@/components/stats/SolutionShiftChart";
 import { StatsTabs } from "@/components/stats/StatsTabs";
+import { parseStatsTab, statsHref } from "@/components/stats/stats-routes";
 import { TimelineHeader } from "@/components/timeline/TimelineHeader";
 import { translations } from "@/components/timeline/translations";
 import { loadFileSongs } from "@/utils/file-songs";
 import { requireLocale } from "@/utils/locale";
 import { getCatalogStats } from "@/utils/timeline";
 
-type StatsTab = "resolution" | "leaning";
-
-function parseTab(value: string[] | undefined): StatsTab | null {
-	if (value === undefined) return "resolution";
-	if (value.length !== 1) return null;
-	if (value[0] === "resolution" || value[0] === "leaning") return value[0];
-	return null;
-}
-
 export async function generateMetadata({
 	params,
 }: {
-	params: Promise<{ lang: string }>;
+	params: Promise<{ lang: string; tab?: string[] }>;
 }): Promise<Metadata> {
-	const { lang } = await params;
+	const { lang, tab: tabSegments } = await params;
 	requireLocale(lang);
+	const tab = parseStatsTab(tabSegments);
+	if (!tab) notFound();
 	const t = translations[lang];
-	const title = `${t.stats.title} - ${t.title}`;
-	const canonical = `https://www.conflictbars.org${lang === "he" ? "" : `/${lang}`}/stats`;
+	const title = `${tab === "resolution" ? t.stats.title : t.stats.tabs[tab]} - ${t.title}`;
+	const canonical = `https://www.conflictbars.org${statsHref(lang, tab)}`;
 
 	return {
 		title,
@@ -57,13 +56,13 @@ export default async function StatsPage({
 }) {
 	const { lang, tab: tabSegments } = await params;
 	requireLocale(lang);
-	const tab = parseTab(tabSegments);
+	const tab = parseStatsTab(tabSegments);
 	if (!tab) notFound();
 
 	const songs = loadFileSongs();
 	const t = translations[lang];
 	const stats = getCatalogStats(songs);
-	const languageTogglePath = `${lang === "he" ? "/en/stats" : "/stats"}${tab === "leaning" ? "/leaning" : ""}`;
+	const languageTogglePath = statsHref(lang === "he" ? "en" : "he", tab);
 
 	return (
 		<div
@@ -95,19 +94,23 @@ export default async function StatsPage({
 
 			<main className="pass-it-on-chart-main">
 				<div className="pass-it-on-chart-content">
-					{tab === "resolution" ? (
+					{tab === "resolution" && (
 						<SolutionShiftChart
 							songs={songs}
 							lang={lang}
 							bands={getConflictBands(undefined, lang)}
 						/>
-					) : (
+					)}
+					{tab === "leaning" && (
 						<BubbleChart
 							songs={songs}
 							lang={lang}
 							bands={getConflictBands(undefined, lang)}
 						/>
 					)}
+					{tab === "response" && <ConflictResponse lang={lang} />}
+					{tab === "popularity" && <Popularity lang={lang} />}
+					{tab === "collaborations" && <Collaborations lang={lang} />}
 				</div>
 			</main>
 		</div>
