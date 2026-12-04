@@ -2563,17 +2563,6 @@ export const solutionAspirationAnnotations: Record<
 			he: "השיר מביע טראומה, אבל וכאב לאומי בעקבות מתקפת ה-7 באוקטובר, אך אינו מציע פתרון פוליטי.",
 		},
 	},
-	"odeya (אודיה)::חורף 23' (winter of 23)": {
-		category: "no_clear_resolution",
-		confidence: "high",
-		evidenceBasis: "full_lyrics",
-		evidence: "מדברים על גאולה שתבוא אני בינתיים רואה רק חורבן",
-		sourceUrl: "https://daletra.com/23253/lyrics/khurf-23.html",
-		rationale: {
-			en: "The song expresses trauma, grief, and national pain following the October 7 attacks, but does not propose a political resolution.",
-			he: "השיר מביע טראומה, אבל וכאב לאומי בעקבות מתקפת ה-7 באוקטובר, אך אינו מציע פתרון פוליטי.",
-		},
-	},
 	"ohav givati (אוהב גבעתי)::שרפנו קרשים (sarafnu krashim / we burned boards)":
 		{
 			category: "no_clear_resolution",
