@@ -152,12 +152,14 @@ export const subliminal2020s = [
 		political_leaning: "unknown",
 		lyric_sample: {
 			original_language: "he",
-			hebrew: "על חומותייך עיר דויד הפקדתי שומרים",
-			english_translation: "On your walls, City of David, I have set guards",
+			hebrew:
+				"כדורים שורקים באויר ומסביב חומות / על חומותייך עיר דויד הפקדתי שומרים",
+			english_translation:
+				"Bullets whistle through the air, and walls surround us / Upon your walls, City of David, I have stationed guards.",
 		},
 		context: {
-			he: 'הפזמון מצטט את "על חומותייך עיר דויד הפקדתי שומרים", ובית אחר מתאר כדורים שורקים בין חומות. סאבלימינל מציג את רוב החומות כדעות קדומות ופחד, ומסיים בכך ש"בעיר דויד אנחנו השומרים". הראפ הוקלט ב־1999, והסינגל יצא ב־2021 עם פזמון חדש.',
-			en: "The chorus quotes “On your walls, City of David, I have set guards,” and one verse describes bullets whistling among walls. Subliminal mostly presents the walls as prejudice and fear, then closes with “in the City of David we are the guards.” The rap was recorded in 1999, and the single was released in 2021 with a new chorus.",
+			he: "דימויי ירי וחומות ברחובות מתחברים לפזמון על שמירה על עיר דוד. בהמשך השיר החומות הן גם דעות קדומות וחסמים בפני ההיפ־הופ המקומי; אין כאן הצעה לפתרון מדיני. ההקלטה שיצאה ב־2021 משלבת ראפ מ־1999 ופזמון חדש של דניאל סעדון, ולא מהווה הוכחה ליציאת השיר ב־1999.",
+			en: "Street gunfire and enclosing walls lead into a refrain about guarding the City of David. Later, the walls also mean prejudice and barriers facing local hip-hop; the song offers no political settlement. Released in 2021, this recording combines a 1999 rap vocal with Daniel Saadon's new chorus, not evidence of a 1999 release.",
 			sources: [
 				{
 					url: "https://www.youtube.com/watch?v=IfG529GxhgA",
