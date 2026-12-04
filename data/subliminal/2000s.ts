@@ -1,5 +1,39 @@
 export const subliminal2000s = [
 	{
+		name: "Peace in the Middle East",
+		artist: "Subliminal (סאבלימינל)",
+		collaborators: [
+			"Gavriel Butler (גבריאל בטלר)",
+			"Shai 360 (שי 360)",
+			"Sivan (סיוון)",
+			"Ilan Babylon (אילן בבילון)",
+		],
+		language: "English/Hebrew",
+		published_date: "2004",
+		lyric_sample: {
+			original_language: "en",
+			hebrew: "אנחנו צריכים שלום במזרח התיכון",
+			english_translation: "We need peace in the Middle East",
+		},
+		context: {
+			he: "שיתוף פעולה מתוך אלבום משפחת תאקט, הקורא לשלום במזרח התיכון ודוחה הרג בשם הדת. סאבלימינל תיאר אותו בריאיון כתפילה לשלום.",
+			en: "A collaboration from the TACT All-Stars album calling for peace in the Middle East and rejecting killing in the name of religion. Subliminal described it in an interview as a prayer for peace.",
+			sources: [
+				{
+					url: "https://jewishjournal.com/culture/arts/10988/",
+					he: "ריאיון עם סאבלימינל על האלבום והשיר",
+					en: "Interview with Subliminal about the album and song",
+				},
+			],
+		},
+		links: {
+			lyrics: "https://hebrewsongs.com/?song=peaceinthemiddleeast",
+			song_info:
+				"https://music.apple.com/il/song/peace-in-the-middle-east/1532714964",
+			youtube: "https://www.youtube.com/watch?v=7XWTDlx2oE4",
+		},
+	},
+	{
 		name: "ארץ אהובה (Eretz Ahuva / Beloved Land)",
 		artist: "Subliminal (סאבלימינל)",
 		collaborators: ["Shlomi Shabat (שלומי שבת)"],

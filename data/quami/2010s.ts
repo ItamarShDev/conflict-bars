@@ -7,6 +7,7 @@ export const quami2010s = [
 			"Vulcan",
 			"Klakedan",
 			"Klein",
+			"Elparber (אלפרבר)",
 			"Muhammad Mughrabi (System Ali)",
 			"Fishy Hagadol (פישי הגדול)",
 		],
@@ -24,6 +25,7 @@ export const quami2010s = [
 		},
 		links: {
 			youtube: "https://www.youtube.com/watch?v=gA5ok8ENk5o",
+			song_info: "https://music.apple.com/cm/album/1362693015",
 		},
 	},
 	{

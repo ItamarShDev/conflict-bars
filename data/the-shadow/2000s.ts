@@ -21,6 +21,41 @@ export const theShadow2000s = [
 		},
 	},
 	{
+		name: "צל המוות (Tzel Hamavet / Shadow of Death)",
+		artist: "The Shadow (הצל)",
+		collaborators: ["Synergia (סינרגיה)"],
+		language: "Hebrew",
+		published_date: "2008",
+		lyric_sample: {
+			original_language: "he",
+			hebrew: "החיים הם חור שחור כשמביטים בתוך קנה",
+			english_translation:
+				"Life is a black hole when you look down a gun barrel.",
+		},
+		context: {
+			he: "הצל וסינרגיה שרים על חיילים שנפלו ועל השכול שמותירה הלחימה. הקליפ צולם בשדרות בתקופה של ירי קסאמים לעיר.",
+			en: "The Shadow and Synergia sing about fallen soldiers and the grief combat leaves behind. The video was filmed in Sderot during a period of Qassam rocket fire on the city.",
+			sources: [
+				{
+					url: "https://www.ynet.co.il/articles/0,7340,L-3534610,00.html",
+					he: "ynet על בכורת הקליפ של הסינגל",
+					en: "Ynet on the single's video premiere",
+				},
+				{
+					url: "https://www.walla.co.il/news/israel/1260571",
+					he: "וואלה על צילום הקליפ בשדרות בצל ירי הקסאמים",
+					en: "Walla on the Sderot video shoot amid Qassam rocket fire",
+				},
+			],
+		},
+		links: {
+			lyrics:
+				"https://shironet.mako.co.il/artist?lang=1&prfid=10254&type=lyrics&wrkid=21279",
+			song_info:
+				"https://music.apple.com/sz/album/%D7%A6%D7%9C-%D7%94%D7%9E%D7%95%D7%95%D7%AA-single/1463587597",
+		},
+	},
+	{
 		name: "הציוני האחרון (Hazioni Ha'acharon)",
 		artist: "The Shadow (הצל)",
 		collaborators: ["Subliminal (סאבלימינל)"],
