@@ -103,8 +103,7 @@ export const kla62000s = [
 			],
 		},
 		links: {
-			lyrics:
-				"https://shironet.mako.co.il/artist?lang=1&prfid=1045&type=lyrics&wrkid=13422",
+			lyrics: "https://lyrics.az/kele-6-kl-6/kele-6-kl-6/zmanim-zmnym.html",
 			song_info: "https://stereo-ve-mono.com/10305",
 		},
 	},

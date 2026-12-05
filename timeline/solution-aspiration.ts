@@ -57,8 +57,7 @@ export const solutionAspirationAnnotations: Record<
 		confidence: "high",
 		evidenceBasis: "full_lyrics",
 		evidence: "זה יום בו אין שום חומר נפץ ואין שום מלחמה",
-		sourceUrl:
-			"https://shironet.mako.co.il/artist?lang=1&prfid=1045&type=lyrics&wrkid=13422",
+		sourceUrl: "https://lyrics.az/kele-6-kl-6/kele-6-kl-6/zmanim-zmnym.html",
 		rationale: {
 			en: "The verse imagines a future without explosives or war and does not specify a political arrangement.",
 			he: "הבית מתאר עתיד בלי חומר נפץ ובלי מלחמה, אך לא מפרט הסדר מדיני.",
