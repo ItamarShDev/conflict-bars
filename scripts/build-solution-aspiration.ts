@@ -23,6 +23,88 @@ const REQUEST_DELAY_MS = 150;
 const REVIEWED_ANNOTATIONS: Partial<
 	Record<string, Omit<Classification, "id" | "key"> & { basis: EvidenceBasis }>
 > = {
+	"shabak samech (שבק ס)::לעוף כמו ציפור (la’uf kmo tzipor / fly like a bird)":
+		{
+			category: "peaceful_resolution",
+			confidence: "high",
+			basis: "full_lyrics",
+			evidence: "אדונים לעצמנו לא על אחינו, שכינינו",
+			rationaleEn:
+				"The song imagines an end to armed conflict and domination of neighbors without proposing a state arrangement.",
+			rationaleHe:
+				"השיר מדמיין סוף לעימות המזוין ולשליטה בשכנים, בלי להציע הסדר מדיני מסוים.",
+		},
+	"shabak samech (שבק ס)::מה שהיה היה (ma shehaya haya / what was is past)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "מחלון המקלט עוד לא הפרחתי יונה",
+		rationaleEn:
+			"The shelter and dove reflect an unfulfilled longing for quiet; the track does not advocate an outcome for the conflict.",
+		rationaleHe:
+			"המקלט והיונה מבטאים געגוע לשקט שטרם הגיע, בלי לקדם פתרון לסכסוך.",
+	},
+	"amit agnon (עמית עגנון)::גיבורים (giborim / heroes)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "שירתנו בדרום מאז איבדתי את הצפון",
+		rationaleEn:
+			"The song describes lasting trauma and grief after service without proposing an end to the conflict.",
+		rationaleHe:
+			"השיר מתאר טראומה ואבל שנמשכים אחרי השירות, בלי להציע דרך לסיים את הסכסוך.",
+	},
+	"yuval illuz (יובל אילוז)::כמו סלע (kmo sela / like a rock)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "אתה חוזר לאט לעניינים סיימנו הנשמה אתה נושם בכוחות של עצמך",
+		rationaleEn:
+			"The recording centers on a wounded friend’s recovery, not on how the conflict should end.",
+		rationaleHe:
+			"השיר מתמקד בהחלמתו של חבר שנפצע, ולא בשאלה כיצד לסיים את הסכסוך.",
+	},
+	"yuval illuz (יובל אילוז)::גן עדן جنّة (gan eden / janna / paradise)": {
+		category: "peaceful_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "عنصرية واحتلال ما بجيب حل",
+		rationaleEn:
+			"The bilingual exchange rejects occupation and racism and asks people on both sides to live safely together.",
+		rationaleHe:
+			"הדיאלוג הדו־לשוני דוחה כיבוש וגזענות ומבקש חיים בטוחים ומשותפים.",
+	},
+	"blnky::מגדל שמירה (migdal shmira / guard tower)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "אין אף פעם מנצח במלחמת אין ברירה",
+		rationaleEn:
+			"The artists recount military service and rocket alerts and question the cost of war without describing an alternative or settlement.",
+		rationaleHe:
+			"הראפרים מתארים שירות צבאי ואזעקות ומעלים שאלות על מחיר המלחמה בלי להציע חלופה או הסדר.",
+	},
+	"yuval illuz (יובל אילוז)::הבריכה בניר עוז (habreikha benir oz / the pool at nir oz)":
+		{
+			category: "no_clear_resolution",
+			confidence: "high",
+			basis: "full_lyrics",
+			evidence: "לא כותב בשיר הזה בית כי בקיבוץ עוד לא חזרו אל הבית",
+			rationaleEn:
+				"The lyric focuses on home and displacement after the attack, without setting out a political resolution.",
+			rationaleHe:
+				"המילים עוסקות בבית ובעקירה אחרי המתקפה, בלי להציע פתרון מדיני.",
+		},
+	"yuval illuz (יובל אילוז)::חרד (hared / anxious)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "בזמן שאני והחבר׳ה חוזרים למילואים",
+		rationaleEn:
+			"The target is unequal conscription inside Israel, not a proposed outcome of the Israeli–Palestinian conflict.",
+		rationaleHe:
+			"השיר מבקר את אי־השוויון בגיוס בישראל; הוא אינו מציע פתרון לסכסוך הישראלי־פלסטיני.",
+	},
 	"halutzei hahalal (חלוצי החלל)::סתכל לתוך עיני (stakel letokh einai / look into my eyes)":
 		{
 			category: "peaceful_resolution",
