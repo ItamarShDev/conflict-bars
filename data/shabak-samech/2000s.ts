@@ -86,7 +86,7 @@ export const shabakSamech2000s = [
 		},
 		links: {
 			lyrics:
-				"https://shironet.mako.co.il/artist?lang=1&prfid=934&type=lyrics&wrkid=30048",
+				"https://lyrics.az/shabak-samech-shb-q-s/boom-carnaval-bvm-qrnbl/laoof-kmo-zipor-l-vp-kmv-tsypvr.html",
 			song_info:
 				"https://www.mako.co.il/music-news/singles/Article-d7428bd399a7c11006.htm",
 		},
@@ -116,7 +116,7 @@ export const shabakSamech2000s = [
 		},
 		links: {
 			lyrics:
-				"https://shironet.mako.co.il/artist?lang=1&prfid=934&type=lyrics&wrkid=21449",
+				"https://lyrics.az/shabak-samech-shb-q-s/boom-carnaval-bvm-qrnbl/ma-shehaya-haya-mh-shhyh-hyh.html",
 			song_info:
 				"https://www.mako.co.il/music-Magazine/reviews/Article-3e3912a53a8cc11004.htm",
 		},

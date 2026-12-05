@@ -36,7 +36,7 @@ export const solutionAspirationAnnotations: Record<
 			evidenceBasis: "full_lyrics",
 			evidence: "אדונים לעצמנו לא על אחינו, שכינינו",
 			sourceUrl:
-				"https://shironet.mako.co.il/artist?lang=1&prfid=934&type=lyrics&wrkid=30048",
+				"https://lyrics.az/shabak-samech-shb-q-s/boom-carnaval-bvm-qrnbl/laoof-kmo-zipor-l-vp-kmv-tsypvr.html",
 			rationale: {
 				en: "The song imagines an end to armed conflict and domination of neighbors without proposing a state arrangement.",
 				he: "השיר מדמיין סוף לעימות המזוין ולשליטה בשכנים, בלי להציע הסדר מדיני מסוים.",
@@ -48,43 +48,10 @@ export const solutionAspirationAnnotations: Record<
 		evidenceBasis: "full_lyrics",
 		evidence: "מחלון המקלט עוד לא הפרחתי יונה",
 		sourceUrl:
-			"https://shironet.mako.co.il/artist?lang=1&prfid=934&type=lyrics&wrkid=21449",
+			"https://lyrics.az/shabak-samech-shb-q-s/boom-carnaval-bvm-qrnbl/ma-shehaya-haya-mh-shhyh-hyh.html",
 		rationale: {
 			en: "The shelter and dove reflect an unfulfilled longing for quiet; the track does not advocate an outcome for the conflict.",
 			he: "המקלט והיונה מבטאים געגוע לשקט שטרם הגיע, בלי לקדם פתרון לסכסוך.",
-		},
-	},
-	"amit agnon (עמית עגנון)::גיבורים (giborim / heroes)": {
-		category: "no_clear_resolution",
-		confidence: "high",
-		evidenceBasis: "full_lyrics",
-		evidence: "שירתנו בדרום מאז איבדתי את הצפון",
-		sourceUrl: "https://patiphon.co.il/music/ylv9287ALX",
-		rationale: {
-			en: "The song describes lasting trauma and grief after service without proposing an end to the conflict.",
-			he: "השיר מתאר טראומה ואבל שנמשכים אחרי השירות, בלי להציע דרך לסיים את הסכסוך.",
-		},
-	},
-	"yuval illuz (יובל אילוז)::כמו סלע (kmo sela / like a rock)": {
-		category: "no_clear_resolution",
-		confidence: "high",
-		evidenceBasis: "full_lyrics",
-		evidence: "אתה חוזר לאט לעניינים סיימנו הנשמה אתה נושם בכוחות של עצמך",
-		sourceUrl: "https://patiphon.co.il/music/wvw8468QAX",
-		rationale: {
-			en: "The recording centers on a wounded friend’s recovery, not on how the conflict should end.",
-			he: "השיר מתמקד בהחלמתו של חבר שנפצע, ולא בשאלה כיצד לסיים את הסכסוך.",
-		},
-	},
-	"yuval illuz (יובל אילוז)::גן עדן جنّة (gan eden / janna / paradise)": {
-		category: "peaceful_resolution",
-		confidence: "high",
-		evidenceBasis: "full_lyrics",
-		evidence: "عنصرية واحتلال ما بجيب حل",
-		sourceUrl: "https://patiphon.co.il/music/bcn3926CQA",
-		rationale: {
-			en: "The bilingual exchange rejects occupation and racism and asks people on both sides to live safely together.",
-			he: "הדיאלוג הדו־לשוני דוחה כיבוש וגזענות ומבקש חיים בטוחים ומשותפים.",
 		},
 	},
 	"blnky::מגדל שמירה (migdal shmira / guard tower)": {
@@ -92,33 +59,11 @@ export const solutionAspirationAnnotations: Record<
 		confidence: "high",
 		evidenceBasis: "full_lyrics",
 		evidence: "אין אף פעם מנצח במלחמת אין ברירה",
-		sourceUrl: "https://lyrks.com/lyrics/blnky/migdal-shmira",
+		sourceUrl:
+			"https://azlyrics.biz/b/blnky-lyrics/blnky-migdal-shmira-%d7%9e%d7%92%d7%93%d7%9c-%d7%a9%d7%9e%d7%99%d7%a8%d7%94-lyrics/",
 		rationale: {
 			en: "The artists recount military service and rocket alerts and question the cost of war without describing an alternative or settlement.",
 			he: "הראפרים מתארים שירות צבאי ואזעקות ומעלים שאלות על מחיר המלחמה בלי להציע חלופה או הסדר.",
-		},
-	},
-	"yuval illuz (יובל אילוז)::הבריכה בניר עוז (habreikha benir oz / the pool at nir oz)":
-		{
-			category: "no_clear_resolution",
-			confidence: "high",
-			evidenceBasis: "full_lyrics",
-			evidence: "לא כותב בשיר הזה בית כי בקיבוץ עוד לא חזרו אל הבית",
-			sourceUrl: "https://patiphon.co.il/music/add8987FGU",
-			rationale: {
-				en: "The lyric focuses on home and displacement after the attack, without setting out a political resolution.",
-				he: "המילים עוסקות בבית ובעקירה אחרי המתקפה, בלי להציע פתרון מדיני.",
-			},
-		},
-	"yuval illuz (יובל אילוז)::חרד (hared / anxious)": {
-		category: "no_clear_resolution",
-		confidence: "high",
-		evidenceBasis: "full_lyrics",
-		evidence: "בזמן שאני והחבר׳ה חוזרים למילואים",
-		sourceUrl: "https://patiphon.co.il/music/add8987FGU",
-		rationale: {
-			en: "The target is unequal conscription inside Israel, not a proposed outcome of the Israeli–Palestinian conflict.",
-			he: "השיר מבקר את אי־השוויון בגיוס בישראל; הוא אינו מציע פתרון לסכסוך הישראלי־פלסטיני.",
 		},
 	},
 	"halutzei hahalal (חלוצי החלל)::סתכל לתוך עיני (stakel letokh einai / look into my eyes)":

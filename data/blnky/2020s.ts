@@ -23,7 +23,8 @@ export const blnky2020s = [
 			],
 		},
 		links: {
-			lyrics: "https://lyrks.com/lyrics/blnky/migdal-shmira",
+			lyrics:
+				"https://azlyrics.biz/b/blnky-lyrics/blnky-migdal-shmira-%d7%9e%d7%92%d7%93%d7%9c-%d7%a9%d7%9e%d7%99%d7%a8%d7%94-lyrics/",
 			song_info: "https://open.spotify.com/album/1uqVh2LRcy0YBt1AwCZodG",
 		},
 	},
