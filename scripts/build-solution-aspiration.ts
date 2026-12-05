@@ -75,6 +75,66 @@ const REVIEWED_ANNOTATIONS: Partial<
 			rationaleHe:
 				"המילים מעמידות את שגרת החיים הקודמת מול הטלטלה של משבר החטופים, בלי להציע פתרון מדיני.",
 		},
+	"avi mesika (אבי מסיקה)::יד ביד (yad beyad / hand in hand)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "אז למה אנשים פוחדים ונשארים בבית",
+		rationaleEn:
+			"The song calls for solidarity and relief from fear but does not say how to resolve the conflict.",
+		rationaleHe:
+			"השיר קורא ללכידות ולחיים ללא פחד, אך אינו מציע דרך ליישוב הסכסוך.",
+	},
+	"diwon & kosha dillz::no more war (drums of peace)": {
+		category: "peaceful_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "we both want peace and it’s still getting sorted",
+		rationaleEn:
+			"The song imagines a mutual desire for peace and explicitly calls for an end to war without proposing terms.",
+		rationaleHe:
+			"השיר מציג רצון הדדי בשלום וקורא במפורש לסיום המלחמה בלי להציע תנאים להסדר.",
+	},
+	"nemesh (נמש)::עבדים (avadim / slaves)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "הסכסוך עם השכנים שלי כבר ייפתר",
+		rationaleEn:
+			"The verse mourns the prospect of another generation fighting, without calling for particular terms or proposing a way to end the conflict.",
+		rationaleHe:
+			"הבית מביע צער על האפשרות שדור נוסף יילחם, בלי לקרוא לתנאים מסוימים או להציע דרך לסיום הסכסוך.",
+	},
+	"nemesh (נמש)::רוחות של חיילים (ruchot shel hayalim / ghosts of soldiers)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "ראש הממשלה אנ'לא נלחם ת'מלחמה שלך",
+		rationaleEn:
+			"The verse questions whose war the soldier is fighting and the chorus calls for change, but neither proposes a resolution to the conflict.",
+		rationaleHe:
+			"הבית שואל במלחמתו של מי החייל נלחם והפזמון קורא לשינוי, אך אינם מציעים פתרון לסכסוך.",
+	},
+	"nemesh (נמש)::שומר ישראלי (shomer yisraeli / israeli guard)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "שחמט גנרלים, משחקים פה בגופנו",
+		rationaleEn:
+			"The song questions how leaders use soldiers and recalls previous withdrawals without proposing how the conflict should end.",
+		rationaleHe:
+			"השיר מבקר את האופן שבו מנהיגים משתמשים בחיילים ומזכיר נסיגות קודמות, בלי להציע כיצד לסיים את הסכסוך.",
+	},
+	"nemesh & shuliyat hakosem (נמש ושוליית הקוסם)::ישראל (yisrael / israel)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "לא רוצה למות מרקטה, בסדר?",
+		rationaleEn:
+			"The dialogue weighs life in Israel against fears of rocket fire and military loss. Neither speaker proposes a resolution to the conflict.",
+		rationaleHe:
+			"הדיאלוג מציב את החיים בישראל מול החשש מירי רקטות ומשכול צבאי. אף אחת מהדמויות אינה מציעה פתרון לסכסוך.",
+	},
 	"tamer nafar (תאמר נפאר)::rock it like a palestinian": {
 		category: "insufficient_evidence",
 		confidence: "low",
