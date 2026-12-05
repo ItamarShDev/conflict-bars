@@ -51,17 +51,15 @@ export const tamernafar2020s = [
 	{
 		name: "Rock it like a Palestinian",
 		artist: "Tamer Nafar (תאמר נפאר)",
-		published_date: "2020",
-		lyric_sample: {
-			hebrew: "Fight the occupation coming straight from the curfew",
-			english_translation:
-				"Fight the occupation coming straight from the curfew",
-		},
+		collaborators: ["Rasha Nahas", "Nasir Al Bashir"],
+		published_date: "2025-11-26",
 		context: {
-			he: "סינגל מ-2020 על מאבק נגד הכיבוש 'היישר מהעוצר'.",
-			en: "A 2020 single about fighting the occupation 'coming straight from the curfew'.",
+			he: "סינגל משותף של תאמר נפאר, ראשה נחאס ונאסר אל־בשיר, שיצא ב־26 בנובמבר 2025.",
+			en: "A single by Tamer Nafar, Rasha Nahas and Nasir Al Bashir, released on November 26, 2025.",
 		},
 		links: {
+			song_info:
+				"https://music.apple.com/us/album/rock-it-like-a-palestinian-single/1853523972",
 			youtube: "https://www.youtube.com/watch?v=X8NqDqcXFD4",
 		},
 	},

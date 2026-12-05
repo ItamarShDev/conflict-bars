@@ -11,7 +11,8 @@ export type SolutionAspirationCategory =
 export type SolutionEvidenceBasis =
 	| "full_lyrics"
 	| "partial_lyrics"
-	| "catalog_excerpt";
+	| "catalog_excerpt"
+	| "unavailable";
 
 export type SolutionAspirationConfidence = "high" | "medium" | "low";
 
@@ -4054,14 +4055,14 @@ export const solutionAspirationAnnotations: Record<
 		},
 	},
 	"tamer nafar (תאמר נפאר)::rock it like a palestinian": {
-		category: "no_clear_resolution",
-		confidence: "high",
-		evidenceBasis: "full_lyrics",
-		evidence: "Fight the occupation coming straight from the curfew",
+		category: "insufficient_evidence",
+		confidence: "low",
+		evidenceBasis: "unavailable",
+		evidence: "",
 		sourceUrl: undefined,
 		rationale: {
-			en: "The song focuses on Palestinian identity, resistance to occupation, and personal expression without proposing a specific political resolution.",
-			he: "השיר מתמקד בזהות פלסטינית, התנגדות לכיבוש וביטוי אישי מבלי להציע פתרון פוליטי ספציפי.",
+			en: "The linked release confirms the recording, but its lyrics have not been verified for classification.",
+			he: "המקור המקושר מאמת את ההקלטה, אך מילותיה לא אומתו לצורך הסיווג.",
 		},
 	},
 	"tamer nafar (תאמר נפאר)::the beat never goes off": {
