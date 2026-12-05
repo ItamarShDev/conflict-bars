@@ -61,4 +61,64 @@ export const shabakSamech2000s = [
 			lyrics: "https://shirrim.com/song-lyrics/בום-קרנבל/",
 		},
 	},
+	{
+		name: "לעוף כמו ציפור (La’uf Kmo Tzipor / Fly Like a Bird)",
+		artist: "Shabak Samech (שבק ס)",
+		language: "Hebrew",
+		published_date: "2008",
+		political_leaning: "left",
+		lyric_sample: {
+			original_language: "he",
+			hebrew: "אדונים לעצמנו לא על אחינו, שכינינו",
+			english_translation:
+				"Masters of ourselves, not over our brothers and neighbors.",
+		},
+		context: {
+			he: "השיר מדמיין עולם בלי צבא ובלי פת״ח, ומבקש עצמאות שאינה שליטה בשכנים. בביקורת על הסינגל מ־2008 תואר השיר כביטוי לעמדה החברתית־פוליטית של הלהקה.",
+			en: "The song imagines a world with neither armies nor Fatah and asks for self-determination without ruling over neighbors. Mako’s 2008 review identified the single as an expression of the group’s social and political outlook.",
+			sources: [
+				{
+					url: "https://www.mako.co.il/music-Magazine/reviews/Article-3e3912a53a8cc11004.htm",
+					he: "ביקורת על האלבום, מאקו",
+					en: "Album review, Mako",
+				},
+			],
+		},
+		links: {
+			lyrics:
+				"https://lyrics.az/shabak-samech-shb-q-s/boom-carnaval-bvm-qrnbl/laoof-kmo-zipor-l-vp-kmv-tsypvr.html",
+			song_info:
+				"https://www.mako.co.il/music-news/singles/Article-d7428bd399a7c11006.htm",
+		},
+	},
+	{
+		name: "מה שהיה היה (Ma Shehaya Haya / What Was Is Past)",
+		artist: "Shabak Samech (שבק ס)",
+		language: "Hebrew",
+		published_date: "2008",
+		political_leaning: "unknown",
+		lyric_sample: {
+			original_language: "he",
+			hebrew: "מחלון המקלט עוד לא הפרחתי יונה",
+			english_translation:
+				"I haven’t yet released a dove from the shelter window.",
+		},
+		context: {
+			he: "הדובר משיב לנוסטלגיה בתמונה של יונה שטרם יצאה מחלון המקלט. ביקורת האלבום מ־2008 זיהתה בשיר גם פרודיה על ׳גבעת התחמושת׳ ועל ׳הר הבית בידינו׳, הקושרת את הדימויים לזיכרון מלחמת ששת הימים.",
+			en: "The narrator answers nostalgia with a dove that has yet to leave the shelter window. Mako’s 2008 album review also identified parodies of ‘Ammunition Hill’ and ‘The Temple Mount Is in Our Hands,’ tying the imagery to memories of the Six-Day War.",
+			sources: [
+				{
+					url: "https://music.apple.com/il/album/%D7%91%D7%95%D7%9D-%D7%A7%D7%A8%D7%A0%D7%91%D7%9C/1632419768",
+					he: "בום קרנבל, אפל מיוזיק",
+					en: "Boom Carnival, Apple Music",
+				},
+			],
+		},
+		links: {
+			lyrics:
+				"https://lyrics.az/shabak-samech-shb-q-s/boom-carnaval-bvm-qrnbl/ma-shehaya-haya-mh-shhyh-hyh.html",
+			song_info:
+				"https://www.mako.co.il/music-Magazine/reviews/Article-3e3912a53a8cc11004.htm",
+		},
+	},
 ];
