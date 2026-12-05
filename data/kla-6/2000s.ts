@@ -69,7 +69,7 @@ export const kla62000s = [
 					en: "Second Intifada context",
 				},
 				{
-					url: "https://stereo-ve-mono.com/10305",
+					url: "https://www.disccenter.co.il/prod/60674/%D7%9B%D7%9C%D7%90-6",
 					he: "רשימת רצועות התקליטור המקורי",
 					en: "Original album track list",
 				},
@@ -104,7 +104,7 @@ export const kla62000s = [
 		},
 		links: {
 			lyrics: "https://lyrics.az/kele-6-kl-6/kele-6-kl-6/zmanim-zmnym.html",
-			song_info: "https://stereo-ve-mono.com/10305",
+			song_info: "https://www.disccenter.co.il/prod/60674/%D7%9B%D7%9C%D7%90-6",
 		},
 	},
 ];
