@@ -2,6 +2,7 @@ import { LEANINGS } from "@/components/bubble/chart-data";
 import { getSongLeaning } from "@/utils/timeline";
 import {
 	type SolutionAspirationAnnotation,
+	type SolutionEvidenceBasis,
 	solutionAspirationAnnotations,
 } from "../../../timeline/solution-aspiration";
 import type {
@@ -41,10 +42,7 @@ export interface ResolutionChartData {
 		opposed: number;
 		insufficient: number;
 	};
-	basisCounts: Record<
-		"full_lyrics" | "partial_lyrics" | "catalog_excerpt",
-		number
-	>;
+	basisCounts: Record<SolutionEvidenceBasis, number>;
 }
 
 export function solutionKey(song: Pick<FileSong, "artist" | "name">): string {
@@ -66,6 +64,7 @@ export function buildResolutionChartData(
 		full_lyrics: 0,
 		partial_lyrics: 0,
 		catalog_excerpt: 0,
+		unavailable: 0,
 	};
 
 	for (const song of songs) {

@@ -75,7 +75,8 @@ export function SolutionShiftChart({
 				{t.stats.methodNote
 					.replace("{{full}}", String(data.basisCounts.full_lyrics))
 					.replace("{{partial}}", String(data.basisCounts.partial_lyrics))
-					.replace("{{excerpt}}", String(data.basisCounts.catalog_excerpt))}
+					.replace("{{excerpt}}", String(data.basisCounts.catalog_excerpt))
+					.replace("{{unavailable}}", String(data.basisCounts.unavailable))}
 			</p>
 		</section>
 	);
