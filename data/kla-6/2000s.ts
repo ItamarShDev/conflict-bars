@@ -42,4 +42,70 @@ export const kla62000s = [
 				"https://shironet.mako.co.il/artist?lang=1&prfid=1045&type=lyrics&wrkid=10435",
 		},
 	},
+	{
+		name: "ישראל (Yisrael / Israel)",
+		artist: "Kla 6 (כלא 6)",
+		collaborators: [
+			"Subliminal & The Shadow",
+			"Shai 360 (שי 360)",
+			"Cholo (צ'ולו)",
+		],
+		language: "Hebrew",
+		published_date: "2004",
+		political_leaning: "unknown",
+		lyric_sample: {
+			original_language: "he",
+			hebrew: "פיגועים כאב ודרמה, אסור לאבד את הראש",
+			english_translation:
+				"Attacks, pain and turmoil; we mustn’t lose our heads.",
+		},
+		context: {
+			he: "הבית ממקם את הסיפור בישראל של 2003 ומתאר פיגועים ואבדות בקרב אזרחים בזמן האינתיפאדה השנייה. השיר שואל כיצד חיים עם אלימות שחוזרת שוב ושוב, בלי לתמוך בעמדה מפלגתית או להציע הסדר מדיני.",
+			en: "The verse sets its scene in 2003 and describes attacks and the deaths of civilians during the Second Intifada. It asks how people live with recurring violence rather than advocating a party line or peace plan.",
+			sources: [
+				{
+					url: "https://www.britannica.com/topic/intifada",
+					he: "רקע על האינתיפאדה השנייה",
+					en: "Second Intifada context",
+				},
+				{
+					url: "https://stereo-ve-mono.com/10305",
+					he: "רשימת רצועות התקליטור המקורי",
+					en: "Original album track list",
+				},
+			],
+		},
+		links: {
+			lyrics: "https://www.nomorelyrics.net/il/kla_6/ywral-lyrics.html",
+			song_info: "https://open.spotify.com/track/77rtnXgqfOMJoYQzqXjXmv",
+		},
+	},
+	{
+		name: "זמנים (Zmanim / Times)",
+		artist: "Kla 6 (כלא 6)",
+		language: "Hebrew",
+		published_date: "2004",
+		political_leaning: "unknown",
+		lyric_sample: {
+			original_language: "he",
+			hebrew: "זה יום בו אין שום חומר נפץ ואין שום מלחמה",
+			english_translation: "It’s a day with no explosives and no war.",
+		},
+		context: {
+			he: "השיר יצא בזמן האינתיפאדה השנייה ועובר מתיאורים של פיגועים וכותרות על הרג לעתיד שבו ילדים משחקים בלי פחד. הוא מבטא שאיפה לסיום האלימות בלי לתמוך בהסדר מדיני מסוים.",
+			en: "Released during the Second Intifada, the song moves from bombings and headlines about killings to a future in which children play without fear. It imagines an end to violence without endorsing a political arrangement.",
+			sources: [
+				{
+					url: "https://www.britannica.com/topic/intifada",
+					he: "רקע על האינתיפאדה השנייה",
+					en: "Second Intifada context",
+				},
+			],
+		},
+		links: {
+			lyrics:
+				"https://shironet.mako.co.il/artist?lang=1&prfid=1045&type=lyrics&wrkid=13422",
+			song_info: "https://stereo-ve-mono.com/10305",
+		},
+	},
 ];

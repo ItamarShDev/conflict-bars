@@ -23,6 +23,58 @@ const REQUEST_DELAY_MS = 150;
 const REVIEWED_ANNOTATIONS: Partial<
 	Record<string, Omit<Classification, "id" | "key"> & { basis: EvidenceBasis }>
 > = {
+	"halutzei hahalal (חלוצי החלל)::סתכל לתוך עיני (stakel letokh einai / look into my eyes)":
+		{
+			category: "peaceful_resolution",
+			confidence: "high",
+			basis: "full_lyrics",
+			evidence: "בוא נשאר אחים ולא אויבים",
+			rationaleEn:
+				"The song asks listeners to remain brothers rather than enemies and rejects the logic of war without specifying a political arrangement.",
+			rationaleHe:
+				"השיר מבקש להישאר אחים ולא אויבים ודוחה את היגיון המלחמה, בלי להציע הסדר מדיני מסוים.",
+		},
+	"kla 6 (כלא 6)::ישראל (yisrael / israel)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "פיגועים כאב ודרמה, אסור לאבד את הראש",
+		rationaleEn:
+			"The song describes attacks and mourning and asks how to live through them, without proposing an end to the conflict.",
+		rationaleHe:
+			"השיר מתאר פיגועים ואבל ושואל איך חיים לצידם, בלי להציע דרך לסיים את הסכסוך.",
+	},
+	"kla 6 (כלא 6)::זמנים (zmanim / times)": {
+		category: "peaceful_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "זה יום בו אין שום חומר נפץ ואין שום מלחמה",
+		rationaleEn:
+			"The verse imagines a future without explosives or war and does not specify a political arrangement.",
+		rationaleHe:
+			"הבית מתאר עתיד בלי חומר נפץ ובלי מלחמה, אך לא מפרט הסדר מדיני.",
+	},
+	"duda gang (דודא גאנג)::מי משוגע? (mi meshuga? / who’s crazy?)": {
+		category: "exclusive_or_opposed",
+		confidence: "medium",
+		basis: "full_lyrics",
+		evidence: "נכנסנו לעזה נצא רק שלא ישאר",
+		rationaleEn:
+			"The verses turn mourning after October 7 into calls for retaliation in Gaza, describing destruction there as the desired outcome.",
+		rationaleHe:
+			"הבתים עוברים מהאבל אחרי 7 באוקטובר לקריאות לנקמה בעזה, ומציגים הרס שם כתוצאה רצויה.",
+	},
+	"vadim mechona (ואדים מכונה)::לחיות בסרט (כמה טוב היה) (lichyot baseret / living in a movie)":
+		{
+			category: "no_clear_resolution",
+			confidence: "high",
+			basis: "full_lyrics",
+			evidence: "שלא הכרנו מגפות וחטופים",
+			rationaleEn:
+				"The lyric contrasts earlier daily life with the shock of the hostage crisis and offers no political prescription.",
+			rationaleHe:
+				"המילים מעמידות את שגרת החיים הקודמת מול הטלטלה של משבר החטופים, בלי להציע פתרון מדיני.",
+		},
 	"subliminal (סאבלימינל)::חומות (homot / walls)": {
 		category: "no_clear_resolution",
 		confidence: "high",

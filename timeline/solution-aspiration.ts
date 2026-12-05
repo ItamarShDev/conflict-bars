@@ -28,6 +28,66 @@ export const solutionAspirationAnnotations: Record<
 	string,
 	SolutionAspirationAnnotation
 > = {
+	"halutzei hahalal (חלוצי החלל)::סתכל לתוך עיני (stakel letokh einai / look into my eyes)":
+		{
+			category: "peaceful_resolution",
+			confidence: "high",
+			evidenceBasis: "full_lyrics",
+			evidence: "בוא נשאר אחים ולא אויבים",
+			sourceUrl:
+				"https://shironet.mako.co.il/artist?lang=1&prfid=406&type=lyrics&wrkid=3599",
+			rationale: {
+				en: "The song asks listeners to remain brothers rather than enemies and rejects the logic of war without specifying a political arrangement.",
+				he: "השיר מבקש להישאר אחים ולא אויבים ודוחה את היגיון המלחמה, בלי להציע הסדר מדיני מסוים.",
+			},
+		},
+	"kla 6 (כלא 6)::ישראל (yisrael / israel)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "פיגועים כאב ודרמה, אסור לאבד את הראש",
+		sourceUrl: "https://www.nomorelyrics.net/il/kla_6/ywral-lyrics.html",
+		rationale: {
+			en: "The song describes attacks and mourning and asks how to live through them, without proposing an end to the conflict.",
+			he: "השיר מתאר פיגועים ואבל ושואל איך חיים לצידם, בלי להציע דרך לסיים את הסכסוך.",
+		},
+	},
+	"kla 6 (כלא 6)::זמנים (zmanim / times)": {
+		category: "peaceful_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "זה יום בו אין שום חומר נפץ ואין שום מלחמה",
+		sourceUrl:
+			"https://shironet.mako.co.il/artist?lang=1&prfid=1045&type=lyrics&wrkid=13422",
+		rationale: {
+			en: "The verse imagines a future without explosives or war and does not specify a political arrangement.",
+			he: "הבית מתאר עתיד בלי חומר נפץ ובלי מלחמה, אך לא מפרט הסדר מדיני.",
+		},
+	},
+	"duda gang (דודא גאנג)::מי משוגע? (mi meshuga? / who’s crazy?)": {
+		category: "exclusive_or_opposed",
+		confidence: "medium",
+		evidenceBasis: "full_lyrics",
+		evidence: "נכנסנו לעזה נצא רק שלא ישאר",
+		sourceUrl:
+			"https://lyrics.lol/artist/3373670-DUDA-GANG-%D7%93%D7%95%D7%93%D7%90-%D7%92%D7%90%D7%A0%D7%92/lyrics/9744597-Mi-Meshuga-%D7%9E%D7%99-%D7%9E%D7%A9%D7%95%D7%92%D7%A2",
+		rationale: {
+			en: "The verses turn mourning after October 7 into calls for retaliation in Gaza, describing destruction there as the desired outcome.",
+			he: "הבתים עוברים מהאבל אחרי 7 באוקטובר לקריאות לנקמה בעזה, ומציגים הרס שם כתוצאה רצויה.",
+		},
+	},
+	"vadim mechona (ואדים מכונה)::לחיות בסרט (כמה טוב היה) (lichyot baseret / living in a movie)":
+		{
+			category: "no_clear_resolution",
+			confidence: "high",
+			evidenceBasis: "full_lyrics",
+			evidence: "שלא הכרנו מגפות וחטופים",
+			sourceUrl: "https://yuvalerel.com/2024/06/19/vadim-mechona/",
+			rationale: {
+				en: "The lyric contrasts earlier daily life with the shock of the hostage crisis and offers no political prescription.",
+				he: "המילים מעמידות את שגרת החיים הקודמת מול הטלטלה של משבר החטופים, בלי להציע פתרון מדיני.",
+			},
+		},
 	"subliminal (סאבלימינל)::חומות (homot / walls)": {
 		category: "no_clear_resolution",
 		confidence: "high",

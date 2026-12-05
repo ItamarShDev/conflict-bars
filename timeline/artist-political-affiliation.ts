@@ -6,6 +6,23 @@ export const artistPoliticalAffiliation: Record<
 		notes: string;
 	}
 > = {
+	"Halutzei HaHalal (חלוצי החלל)": {
+		era: "2000s",
+		affiliation: "Unknown",
+		notes:
+			"Israeli hip-hop group; no artist-level political affiliation assigned.",
+	},
+	"Duda Gang (דודא גאנג)": {
+		era: "2020s",
+		affiliation: "Unknown",
+		notes:
+			"Israeli hip-hop group; no artist-level political affiliation assigned.",
+	},
+	"Vadim Mechona (ואדים מכונה)": {
+		era: "2020s",
+		affiliation: "Unknown",
+		notes: "Israeli rapper; no artist-level political affiliation assigned.",
+	},
 	"Hillel Gutman & Young Buta (הילל גוטמן ויאנג בוטה)": {
 		era: "2020s",
 		affiliation: "Unknown",
