@@ -83,6 +83,16 @@ const REVIEWED_ANNOTATIONS: Partial<
 		rationaleHe:
 			"הדיאלוג מציב את החיים בישראל מול החשש מירי רקטות ומשכול צבאי. אף אחת מהדמויות אינה מציעה פתרון לסכסוך.",
 	},
+	"tamer nafar (תאמר נפאר)::rock it like a palestinian": {
+		category: "insufficient_evidence",
+		confidence: "low",
+		basis: "unavailable",
+		evidence: "",
+		rationaleEn:
+			"The linked release confirms the recording, but its lyrics have not been verified for classification.",
+		rationaleHe:
+			"המקור המקושר מאמת את ההקלטה, אך מילותיה לא אומתו לצורך הסיווג.",
+	},
 	"subliminal (סאבלימינל)::חומות (homot / walls)": {
 		category: "no_clear_resolution",
 		confidence: "high",
@@ -930,7 +940,11 @@ const MANUAL_REVIEW_OVERRIDES: Record<
 	},
 };
 
-type EvidenceBasis = "full_lyrics" | "partial_lyrics" | "catalog_excerpt";
+type EvidenceBasis =
+	| "full_lyrics"
+	| "partial_lyrics"
+	| "catalog_excerpt"
+	| "unavailable";
 type ClassificationCategory =
 	| "explicit_two_state"
 	| "peaceful_resolution"
@@ -1653,7 +1667,7 @@ export type SolutionAspirationCategory =
 	| "exclusive_or_opposed"
 	| "insufficient_evidence";
 
-export type SolutionEvidenceBasis = "full_lyrics" | "partial_lyrics" | "catalog_excerpt";
+export type SolutionEvidenceBasis = "full_lyrics" | "partial_lyrics" | "catalog_excerpt" | "unavailable";
 
 export type SolutionAspirationConfidence = "high" | "medium" | "low";
 
