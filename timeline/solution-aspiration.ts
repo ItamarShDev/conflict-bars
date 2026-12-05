@@ -29,6 +29,77 @@ export const solutionAspirationAnnotations: Record<
 	string,
 	SolutionAspirationAnnotation
 > = {
+	"avi mesika (אבי מסיקה)::יד ביד (yad beyad / hand in hand)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "אז למה אנשים פוחדים ונשארים בבית",
+		sourceUrl:
+			"https://www.tab4u.com/lyrics/songs/105_%D7%90%D7%91%D7%99_%D7%9E%D7%A1%D7%99%D7%A7%D7%94_%D7%95%D7%90%D7%95%D7%A8%D7%98%D7%9C_%D7%90%D7%95%D7%A4%D7%A7_-_%D7%99%D7%93_%D7%91%D7%99%D7%93.html",
+		rationale: {
+			en: "The song calls for solidarity and relief from fear but does not say how to resolve the conflict.",
+			he: "השיר קורא ללכידות ולחיים ללא פחד, אך אינו מציע דרך ליישוב הסכסוך.",
+		},
+	},
+	"diwon & kosha dillz::no more war (drums of peace)": {
+		category: "peaceful_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "we both want peace and it’s still getting sorted",
+		sourceUrl:
+			"https://azlyrics.biz/k/kosha-dillz-lyrics/kosha-dillz-no-more-war-drums-of-peace-lyrics/",
+		rationale: {
+			en: "The song imagines a mutual desire for peace and explicitly calls for an end to war without proposing terms.",
+			he: "השיר מציג רצון הדדי בשלום וקורא במפורש לסיום המלחמה בלי להציע תנאים להסדר.",
+		},
+	},
+	"nemesh (נמש)::עבדים (avadim / slaves)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "הסכסוך עם השכנים שלי כבר ייפתר",
+		sourceUrl:
+			"https://azlyrics.biz/n/nemesh-%d7%a0%d7%9e%d7%a9-lyrics/nemesh-%d7%a0%d7%9e%d7%a9-avadim-%d7%a2%d7%91%d7%93%d7%99%d7%9d-lyrics/",
+		rationale: {
+			en: "The verse mourns the prospect of another generation fighting, without calling for particular terms or proposing a way to end the conflict.",
+			he: "הבית מביע צער על האפשרות שדור נוסף יילחם, בלי לקרוא לתנאים מסוימים או להציע דרך לסיום הסכסוך.",
+		},
+	},
+	"nemesh (נמש)::רוחות של חיילים (ruchot shel hayalim / ghosts of soldiers)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "ראש הממשלה אנ'לא נלחם ת'מלחמה שלך",
+		sourceUrl:
+			"https://www.lirikcinta.com/n/nemesh-%d7%a0%d7%9e%d7%a9/ruchot-shel-hayalim-%d7%a8%d7%95%d7%97%d7%95%d7%aa-%d7%a9%d7%9c-%d7%97%d7%99%d7%99%d7%9c%d7%99%d7%9d-nemesh-%d7%a0%d7%9e%d7%a9/",
+		rationale: {
+			en: "The verse questions whose war the soldier is fighting and the chorus calls for change, but neither proposes a resolution to the conflict.",
+			he: "הבית שואל במלחמתו של מי החייל נלחם והפזמון קורא לשינוי, אך אינם מציעים פתרון לסכסוך.",
+		},
+	},
+	"nemesh (נמש)::שומר ישראלי (shomer yisraeli / israeli guard)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "שחמט גנרלים, משחקים פה בגופנו",
+		sourceUrl:
+			"https://azlyrics.biz/n/nemesh-%d7%a0%d7%9e%d7%a9-lyrics/nemesh-%d7%a0%d7%9e%d7%a9-shomer-israel-%d7%a9%d7%95%d7%9e%d7%a8-%d7%99%d7%a9%d7%a8%d7%90%d7%9c-lyrics/",
+		rationale: {
+			en: "The song questions how leaders use soldiers and recalls previous withdrawals without proposing how the conflict should end.",
+			he: "השיר מבקר את האופן שבו מנהיגים משתמשים בחיילים ומזכיר נסיגות קודמות, בלי להציע כיצד לסיים את הסכסוך.",
+		},
+	},
+	"nemesh & shuliyat hakosem (נמש ושוליית הקוסם)::ישראל (yisrael / israel)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "לא רוצה למות מרקטה, בסדר?",
+		sourceUrl: "https://nemesh.bandcamp.com/track/--3",
+		rationale: {
+			en: "The dialogue weighs life in Israel against fears of rocket fire and military loss. Neither speaker proposes a resolution to the conflict.",
+			he: "הדיאלוג מציב את החיים בישראל מול החשש מירי רקטות ומשכול צבאי. אף אחת מהדמויות אינה מציעה פתרון לסכסוך.",
+		},
+	},
 	"subliminal (סאבלימינל)::חומות (homot / walls)": {
 		category: "no_clear_resolution",
 		confidence: "high",
