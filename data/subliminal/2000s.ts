@@ -1,35 +1,5 @@
 export const subliminal2000s = [
 	{
-		name: "המקום המושלם (HaMakom HaMushlam / The Perfect Place)",
-		artist: "Subliminal (סאבלימינל)",
-		collaborators: ["Sivan Bahnam (סיוון)"],
-		language: "Hebrew",
-		published_date: "2006",
-		political_leaning: "right",
-		lyric_sample: {
-			original_language: "he",
-			hebrew: "מתבייש שקוראים לצבא ההגנה צבא כובש",
-			english_translation:
-				"I’m ashamed that they call the Defense Forces an occupying army.",
-		},
-		context: {
-			he: "הבית מזכיר את מבצע חומת מגן מהאינתיפאדה השנייה. הדובר מתנגד לתיאור צה״ל כצבא כובש; העמדה הימנית כאן נובעת מהטענה שבבית, לא מעמדות האמנים.",
-			en: "The verse invokes Operation Defensive Shield from the Second Intifada. The narrator rejects describing the IDF as an occupying army; that argument, not the performers’ politics, supports the song’s right-leaning label.",
-			sources: [
-				{
-					url: "https://www.idf.il/en/mini-sites/wars-and-operations/operation-defensive-shield/",
-					he: "רקע על מבצע חומת מגן ב־2002",
-					en: "Background on Operation Defensive Shield in 2002",
-				},
-			],
-		},
-		links: {
-			lyrics:
-				"https://lyricsweb.com/song/subliminal/subliminal-hamakom-hamushlam",
-			song_info: "https://israel-music.com/sivan/perfect_place/",
-		},
-	},
-	{
 		name: "Peace in the Middle East",
 		artist: "Subliminal (סאבלימינל)",
 		collaborators: [
