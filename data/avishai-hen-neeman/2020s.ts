@@ -13,8 +13,8 @@ export const avishaiHenNeeman2020s = [
 			english_translation: "Undaunted by battles, we conquer lands",
 		},
 		context: {
-			en: "Released during the March 2026 war with Iran, the song links wartime endurance to Jewish religious identity. The verse speaks approvingly of taking land and puts fighting before peace in the present, without identifying a territory or proposing a postwar settlement.",
-			he: "השיר יצא בזמן המלחמה עם איראן במרץ 2026 וקושר את העמידה במלחמה לזהות דתית יהודית. הבית מתאר כיבוש אדמות בחיוב ומעדיף לחימה על פני שלום לעת עתה, בלי לציין שטח מסוים או להציע הסדר ליום שאחרי.",
+			en: "Released during the March 2026 war with Iran, the song links wartime endurance to Jewish religious identity. The verse speaks approvingly of taking land and puts fighting before peace for now; the closing lines nevertheless call for peace without proposing a settlement.",
+			he: "השיר יצא בזמן המלחמה עם איראן במרץ 2026 וקושר את העמידה במלחמה לזהות דתית יהודית. הבית מתאר כיבוש אדמות בחיוב ומעדיף לחימה על פני שלום לעת עתה, אך שורות הסיום קוראות לשלום בלי להציע הסדר מדיני.",
 			sources: [
 				{
 					url: "https://www.inn.co.il/news/693452",

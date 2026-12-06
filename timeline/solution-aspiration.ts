@@ -4762,14 +4762,14 @@ export const solutionAspirationAnnotations: Record<
 	},
 	"avishai shua & hen neeman / grayman (אבישי שוע וחן נאמן / גריימן)::הר סיני (har sinai / mount sinai)":
 		{
-			category: "no_clear_resolution",
+			category: "peaceful_resolution",
 			confidence: "high",
 			evidenceBasis: "full_lyrics",
-			evidence: "אז אין שלום עכשיו נלחמים אוזרים עוז",
+			evidence: "עם שלם דורש שלום",
 			sourceUrl: "https://hamchazek.com/watch/iwg0W7u1dA4",
 			rationale: {
-				en: "The verse rejects peace for the present and urges fighting, but does not specify a postwar settlement.",
-				he: "הבית דוחה שלום לעת עתה וקורא להילחם, אך אינו מפרט הסדר ליום שאחרי המלחמה.",
+				en: "The verse puts fighting before peace for now, but the closing lines explicitly call for peace without specifying a settlement.",
+				he: "הבית מעדיף לחימה על פני שלום לעת עתה, אך שורות הסיום קוראות במפורש לשלום בלי לפרט הסדר מדיני.",
 			},
 		},
 };
