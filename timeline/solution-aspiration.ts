@@ -29,6 +29,55 @@ export const solutionAspirationAnnotations: Record<
 	string,
 	SolutionAspirationAnnotation
 > = {
+	"shabak samech (שבק ס)::מפילים את הפצצה (mepilim et haptzatza / dropping the bomb)":
+		{
+			category: "no_clear_resolution",
+			confidence: "high",
+			evidenceBasis: "full_lyrics",
+			evidence: "שום שמחה שום אסון שירות בלבנון",
+			sourceUrl: "https://lyrks.com/lyrics/shabak-samech/mepilim-et-haptzatza",
+			rationale: {
+				en: "The verse refers to military service in Lebanon but makes no proposal for ending the conflict.",
+				he: "הבית מזכיר שירות צבאי בלבנון אך אינו מציע דרך לסיים את הסכסוך.",
+			},
+		},
+	"subliminal (סאבלימינל)::המקום המושלם (hamakom hamushlam / the perfect place)":
+		{
+			category: "no_clear_resolution",
+			confidence: "high",
+			evidenceBasis: "full_lyrics",
+			evidence: "מתבייש שקוראים לצבא ההגנה צבא כובש",
+			sourceUrl:
+				"https://shironet.mako.co.il/artist?lang=1&prfid=5172&type=lyrics&wrkid=15929",
+			rationale: {
+				en: "The narrator defends the army’s role and imagines a calmer home, but does not propose a way to resolve the conflict.",
+				he: "הדובר מגן על תפקיד הצבא ומדמיין בית שקט יותר, אך אינו מציע דרך לפתור את הסכסוך.",
+			},
+		},
+	"hadag nahash (הדג נחש)::להתחלק בעיר (lehitchalek ba'ir / share the city)": {
+		category: "peaceful_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "נתחלק בעיר לא נפרק את העיר",
+		sourceUrl:
+			"https://shironet.mako.co.il/artist?lang=1&prfid=333&type=lyrics&wrkid=17383",
+		rationale: {
+			en: "The repeated appeal for Jews and Arabs to share Jerusalem advocates peaceful coexistence without setting out a two-state plan.",
+			he: "הקריאה החוזרת ליהודים ולערבים לחלוק את ירושלים מצדדת בחיים משותפים בלי להציע תוכנית לשתי מדינות.",
+		},
+	},
+	"subliminal (סאבלימינל)::עיניים להם (eynaim lahem / their eyes)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "לא אניות סיוע! זה אניות טרור!",
+		sourceUrl:
+			"https://shironet.mako.co.il/artist?lang=1&prfid=1118&type=lyrics&wrkid=29405",
+		rationale: {
+			en: "The verse takes a hawkish position on the flotilla but does not propose a political resolution.",
+			he: "הבית נוקט עמדה נצית כלפי המשט, אך אינו מציע הסדר מדיני.",
+		},
+	},
 	"halutzei hahalal (חלוצי החלל)::סתכל לתוך עיני (stakel letokh einai / look into my eyes)":
 		{
 			category: "peaceful_resolution",

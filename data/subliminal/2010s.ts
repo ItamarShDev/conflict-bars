@@ -1,5 +1,40 @@
 export const subliminal2010s = [
 	{
+		name: "עיניים להם (Eynaim Lahem / Their Eyes)",
+		artist: "Subliminal (סאבלימינל)",
+		collaborators: ["Cholo (צ'ולו)"],
+		language: "Hebrew",
+		published_date: "2010-12-22",
+		political_leaning: "right",
+		lyric_sample: {
+			original_language: "he",
+			hebrew: "לא אניות סיוע! זה אניות טרור!",
+			english_translation: "Not aid ships! These are terror ships!",
+		},
+		context: {
+			he: "השיר, שיצא בעקבות משט עזה במאי 2010, מציג את ספינות המשט כאיום ותוקף את מסגורן כספינות סיוע. זו עמדת הדובר בשיר, לא קביעה עובדתית של האתר.",
+			en: "Released after the May 2010 Gaza flotilla incident, the song presents the ships as a security threat and rejects calling them aid vessels. That is the narrator’s stance, not a factual assertion by the site.",
+			sources: [
+				{
+					url: "https://www.mako.co.il/music-news/singles/Article-daa7623d09d0d21006.htm",
+					he: "דיווח על יציאת הסינגל ואזכור המשט בשיר",
+					en: "Release coverage identifying the song’s flotilla reference",
+				},
+				{
+					url: "https://www.un.org/unispal/document/auto-insert-205969/",
+					he: "דו״ח ועדת האו״ם על המשט לעזה",
+					en: "UN panel report on the Gaza flotilla incident",
+				},
+			],
+		},
+		links: {
+			lyrics:
+				"https://shironet.mako.co.il/artist?lang=1&prfid=1118&type=lyrics&wrkid=29405",
+			song_info:
+				"https://music.apple.com/us/album/their-eyes-eynaim-lahem-single/412954788",
+		},
+	},
+	{
 		name: "זה קורה (Ze Kore / It's Happening)",
 		artist: "Subliminal (סאבלימינל)",
 		collaborators: ["Arik Lavie (אריק לביא)", "Sivan Bahnam (סיוון)"],
