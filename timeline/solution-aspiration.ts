@@ -4737,4 +4737,39 @@ export const solutionAspirationAnnotations: Record<
 				he: "הפזמון מביע במפורש תקווה לסיום המלחמות, בלי להציע הסדר מדיני.",
 			},
 		},
+	"sruli broncher (שרולי ברונכר)::די! (dai! / enough!)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "לא נכנע מול מחבל",
+		sourceUrl:
+			"https://bagels.tv/%d7%a9%d7%a8%d7%95%d7%9c%d7%99-%d7%9e%d7%90%d7%a8%d7%97-%d7%90%d7%aa-%d7%92%d7%a8%d7%99%d7%99%d7%9e%d7%9f-%d7%95%d7%90%d7%9c%d7%a2%d7%96%d7%a8-%d7%93%d7%99-official-music-video/",
+		rationale: {
+			en: "The song urges resistance to attacks without proposing a way to end the conflict.",
+			he: "השיר קורא לעמוד מול הפיגועים, בלי להציע דרך לסיום הסכסוך.",
+		},
+	},
+	"kosha dillz::bring the family home": {
+		category: "peaceful_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "I believe in coexisting",
+		sourceUrl: "https://koshadillz.bandcamp.com/track/bring-the-family-home",
+		rationale: {
+			en: "Alongside the call to bring hostages home, the verse endorses peace and coexistence without specifying a settlement.",
+			he: "לצד הקריאה להשבת החטופים, הבית מביע תמיכה בשלום ובחיים משותפים בלי לפרט הסדר מדיני.",
+		},
+	},
+	"avishai shua & hen neeman / grayman (אבישי שוע וחן נאמן / גריימן)::הר סיני (har sinai / mount sinai)":
+		{
+			category: "no_clear_resolution",
+			confidence: "high",
+			evidenceBasis: "full_lyrics",
+			evidence: "אז אין שלום עכשיו נלחמים אוזרים עוז",
+			sourceUrl: "https://hamchazek.com/watch/iwg0W7u1dA4",
+			rationale: {
+				en: "The verse rejects peace for the present and urges fighting, but does not specify a postwar settlement.",
+				he: "הבית דוחה שלום לעת עתה וקורא להילחם, אך אינו מפרט הסדר ליום שאחרי המלחמה.",
+			},
+		},
 };

@@ -990,6 +990,36 @@ const MANUAL_REVIEW_OVERRIDES: Record<
 			"המילים מוחות על שלילת זכויות ואובדן בתים בלי להציע הסדר מדיני.",
 		evidence: "مين هادم داري؟",
 	},
+	"sruli broncher (שרולי ברונכר)::די! (dai! / enough!)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "לא נכנע מול מחבל",
+		rationaleEn:
+			"The song urges resistance to attacks without proposing a way to end the conflict.",
+		rationaleHe: "השיר קורא לעמוד מול הפיגועים, בלי להציע דרך לסיום הסכסוך.",
+	},
+	"kosha dillz::bring the family home": {
+		category: "peaceful_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "I believe in coexisting",
+		rationaleEn:
+			"Alongside the call to bring hostages home, the verse endorses peace and coexistence without specifying a settlement.",
+		rationaleHe:
+			"לצד הקריאה להשבת החטופים, הבית מביע תמיכה בשלום ובחיים משותפים בלי לפרט הסדר מדיני.",
+	},
+	"avishai shua & hen neeman / grayman (אבישי שוע וחן נאמן / גריימן)::הר סיני (har sinai / mount sinai)":
+		{
+			category: "no_clear_resolution",
+			confidence: "high",
+			basis: "full_lyrics",
+			evidence: "אז אין שלום עכשיו נלחמים אוזרים עוז",
+			rationaleEn:
+				"The verse rejects peace for the present and urges fighting, but does not specify a postwar settlement.",
+			rationaleHe:
+				"הבית דוחה שלום לעת עתה וקורא להילחם, אך אינו מפרט הסדר ליום שאחרי המלחמה.",
+		},
 };
 
 type EvidenceBasis =

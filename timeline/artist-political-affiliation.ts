@@ -886,4 +886,22 @@ export const artistPoliticalAffiliation: Record<
 		affiliation: "Palestinian electronic pop / hip-hop collaboration",
 		notes: "Palestinian electronic pop artist and Tamer Nafar collaborator.",
 	},
+	"Sruli Broncher (שרולי ברונכר)": {
+		era: "2020s",
+		affiliation: "Unknown",
+		notes:
+			"Israeli producer and performer who collaborates with Israeli rappers; no artist-level political affiliation assigned.",
+	},
+	"Kosha Dillz": {
+		era: "2000s–present",
+		affiliation: "Unknown",
+		notes:
+			"Israeli-American rapper and collaborator with Israeli hip-hop artists; no artist-level political affiliation assigned.",
+	},
+	"Avishai Shua & Hen Neeman / Grayman (אבישי שוע וחן נאמן / גריימן)": {
+		era: "2020s",
+		affiliation: "Unknown",
+		notes:
+			"Israeli collaboration between Avishai Shua and rapper Hen Neeman; no artist-level political affiliation assigned.",
+	},
 } as const;
