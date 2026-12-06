@@ -29,7 +29,7 @@ export const subliminal2010s = [
 		},
 		links: {
 			lyrics:
-				"https://shironet.mako.co.il/artist?lang=1&prfid=1118&type=lyrics&wrkid=29405",
+				"https://hebrewerry.com/en/songs/4476-subliminal-%D7%A1%D7%90%D7%91%D7%9C%D7%99%D7%9E%D7%99%D7%A0%D7%9C-ft-chulu-%D7%A6%D7%95%D7%9C%D7%95-einaim-lahem-%D7%A2%D7%99%D7%A0%D7%99%D7%99%D7%9D-%D7%9C%D7%94%D7%9D",
 			song_info:
 				"https://music.apple.com/us/album/their-eyes-eynaim-lahem-single/412954788",
 		},

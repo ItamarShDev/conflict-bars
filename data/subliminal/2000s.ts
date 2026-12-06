@@ -25,8 +25,8 @@ export const subliminal2000s = [
 		},
 		links: {
 			lyrics:
-				"https://shironet.mako.co.il/artist?lang=1&prfid=5172&type=lyrics&wrkid=15929",
-			song_info: "https://www.qobuz.com/us-en/album/-and-sivan/uxfje37x4bqfa",
+				"https://lyricsweb.com/song/subliminal/subliminal-hamakom-hamushlam",
+			song_info: "https://israel-music.com/sivan/perfect_place/",
 		},
 	},
 	{

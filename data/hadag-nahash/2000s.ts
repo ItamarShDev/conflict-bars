@@ -3,7 +3,7 @@ export const hadagNahash2000s = [
 		name: "להתחלק בעיר (Lehitchalek Ba'ir / Share the City)",
 		artist: "Hadag Nahash (הדג נחש)",
 		language: "Hebrew",
-		published_date: "2006",
+		published_date: "2006-03-23",
 		political_leaning: "left",
 		lyric_sample: {
 			original_language: "he",
@@ -23,7 +23,7 @@ export const hadagNahash2000s = [
 		},
 		links: {
 			lyrics:
-				"https://shironet.mako.co.il/artist?lang=1&prfid=333&type=lyrics&wrkid=17383",
+				"https://lyrics.lol/artist/221057-hadag-nahash/lyrics/2987340-lehitchalek-ba-eir",
 			song_info: "https://hadagnachash.bandcamp.com/album/-",
 		},
 	},

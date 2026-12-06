@@ -35,7 +35,8 @@ export const solutionAspirationAnnotations: Record<
 			confidence: "high",
 			evidenceBasis: "full_lyrics",
 			evidence: "שום שמחה שום אסון שירות בלבנון",
-			sourceUrl: "https://lyrks.com/lyrics/shabak-samech/mepilim-et-haptzatza",
+			sourceUrl:
+				"https://lyrics.az/shabak-samech-shb-q-s/knaan-2000-kn-n-2000/mepilim-et-haptzatza-mpylym-t-hptstsh.html",
 			rationale: {
 				en: "The verse refers to military service in Lebanon but makes no proposal for ending the conflict.",
 				he: "הבית מזכיר שירות צבאי בלבנון אך אינו מציע דרך לסיים את הסכסוך.",
@@ -48,7 +49,7 @@ export const solutionAspirationAnnotations: Record<
 			evidenceBasis: "full_lyrics",
 			evidence: "מתבייש שקוראים לצבא ההגנה צבא כובש",
 			sourceUrl:
-				"https://shironet.mako.co.il/artist?lang=1&prfid=5172&type=lyrics&wrkid=15929",
+				"https://lyricsweb.com/song/subliminal/subliminal-hamakom-hamushlam",
 			rationale: {
 				en: "The narrator defends the army’s role and imagines a calmer home, but does not propose a way to resolve the conflict.",
 				he: "הדובר מגן על תפקיד הצבא ומדמיין בית שקט יותר, אך אינו מציע דרך לפתור את הסכסוך.",
@@ -60,7 +61,7 @@ export const solutionAspirationAnnotations: Record<
 		evidenceBasis: "full_lyrics",
 		evidence: "נתחלק בעיר לא נפרק את העיר",
 		sourceUrl:
-			"https://shironet.mako.co.il/artist?lang=1&prfid=333&type=lyrics&wrkid=17383",
+			"https://lyrics.lol/artist/221057-hadag-nahash/lyrics/2987340-lehitchalek-ba-eir",
 		rationale: {
 			en: "The repeated appeal for Jews and Arabs to share Jerusalem advocates peaceful coexistence without setting out a two-state plan.",
 			he: "הקריאה החוזרת ליהודים ולערבים לחלוק את ירושלים מצדדת בחיים משותפים בלי להציע תוכנית לשתי מדינות.",
@@ -72,7 +73,7 @@ export const solutionAspirationAnnotations: Record<
 		evidenceBasis: "full_lyrics",
 		evidence: "לא אניות סיוע! זה אניות טרור!",
 		sourceUrl:
-			"https://shironet.mako.co.il/artist?lang=1&prfid=1118&type=lyrics&wrkid=29405",
+			"https://hebrewerry.com/en/songs/4476-subliminal-%D7%A1%D7%90%D7%91%D7%9C%D7%99%D7%9E%D7%99%D7%A0%D7%9C-ft-chulu-%D7%A6%D7%95%D7%9C%D7%95-einaim-lahem-%D7%A2%D7%99%D7%A0%D7%99%D7%99%D7%9D-%D7%9C%D7%94%D7%9D",
 		rationale: {
 			en: "The verse takes a hawkish position on the flotilla but does not propose a political resolution.",
 			he: "הבית נוקט עמדה נצית כלפי המשט, אך אינו מציע הסדר מדיני.",
