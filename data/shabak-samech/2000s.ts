@@ -9,7 +9,7 @@ export const shabakSamech2000s = [
 			original_language: "he",
 			hebrew: "שום שמחה שום אסון שירות בלבנון",
 			english_translation:
-				"No joy, no disaster, no military service in Lebanon.",
+				"Neither joy nor disaster nor military service in Lebanon [can stop time].",
 		},
 		context: {
 			he: "הבית מונה שירות צבאי בלבנון בין הדברים שאינם יכולים לעצור את הזמן. השיר יצא ב־2000, שנת הנסיגה הישראלית מדרום לבנון, ומשתמש בחוויית השירות כחלק מתיאור התקופה, בלי להביע עמדה בעד הנסיגה או נגדה.",
