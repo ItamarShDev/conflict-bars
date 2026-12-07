@@ -32,7 +32,8 @@ export const antithesis2010s = [
 			],
 		},
 		links: {
-			lyrics: "https://antithesismc.com/lyrics/proud-to-be-a-zionist/",
+			lyrics:
+				"https://israelmuse.blogspot.com/2010/11/arts-uk-rapper-antithesis-raps-how-he.html",
 			song_info:
 				"https://antithesismc.com/blog/proud-to-be-a-zionist-the-video/",
 		},

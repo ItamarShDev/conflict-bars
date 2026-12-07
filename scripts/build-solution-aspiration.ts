@@ -33,56 +33,6 @@ const REVIEWED_ANNOTATIONS: Partial<
 		rationaleHe:
 			"השיר קורא למסור מידע ולהשיב את החיילים הנעדרים או את גופותיהם, ולא מציע הסדר מדיני.",
 	},
-	"antithesis (אנטיתזה)::just peace": {
-		category: "peaceful_resolution",
-		confidence: "high",
-		basis: "full_lyrics",
-		evidence: "Believe that it’s true, we just want peace",
-		rationaleEn:
-			"The refrain asks for peace, and the verses welcome diplomacy and treaties without specifying a final settlement.",
-		rationaleHe:
-			"הפזמון מבקש שלום והבתים מברכים על משא ומתן ועל הסכמי שלום, בלי לקבוע הסדר סופי.",
-	},
-	"antithesis (אנטיתזה)::take a minute": {
-		category: "no_clear_resolution",
-		confidence: "high",
-		basis: "full_lyrics",
-		evidence: "Take a minute to remember",
-		rationaleEn:
-			"The refrain is a call to remember civilians killed in attacks, not a proposal for resolving the conflict.",
-		rationaleHe:
-			"הפזמון קורא לזכור אזרחים שנהרגו בפיגועים, ולא מציע דרך לפתור את הסכסוך.",
-	},
-	"antithesis (אנטיתזה)::looking for home": {
-		category: "no_clear_resolution",
-		confidence: "high",
-		basis: "full_lyrics",
-		evidence: "Thanks to UN partition and the Balfour declaration",
-		rationaleEn:
-			"The verse recalls the 1947 partition plan as history; the choice the song weighs is whether to move, not how to settle the conflict.",
-		rationaleHe:
-			"הבית מזכיר את תוכנית החלוקה מ־1947 כאירוע היסטורי. השאלה שהשיר שוקל היא אם לעלות לישראל, לא איך לפתור את הסכסוך.",
-	},
-	"antithesis (אנטיתזה)::ima mechaka babayit part ii": {
-		category: "no_clear_resolution",
-		confidence: "high",
-		basis: "full_lyrics",
-		evidence: "In Gaza and Lebanon our borders were flouted",
-		rationaleEn:
-			"The sequel asks audiences to keep pressing for the missing soldiers’ return, without advancing a wider settlement.",
-		rationaleHe:
-			"שיר ההמשך קורא להמשיך לפעול להשבת החיילים הנעדרים, בלי להציע הסדר רחב יותר.",
-	},
-	"antithesis (אנטיתזה)::yes to peace, no to terror": {
-		category: "no_clear_resolution",
-		confidence: "high",
-		basis: "full_lyrics",
-		evidence: "All Israel wants to do is act in self-defence",
-		rationaleEn:
-			"The verse rejects diplomacy with Hezbollah in the 2006 war, but does not propose a broader or long-term outcome.",
-		rationaleHe:
-			"הבית שולל דיפלומטיה מול חזבאללה במלחמת 2006, אך אינו מציע פתרון רחב או ארוך טווח.",
-	},
 	"antithesis (אנטיתזה)::proud to be a zionist": {
 		category: "peaceful_resolution",
 		confidence: "high",

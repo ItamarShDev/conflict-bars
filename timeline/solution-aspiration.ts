@@ -34,65 +34,10 @@ export const solutionAspirationAnnotations: Record<
 		confidence: "high",
 		evidenceBasis: "full_lyrics",
 		evidence: "Of the plight of the Israeli M.I.A.s",
-		sourceUrl: "https://antithesismc.com/lyrics/ima-mechaka-babayit/",
+		sourceUrl: "https://www.mia.org.il/Song_ImaMechakaBabayit.html",
 		rationale: {
 			en: "The track campaigns for information and the return of missing soldiers or their remains, not for a particular settlement.",
 			he: "השיר קורא למסור מידע ולהשיב את החיילים הנעדרים או את גופותיהם, ולא מציע הסדר מדיני.",
-		},
-	},
-	"antithesis (אנטיתזה)::just peace": {
-		category: "peaceful_resolution",
-		confidence: "high",
-		evidenceBasis: "full_lyrics",
-		evidence: "Believe that it’s true, we just want peace",
-		sourceUrl: "https://antithesismc.com/lyrics/just-peace/",
-		rationale: {
-			en: "The refrain asks for peace, and the verses welcome diplomacy and treaties without specifying a final settlement.",
-			he: "הפזמון מבקש שלום והבתים מברכים על משא ומתן ועל הסכמי שלום, בלי לקבוע הסדר סופי.",
-		},
-	},
-	"antithesis (אנטיתזה)::take a minute": {
-		category: "no_clear_resolution",
-		confidence: "high",
-		evidenceBasis: "full_lyrics",
-		evidence: "Take a minute to remember",
-		sourceUrl: "https://antithesismc.com/lyrics/take-a-minute/",
-		rationale: {
-			en: "The refrain is a call to remember civilians killed in attacks, not a proposal for resolving the conflict.",
-			he: "הפזמון קורא לזכור אזרחים שנהרגו בפיגועים, ולא מציע דרך לפתור את הסכסוך.",
-		},
-	},
-	"antithesis (אנטיתזה)::looking for home": {
-		category: "no_clear_resolution",
-		confidence: "high",
-		evidenceBasis: "full_lyrics",
-		evidence: "Thanks to UN partition and the Balfour declaration",
-		sourceUrl: "https://antithesismc.com/lyrics/looking-for-home/",
-		rationale: {
-			en: "The verse recalls the 1947 partition plan as history; the choice the song weighs is whether to move, not how to settle the conflict.",
-			he: "הבית מזכיר את תוכנית החלוקה מ־1947 כאירוע היסטורי. השאלה שהשיר שוקל היא אם לעלות לישראל, לא איך לפתור את הסכסוך.",
-		},
-	},
-	"antithesis (אנטיתזה)::ima mechaka babayit part ii": {
-		category: "no_clear_resolution",
-		confidence: "high",
-		evidenceBasis: "full_lyrics",
-		evidence: "In Gaza and Lebanon our borders were flouted",
-		sourceUrl: "https://antithesismc.com/lyrics/ima-mechaka-babayit-part-ii/",
-		rationale: {
-			en: "The sequel asks audiences to keep pressing for the missing soldiers’ return, without advancing a wider settlement.",
-			he: "שיר ההמשך קורא להמשיך לפעול להשבת החיילים הנעדרים, בלי להציע הסדר רחב יותר.",
-		},
-	},
-	"antithesis (אנטיתזה)::yes to peace, no to terror": {
-		category: "no_clear_resolution",
-		confidence: "high",
-		evidenceBasis: "full_lyrics",
-		evidence: "All Israel wants to do is act in self-defence",
-		sourceUrl: "https://antithesismc.com/lyrics/yes-to-peace-no-to-terror/",
-		rationale: {
-			en: "The verse rejects diplomacy with Hezbollah in the 2006 war, but does not propose a broader or long-term outcome.",
-			he: "הבית שולל דיפלומטיה מול חזבאללה במלחמת 2006, אך אינו מציע פתרון רחב או ארוך טווח.",
 		},
 	},
 	"antithesis (אנטיתזה)::proud to be a zionist": {
@@ -100,7 +45,8 @@ export const solutionAspirationAnnotations: Record<
 		confidence: "high",
 		evidenceBasis: "full_lyrics",
 		evidence: "People livin without fear, living in peace",
-		sourceUrl: "https://antithesismc.com/lyrics/proud-to-be-a-zionist/",
+		sourceUrl:
+			"https://israelmuse.blogspot.com/2010/11/arts-uk-rapper-antithesis-raps-how-he.html",
 		rationale: {
 			en: "The lyric imagines people living in safety and peace but does not name a political arrangement.",
 			he: "השיר מבקש שאנשים יחיו בביטחון ובשלום, אך אינו מציין הסדר מדיני.",
