@@ -89,14 +89,14 @@ export const solutionAspirationAnnotations: Record<
 		},
 	},
 	"ari lesser::indigenous": {
-		category: "no_clear_resolution",
+		category: "peaceful_resolution",
 		confidence: "high",
 		evidenceBasis: "full_lyrics",
-		evidence: "In Hebron, I couldn’t hold back my tears",
+		evidence: "And all we’re asking is for little peace",
 		sourceUrl: "https://arithemc.bandcamp.com/track/indigenous",
 		rationale: {
-			en: "The lyric makes a claim about historical attachment without specifying how the land should be governed.",
-			he: "המילים מבטאות זיקה היסטורית בלי לקבוע כיצד יש לנהל את השטח.",
+			en: "The chorus explicitly asks for peace while affirming Jewish historical ties, without proposing borders or a governing arrangement.",
+			he: "הפזמון מבקש במפורש שלום ומדגיש את הזיקה היהודית ההיסטורית, בלי להציע גבולות או הסדר שלטוני.",
 		},
 	},
 	"emsallam (مسلّم)::إدوارد سعيد (edward sa’ed)": {

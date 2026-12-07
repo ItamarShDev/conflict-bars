@@ -72,13 +72,14 @@ const REVIEWED_ANNOTATIONS: Partial<
 		rationaleHe: "השיר מבקר את השימוש בחרם בלי להציע תנאים ליישוב הסכסוך.",
 	},
 	"ari lesser::indigenous": {
-		category: "no_clear_resolution",
+		category: "peaceful_resolution",
 		confidence: "high",
 		basis: "full_lyrics",
-		evidence: "In Hebron, I couldn’t hold back my tears",
+		evidence: "And all we’re asking is for little peace",
 		rationaleEn:
-			"The lyric makes a claim about historical attachment without specifying how the land should be governed.",
-		rationaleHe: "המילים מבטאות זיקה היסטורית בלי לקבוע כיצד יש לנהל את השטח.",
+			"The chorus explicitly asks for peace while affirming Jewish historical ties, without proposing borders or a governing arrangement.",
+		rationaleHe:
+			"הפזמון מבקש במפורש שלום ומדגיש את הזיקה היהודית ההיסטורית, בלי להציע גבולות או הסדר שלטוני.",
 	},
 	"emsallam (مسلّم)::إدوارد سعيد (edward sa’ed)": {
 		category: "no_clear_resolution",
