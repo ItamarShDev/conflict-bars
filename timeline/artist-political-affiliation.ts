@@ -6,6 +6,26 @@ export const artistPoliticalAffiliation: Record<
 		notes: string;
 	}
 > = {
+	"Ari Lesser": {
+		era: "2010s",
+		affiliation: "Unknown",
+		notes: "Hip-hop and spoken-word artist who studied and performed in Safed.",
+	},
+	"Emsallam (مسلّم)": {
+		era: "2010s",
+		affiliation: "Unknown",
+		notes: "Jordanian-Palestinian rapper and The Synaptik collaborator.",
+	},
+	"Hanouneh (Hanna Cinthio)": {
+		era: "2010s",
+		affiliation: "Unknown",
+		notes: "Reggae vocalist and DAM collaborator.",
+	},
+	"Hezi Lahav (חזי להב)": {
+		era: "2010s",
+		affiliation: "Unknown",
+		notes: "Israeli singer and The Shadow collaborator.",
+	},
 	"Halutzei HaHalal (חלוצי החלל)": {
 		era: "2000s",
 		affiliation: "Unknown",

@@ -184,4 +184,38 @@ export const hadagNahash2000s = [
 			song_info: "https://hadagnachash.bandcamp.com/track/bereshit-genesis",
 		},
 	},
+
+	{
+		name: "קוסאמאמק (Kusamak)",
+		artist: "Hadag Nahash (הדג נחש)",
+		language: "Hebrew/French",
+		published_date: "2000",
+		political_leaning: "unknown",
+		lyric_sample: {
+			original_language: "he",
+			hebrew: "סעו כבר ליריחו ותקנו שמה ז'יטונים",
+			english_translation: "Go to Jericho already and buy some chips there",
+		},
+		context: {
+			en: "In a song about surveillance, Hadag Nahash tells the people doing the watching to go buy chips in Jericho. The joke points to a casino in the Palestinian Authority area that drew Israeli visitors and closed at the start of the Second Intifada.",
+			he: "בשיר על מעקב, הדג נחש שולחים את העוקבים לקנות ז'יטונים ביריחו. הבדיחה מפנה לקזינו בשטח הרשות הפלסטינית שמשך מבקרים מישראל ונסגר בתחילת האינתיפאדה השנייה.",
+			sources: [
+				{
+					url: "https://stereo-ve-mono.com/8663",
+					en: "Original Israeli CD and track listing",
+					he: "התקליטור הישראלי המקורי ורשימת הרצועות",
+				},
+				{
+					url: "https://www.independent.co.uk/news/world/middle-east/barak-tries-economic-war-to-beat-the-intifada-623022.html",
+					en: "Contemporary reporting on the Jericho casino and its closure",
+					he: "דיווח מהתקופה על הקזינו ביריחו וסגירתו",
+				},
+			],
+		},
+		links: {
+			lyrics:
+				"https://www.tab4u.com/lyrics/songs/4063_%D7%94%D7%93%D7%92_%D7%A0%D7%97%D7%A9_-_%D7%A7%D7%95%D7%A1%D7%90%D7%9E%D7%90%D7%9E%D7%A7.html",
+			song_info: "https://stereo-ve-mono.com/8663",
+		},
+	},
 ];

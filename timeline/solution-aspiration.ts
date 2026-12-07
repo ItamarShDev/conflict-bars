@@ -29,6 +29,88 @@ export const solutionAspirationAnnotations: Record<
 	string,
 	SolutionAspirationAnnotation
 > = {
+	"hezi lahav (חזי להב)::מי שיורה עלינו בן זונה (mi sheyore aleinu ben zona)": {
+		category: "no_clear_resolution",
+		confidence: "medium",
+		evidenceBasis: "full_lyrics",
+		evidence: "אך יש לי בית אחד אמא אחת וקשה לה לישון בלילות",
+		sourceUrl:
+			"https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=15687&wrkid=41318",
+		rationale: {
+			en: "The chorus threatens retaliation against attackers but gives no proposal for resolving the conflict.",
+			he: "הפזמון מאיים בתגובה אלימה נגד התוקפים, אך אינו מציע הסדר לסכסוך.",
+		},
+	},
+	"hadag nahash (הדג נחש)::קוסאמאמק (kusamak)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "סעו כבר ליריחו ותקנו שמה ז'יטונים",
+		sourceUrl:
+			"https://www.tab4u.com/lyrics/songs/4063_%D7%94%D7%93%D7%92_%D7%A0%D7%97%D7%A9_-_%D7%A7%D7%95%D7%A1%D7%90%D7%9E%D7%90%D7%9E%D7%A7.html",
+		rationale: {
+			en: "The Jericho casino reference is a jab in a song about surveillance, not a proposal to resolve the conflict.",
+			he: "האזכור של הקזינו ביריחו הוא עקיצה בשיר על מעקב, ולא הצעה ליישוב הסכסוך.",
+		},
+	},
+	"quami (קוואמי)::מכשפות (machshefot / witches)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "להיכנס בעם שלם - לא דרך לשרוד",
+		sourceUrl:
+			"https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=2455&wrkid=29364",
+		rationale: {
+			en: "The song rejects collective blame and ethnic or religious hatred without proposing a political settlement.",
+			he: "השיר דוחה האשמה קולקטיבית ושנאה על רקע לאומי או דתי, בלי להציע הסדר מדיני.",
+		},
+	},
+	"hanouneh (hanna cinthio)::gaza/nye (oh gaza / أوه غزّة)": {
+		category: "no_clear_resolution",
+		confidence: "medium",
+		evidenceBasis: "partial_lyrics",
+		evidence: "سنة جديدة حرب قدميه, بقصّة جديده",
+		sourceUrl:
+			"https://soundcloud.com/damrap/oh-gaza-new-year-hanna-cinthio-ft-suhell-nafar-of-dam",
+		rationale: {
+			en: "The verse describes repeated war and danger for civilians without setting out a resolution.",
+			he: "הבית מתאר מלחמה חוזרת וסכנה לאזרחים בלי להציע פתרון.",
+		},
+	},
+	"ari lesser::boycott israel": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "Boycott Israel, if you think that’s just",
+		sourceUrl: "https://arithemc.bandcamp.com/track/boycott-israel",
+		rationale: {
+			en: "The song criticizes a boycott tactic without proposing terms for resolving the conflict.",
+			he: "השיר מבקר את השימוש בחרם בלי להציע תנאים ליישוב הסכסוך.",
+		},
+	},
+	"ari lesser::indigenous": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "In Hebron, I couldn’t hold back my tears",
+		sourceUrl: "https://arithemc.bandcamp.com/track/indigenous",
+		rationale: {
+			en: "The lyric makes a claim about historical attachment without specifying how the land should be governed.",
+			he: "המילים מבטאות זיקה היסטורית בלי לקבוע כיצד יש לנהל את השטח.",
+		},
+	},
+	"emsallam (مسلّم)::إدوارد سعيد (edward sa’ed)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "و اظل عمّاني من أصول فلسطينية",
+		sourceUrl:
+			"https://lirik.web.id/e/emsallam-%d9%85%d8%b3%d9%84%d9%91%d9%85/lirik-lagu-emsallam-%d9%85%d8%b3%d9%84%d9%91%d9%85-edward-saed-%d8%a5%d8%af%d9%88%d8%a7%d8%b1%d8%af-%d8%b3%d8%b9%d9%8a%d8%af/",
+		rationale: {
+			en: "The verse describes inherited displacement and belonging without setting out terms for a settlement.",
+			he: "הבית מתאר עקירה שעוברת מדור לדור ותחושת שייכות, בלי להציע תנאים להסדר.",
+		},
+	},
 	"halutzei hahalal (חלוצי החלל)::סתכל לתוך עיני (stakel letokh einai / look into my eyes)":
 		{
 			category: "peaceful_resolution",
