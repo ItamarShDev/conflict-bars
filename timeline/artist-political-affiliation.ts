@@ -6,6 +6,12 @@ export const artistPoliticalAffiliation: Record<
 		notes: string;
 	}
 > = {
+	"Antithesis (אנטיתזה)": {
+		era: "2000s–present",
+		affiliation: "Unknown",
+		notes:
+			"Tel Aviv-based rapper Samuel Green; no artist-level political affiliation assigned.",
+	},
 	"Halutzei HaHalal (חלוצי החלל)": {
 		era: "2000s",
 		affiliation: "Unknown",
