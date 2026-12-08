@@ -912,4 +912,19 @@ export const artistPoliticalAffiliation: Record<
 		affiliation: "Palestinian electronic pop / hip-hop collaboration",
 		notes: "Palestinian electronic pop artist and Tamer Nafar collaborator.",
 	},
+	"Emsallam (مسلّم)": {
+		era: "2010s",
+		affiliation: "Unknown",
+		notes: "Jordanian-Palestinian rapper and The Synaptik collaborator.",
+	},
+	"Hanouneh (Hanna Cinthio)": {
+		era: "2010s",
+		affiliation: "Unknown",
+		notes: "Reggae vocalist and DAM collaborator.",
+	},
+	"Hezi Lahav (חזי להב)": {
+		era: "2010s",
+		affiliation: "Unknown",
+		notes: "Israeli singer and The Shadow collaborator.",
+	},
 } as const;
