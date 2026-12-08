@@ -23,6 +23,26 @@ const REQUEST_DELAY_MS = 150;
 const REVIEWED_ANNOTATIONS: Partial<
 	Record<string, Omit<Classification, "id" | "key"> & { basis: EvidenceBasis }>
 > = {
+	"antithesis (אנטיתזה)::ima mechaka babayit": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "Of the plight of the Israeli M.I.A.s",
+		rationaleEn:
+			"The track campaigns for information and the return of missing soldiers or their remains, not for a particular settlement.",
+		rationaleHe:
+			"השיר קורא למסור מידע ולהשיב את החיילים הנעדרים או את גופותיהם, ולא מציע הסדר מדיני.",
+	},
+	"antithesis (אנטיתזה)::proud to be a zionist": {
+		category: "peaceful_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "People livin without fear, living in peace",
+		rationaleEn:
+			"The lyric imagines people living in safety and peace but does not name a political arrangement.",
+		rationaleHe:
+			"השיר מבקש שאנשים יחיו בביטחון ובשלום, אך אינו מציין הסדר מדיני.",
+	},
 	"shabak samech (שבק ס)::לעוף כמו ציפור (la’uf kmo tzipor / fly like a bird)":
 		{
 			category: "peaceful_resolution",
