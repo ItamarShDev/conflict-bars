@@ -1,5 +1,33 @@
 export const hadagNahash2000s = [
 	{
+		name: "להתחלק בעיר (Lehitchalek Ba'ir / Share the City)",
+		artist: "Hadag Nahash (הדג נחש)",
+		language: "Hebrew",
+		published_date: "2006-03-23",
+		political_leaning: "left",
+		lyric_sample: {
+			original_language: "he",
+			hebrew: "נתחלק בעיר לא נפרק את העיר",
+			english_translation: "Let’s share the city, not tear it apart.",
+		},
+		context: {
+			he: "מול אזכורים לפיגועי התאבדות ולמחסומים, הפזמון קורא לחלוק את ירושלים ולא לפרק אותה. השיתוף שהשיר מתאר הוא בחיי היומיום של יהודים וערבים בעיר, לא הצעה לריבונות או לגבולות.",
+			en: "Against references to suicide bombings and checkpoints, the refrain asks listeners to share Jerusalem rather than tear it apart. It imagines Jews and Arabs sharing everyday life in the city, not a particular sovereignty or border arrangement.",
+			sources: [
+				{
+					url: "https://jewishreviewofbooks.com/articles/62/a-measure-of-beauty/",
+					he: "ניתוח השיר כקריאה לחיים משותפים בירושלים",
+					en: "Analysis of the song’s call to share Jerusalem",
+				},
+			],
+		},
+		links: {
+			lyrics:
+				"https://lyrics.lol/artist/221057-hadag-nahash/lyrics/2987340-lehitchalek-ba-eir",
+			song_info: "https://hadagnachash.bandcamp.com/album/-",
+		},
+	},
+	{
 		name: "שלום סלאם פיס (Shalom Salaam Peace)",
 		artist: "Hadag Nahash (הדג נחש)",
 		language: "Hebrew/Arabic/English",

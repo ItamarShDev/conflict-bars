@@ -111,6 +111,77 @@ export const solutionAspirationAnnotations: Record<
 			he: "הבית מתאר עקירה שעוברת מדור לדור ותחושת שייכות, בלי להציע תנאים להסדר.",
 		},
 	},
+	"ari lesser::abraham": {
+		category: "peaceful_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "Share the land put down your gun",
+		sourceUrl: "https://arithemc.bandcamp.com/track/abraham",
+		rationale: {
+			en: "The verse explicitly calls for sharing the land and disarming, without specifying a political arrangement.",
+			he: "הבית קורא במפורש לחלוק את הארץ ולהניח את הנשק, בלי לפרט הסדר מדיני.",
+		},
+	},
+	"kosha dillz::dodging bullets": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "Defend my land from every coward",
+		sourceUrl:
+			"https://lyrics.az/kosha-dillz/what-i-do-all-day-and-pickle/dodging-bullets-ft-matisyahu.html",
+		rationale: {
+			en: "The verses defend identity and use a metaphor for hostility; they do not propose a resolution to the conflict.",
+			he: "הבתים מגינים על הזהות ומשתמשים בדימוי של עוינות, אך אינם מציעים דרך לפתור את הסכסוך.",
+		},
+	},
+	"kosha dillz::watermelon (avatiach / אבטיח)": {
+		category: "no_clear_resolution",
+		confidence: "medium",
+		evidenceBasis: "full_lyrics",
+		evidence: "if you want the land give us our watermelon back",
+		sourceUrl:
+			"https://azlyrics.biz/k/kosha-dillz-lyrics/kosha-dillz-avatiach-lyrics/",
+		rationale: {
+			en: "The chorus uses an emoji-for-land trade as satire rather than setting terms for a settlement.",
+			he: "הפזמון משתמש בעסקה של אימוג׳י תמורת שטח כסאטירה ולא מציע תנאים להסדר.",
+		},
+	},
+	"residente::bajo los escombros": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "كنت الدار وصرت حجار يا غزة",
+		sourceUrl:
+			"https://www.letras.com/residente/bajo-los-escombros-part-amal-murkus/",
+		rationale: {
+			en: "The verses and refrain depict destruction and endurance without offering a settlement.",
+			he: "הבתים והפזמון מתארים הרס והישרדות בלי להציע הסדר.",
+		},
+	},
+	"kosha dillz::with everything that's goin' on...what's goin' on?": {
+		category: "peaceful_resolution",
+		confidence: "medium",
+		evidenceBasis: "full_lyrics",
+		evidence: "blood the same color all pools",
+		sourceUrl:
+			"https://koshadillz.bandcamp.com/track/with-everything-thats-goin-on-whats-goinon",
+		rationale: {
+			en: "The second verse calls for fewer casualties and recognizes a common search for peace without laying out terms.",
+			he: "הבית השני קורא לצמצום הנפגעים ומכיר בחיפוש משותף אחר שלום, בלי להציב תנאים להסדר.",
+		},
+	},
+	"kosha dillz::time for a conversation (macklemore response)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "free palestine but you gon' free the hostages first",
+		sourceUrl:
+			"https://koshadillz.bandcamp.com/track/time-for-a-conversation-macklemore-response",
+		rationale: {
+			en: "The closing line prioritizes release of the hostages, but the song does not set out terms for ending the conflict.",
+			he: "שורת הסיום נותנת קדימות לשחרור החטופים, אך השיר אינו מפרט תנאים לסיום הסכסוך.",
+		},
+	},
 	"halutzei hahalal (חלוצי החלל)::סתכל לתוך עיני (stakel letokh einai / look into my eyes)":
 		{
 			category: "peaceful_resolution",
@@ -4819,4 +4890,41 @@ export const solutionAspirationAnnotations: Record<
 				he: "הפזמון מביע במפורש תקווה לסיום המלחמות, בלי להציע הסדר מדיני.",
 			},
 		},
+	"shabak samech (שבק ס)::מפילים את הפצצה (mepilim et haptzatza / dropping the bomb)":
+		{
+			category: "no_clear_resolution",
+			confidence: "high",
+			evidenceBasis: "full_lyrics",
+			evidence: "שום שמחה שום אסון שירות בלבנון",
+			sourceUrl:
+				"https://lyrics.az/shabak-samech-shb-q-s/knaan-2000-kn-n-2000/mepilim-et-haptzatza-mpylym-t-hptstsh.html",
+			rationale: {
+				en: "The verse refers to military service in Lebanon but makes no proposal for ending the conflict.",
+				he: "הבית מזכיר שירות צבאי בלבנון אך אינו מציע דרך לסיים את הסכסוך.",
+			},
+		},
+	"hadag nahash (הדג נחש)::להתחלק בעיר (lehitchalek ba'ir / share the city)": {
+		category: "peaceful_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "נתחלק בעיר לא נפרק את העיר",
+		sourceUrl:
+			"https://lyrics.lol/artist/221057-hadag-nahash/lyrics/2987340-lehitchalek-ba-eir",
+		rationale: {
+			en: "The repeated appeal for Jews and Arabs to share Jerusalem advocates peaceful coexistence without setting out a two-state plan.",
+			he: "הקריאה החוזרת ליהודים ולערבים לחלוק את ירושלים מצדדת בחיים משותפים בלי להציע תוכנית לשתי מדינות.",
+		},
+	},
+	"subliminal (סאבלימינל)::עיניים להם (eynaim lahem / their eyes)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "לא אניות סיוע! זה אניות טרור!",
+		sourceUrl:
+			"https://hebrewerry.com/en/songs/4476-subliminal-%D7%A1%D7%90%D7%91%D7%9C%D7%99%D7%9E%D7%99%D7%A0%D7%9C-ft-chulu-%D7%A6%D7%95%D7%9C%D7%95-einaim-lahem-%D7%A2%D7%99%D7%A0%D7%99%D7%99%D7%9D-%D7%9C%D7%94%D7%9D",
+		rationale: {
+			en: "The verse takes a hawkish position on the flotilla but does not propose a political resolution.",
+			he: "הבית נוקט עמדה נצית כלפי המשט, אך אינו מציע הסדר מדיני.",
+		},
+	},
 };

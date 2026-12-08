@@ -1,5 +1,35 @@
 export const shabakSamech2000s = [
 	{
+		name: "מפילים את הפצצה (Mepilim Et HaPtzatza / Dropping the Bomb)",
+		artist: "Shabak Samech (שבק ס)",
+		language: "Hebrew",
+		published_date: "2000-01-19",
+		political_leaning: "unknown",
+		lyric_sample: {
+			original_language: "he",
+			hebrew: "שום שמחה שום אסון שירות בלבנון",
+			english_translation:
+				"Neither joy nor disaster nor military service in Lebanon [can stop time].",
+		},
+		context: {
+			he: "הבית מונה שירות צבאי בלבנון בין הדברים שאינם יכולים לעצור את הזמן. השיר יצא ב־2000, שנת הנסיגה הישראלית מדרום לבנון, ומשתמש בחוויית השירות כחלק מתיאור התקופה, בלי להביע עמדה בעד הנסיגה או נגדה.",
+			en: "The verse lists military service in Lebanon among the things that cannot stop time. Released in 2000, the year Israel withdrew from southern Lebanon, the track uses military service to evoke the period without taking a position for or against the withdrawal.",
+			sources: [
+				{
+					url: "https://www.un.org/unispal/document/auto-insert-180431/",
+					he: "דו״ח האו״ם על נסיגת ישראל מדרום לבנון ב־2000",
+					en: "UN report on Israel’s 2000 withdrawal from southern Lebanon",
+				},
+			],
+		},
+		links: {
+			lyrics:
+				"https://lyrics.az/shabak-samech-shb-q-s/knaan-2000-kn-n-2000/mepilim-et-haptzatza-mpylym-t-hptstsh.html",
+			song_info:
+				"https://music.apple.com/il/album/%D7%9B%D7%A0%D7%A2%D7%9F-2000/1571292312",
+		},
+	},
+	{
 		name: "Ein Kavod - אין כבוד",
 		artist: "Shabak Samech (שבק ס)",
 		language: "Hebrew",

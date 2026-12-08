@@ -6,11 +6,6 @@ export const artistPoliticalAffiliation: Record<
 		notes: string;
 	}
 > = {
-	"Ari Lesser": {
-		era: "2010s",
-		affiliation: "Unknown",
-		notes: "Hip-hop and spoken-word artist who studied and performed in Safed.",
-	},
 	"Emsallam (مسلّم)": {
 		era: "2010s",
 		affiliation: "Unknown",
@@ -25,6 +20,21 @@ export const artistPoliticalAffiliation: Record<
 		era: "2010s",
 		affiliation: "Unknown",
 		notes: "Israeli singer and The Shadow collaborator.",
+	},
+	"Ari Lesser": {
+		era: "2000s–present",
+		affiliation: "Unknown",
+		notes: "No artist-level political affiliation assigned.",
+	},
+	"Kosha Dillz": {
+		era: "2000s–present",
+		affiliation: "Unknown",
+		notes: "No artist-level political affiliation assigned.",
+	},
+	Residente: {
+		era: "2020s",
+		affiliation: "Unknown",
+		notes: "No artist-level political affiliation assigned.",
 	},
 	"Halutzei HaHalal (חלוצי החלל)": {
 		era: "2000s",
