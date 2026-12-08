@@ -6,6 +6,21 @@ export const artistPoliticalAffiliation: Record<
 		notes: string;
 	}
 > = {
+	"Ari Lesser": {
+		era: "2000s–present",
+		affiliation: "Unknown",
+		notes: "No artist-level political affiliation assigned.",
+	},
+	"Kosha Dillz": {
+		era: "2000s–present",
+		affiliation: "Unknown",
+		notes: "No artist-level political affiliation assigned.",
+	},
+	Residente: {
+		era: "2020s",
+		affiliation: "Unknown",
+		notes: "No artist-level political affiliation assigned.",
+	},
 	"Halutzei HaHalal (חלוצי החלל)": {
 		era: "2000s",
 		affiliation: "Unknown",
@@ -891,12 +906,6 @@ export const artistPoliticalAffiliation: Record<
 		affiliation: "Unknown",
 		notes:
 			"Israeli producer and performer who collaborates with Israeli rappers; no artist-level political affiliation assigned.",
-	},
-	"Kosha Dillz": {
-		era: "2000s–present",
-		affiliation: "Unknown",
-		notes:
-			"Israeli-American rapper and collaborator with Israeli hip-hop artists; no artist-level political affiliation assigned.",
 	},
 	"Avishai Shua & Hen Neeman / Grayman (אבישי שוע וחן נאמן / גריימן)": {
 		era: "2020s",

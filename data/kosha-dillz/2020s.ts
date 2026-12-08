@@ -34,4 +34,93 @@ export const koshaDillz2020s = [
 				"https://music.apple.com/us/album/bring-the-family-home-single/1711472942",
 		},
 	},
+	{
+		name: "Watermelon (Avatiach / אבטיח)",
+		artist: "Kosha Dillz",
+		collaborators: ["Or Mash"],
+		published_date: "2024-01-31",
+		political_leaning: "unknown",
+		language: "English/Hebrew",
+		lyric_sample: {
+			original_language: "en",
+			hebrew: "אם אתם רוצים את הארץ, תחזירו לנו את האבטיח",
+			english_translation: "if you want the land give us our watermelon back",
+		},
+		context: {
+			en: "Or Mash’s chorus jokingly offers a trade for the watermelon emoji, a symbol used in pro-Palestinian posts during the Gaza war. The joke turns arguments over land and online symbols into a mock negotiation, not a literal territorial proposal.",
+			he: "בפזמון אור מש מציעה בצחוק עסקה על אימוג׳י האבטיח, סמל ששימש בפוסטים פרו־פלסטיניים במלחמת עזה. הבדיחה הופכת ויכוח על הארץ ועל סמלים ברשת למשא ומתן מדומה, לא להצעה מדינית ממשית.",
+			sources: [
+				{
+					url: "https://jewishjournal.com/culture/arts/music/369867/kosha-dillz-and-or-mash-team-up-for-watermelon/",
+					en: "Jewish Journal: the collaboration and the watermelon symbol",
+					he: "Jewish Journal: שיתוף הפעולה וסמל האבטיח",
+				},
+			],
+		},
+		links: {
+			lyrics:
+				"https://azlyrics.biz/k/kosha-dillz-lyrics/kosha-dillz-avatiach-lyrics/",
+			song_info:
+				"https://music.apple.com/us/album/watermelon-%D7%90%D7%91%D7%98%D7%99%D7%97-single/1727375328",
+		},
+	},
+	{
+		name: "With Everything That's Goin' On...What's Goin' On?",
+		artist: "Kosha Dillz",
+		published_date: "2024-03-05",
+		political_leaning: "unknown",
+		language: "English",
+		lyric_sample: {
+			original_language: "en",
+			hebrew: "לדם אותו הצבע בכל שלולית",
+			english_translation: "blood the same color all pools",
+		},
+		context: {
+			en: "After discussing arguments over the Gaza war and the tearing down of posters, Kosha Dillz uses the image of blood the same color to ask listeners to see the losses others are experiencing. The song asks for fewer casualties and questions what is stopping people from finding peace.",
+			he: "אחרי שהוא מתאר ויכוחים על מלחמת עזה ותלישת כרזות, קושה דילז משתמש בדימוי של דם באותו צבע כדי לבקש מהמאזינים לראות גם את האובדן שחווים אחרים. השיר קורא לצמצום הנפגעים ושואל מה מונע מאנשים למצוא דרך לשלום.",
+			sources: [
+				{
+					url: "https://www.sajr.co.za/rap-artist-speaks-to-unconverted-about-israel/",
+					en: "SA Jewish Report: the artist’s account of writing after October 7",
+					he: "SA Jewish Report: האמן על כתיבתו אחרי 7 באוקטובר",
+				},
+			],
+		},
+		links: {
+			lyrics:
+				"https://koshadillz.bandcamp.com/track/with-everything-thats-goin-on-whats-goinon",
+			song_info:
+				"https://koshadillz.bandcamp.com/track/with-everything-thats-goin-on-whats-goinon",
+		},
+	},
+	{
+		name: "Time for a Conversation (Macklemore Response)",
+		artist: "Kosha Dillz",
+		published_date: "2024-05-09",
+		political_leaning: "unknown",
+		language: "English",
+		lyric_sample: {
+			original_language: "en",
+			hebrew: "שחררו את פלסטין, אבל קודם תשחררו את החטופים",
+			english_translation:
+				"free palestine but you gon' free the hostages first",
+		},
+		context: {
+			en: "Responding to Macklemore’s “Hind’s Hall,” Kosha Dillz acknowledges the Nakba and asks why the protest song does not mention Israeli hostages. The closing line puts their release first without spelling out a longer-term settlement.",
+			he: "בתגובה ל־״Hind’s Hall״ של מקלמור, קושה דילז מזכיר את הנכבה ושואל מדוע שיר המחאה אינו מזכיר את החטופים הישראלים. שורת הסיום מציבה את שחרורם בראש סדר העדיפויות, בלי להציע הסדר לטווח ארוך.",
+			sources: [
+				{
+					url: "https://spitfirehiphop.com/music-videos/2024/05/kosha-dillz-releases-time-for-a-conversation-response-to-macklemores-hinds-hall/",
+					en: "SpitFireHipHop: coverage of the response and its lyrics",
+					he: "SpitFireHipHop: סיקור התגובה וציטוט מהמילים",
+				},
+			],
+		},
+		links: {
+			lyrics:
+				"https://koshadillz.bandcamp.com/track/time-for-a-conversation-macklemore-response",
+			song_info:
+				"https://music.apple.com/us/album/time-for-a-conversation-macklemore-response-single/1745656214",
+		},
+	},
 ] satisfies FileSongList;

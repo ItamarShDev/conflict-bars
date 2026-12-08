@@ -29,6 +29,77 @@ export const solutionAspirationAnnotations: Record<
 	string,
 	SolutionAspirationAnnotation
 > = {
+	"ari lesser::abraham": {
+		category: "peaceful_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "Share the land put down your gun",
+		sourceUrl: "https://arithemc.bandcamp.com/track/abraham",
+		rationale: {
+			en: "The verse explicitly calls for sharing the land and disarming, without specifying a political arrangement.",
+			he: "הבית קורא במפורש לחלוק את הארץ ולהניח את הנשק, בלי לפרט הסדר מדיני.",
+		},
+	},
+	"kosha dillz::dodging bullets": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "Defend my land from every coward",
+		sourceUrl:
+			"https://lyrics.az/kosha-dillz/what-i-do-all-day-and-pickle/dodging-bullets-ft-matisyahu.html",
+		rationale: {
+			en: "The verses defend identity and use a metaphor for hostility; they do not propose a resolution to the conflict.",
+			he: "הבתים מגינים על הזהות ומשתמשים בדימוי של עוינות, אך אינם מציעים דרך לפתור את הסכסוך.",
+		},
+	},
+	"kosha dillz::watermelon (avatiach / אבטיח)": {
+		category: "no_clear_resolution",
+		confidence: "medium",
+		evidenceBasis: "full_lyrics",
+		evidence: "if you want the land give us our watermelon back",
+		sourceUrl:
+			"https://azlyrics.biz/k/kosha-dillz-lyrics/kosha-dillz-avatiach-lyrics/",
+		rationale: {
+			en: "The chorus uses an emoji-for-land trade as satire rather than setting terms for a settlement.",
+			he: "הפזמון משתמש בעסקה של אימוג׳י תמורת שטח כסאטירה ולא מציע תנאים להסדר.",
+		},
+	},
+	"residente::bajo los escombros": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "كنت الدار وصرت حجار يا غزة",
+		sourceUrl:
+			"https://www.letras.com/residente/bajo-los-escombros-part-amal-murkus/",
+		rationale: {
+			en: "The verses and refrain depict destruction and endurance without offering a settlement.",
+			he: "הבתים והפזמון מתארים הרס והישרדות בלי להציע הסדר.",
+		},
+	},
+	"kosha dillz::with everything that's goin' on...what's goin' on?": {
+		category: "peaceful_resolution",
+		confidence: "medium",
+		evidenceBasis: "full_lyrics",
+		evidence: "blood the same color all pools",
+		sourceUrl:
+			"https://koshadillz.bandcamp.com/track/with-everything-thats-goin-on-whats-goinon",
+		rationale: {
+			en: "The second verse calls for fewer casualties and recognizes a common search for peace without laying out terms.",
+			he: "הבית השני קורא לצמצום הנפגעים ומכיר בחיפוש משותף אחר שלום, בלי להציב תנאים להסדר.",
+		},
+	},
+	"kosha dillz::time for a conversation (macklemore response)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "free palestine but you gon' free the hostages first",
+		sourceUrl:
+			"https://koshadillz.bandcamp.com/track/time-for-a-conversation-macklemore-response",
+		rationale: {
+			en: "The closing line prioritizes release of the hostages, but the song does not set out terms for ending the conflict.",
+			he: "שורת הסיום נותנת קדימות לשחרור החטופים, אך השיר אינו מפרט תנאים לסיום הסכסוך.",
+		},
+	},
 	"halutzei hahalal (חלוצי החלל)::סתכל לתוך עיני (stakel letokh einai / look into my eyes)":
 		{
 			category: "peaceful_resolution",
