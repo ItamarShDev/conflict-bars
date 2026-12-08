@@ -891,7 +891,7 @@ export const solutionAspirationAnnotations: Record<
 			confidence: "high",
 			evidenceBasis: "full_lyrics",
 			evidence: "עם שלם דורש שלום",
-			sourceUrl: "https://hamchazek.com/watch/iwg0W7u1dA4",
+			sourceUrl: "https://www.youtube.com/watch?v=iwg0W7u1dA4",
 			rationale: {
 				en: "The verse puts fighting before peace for now, but the closing lines explicitly call for peace without specifying a settlement.",
 				he: "הבית מעדיף לחימה על פני שלום לעת עתה, אך שורות הסיום קוראות במפורש לשלום בלי לפרט הסדר מדיני.",

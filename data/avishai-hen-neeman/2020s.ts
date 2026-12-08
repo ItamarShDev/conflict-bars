@@ -13,13 +13,13 @@ export const avishaiHenNeeman2020s = [
 			english_translation: "Undaunted by battles, we conquer lands",
 		},
 		context: {
-			en: "The song links wartime endurance to Jewish religious identity. The verse speaks approvingly of taking land and puts fighting before peace for now; the closing lines nevertheless call for peace without proposing a settlement. Shomim dates the official video to March 25, 2026; Apple Music dates the digital single to March 29.",
-			he: "השיר קושר את העמידה במלחמה לזהות דתית יהודית. הבית מתאר כיבוש אדמות בחיוב ומעדיף לחימה על פני שלום לעת עתה, אך שורות הסיום קוראות לשלום בלי להציע הסדר מדיני. שומעים את הקולות מתארך את הקליפ הרשמי ל־25 במרץ 2026; אפל מיוזיק מתארכת את הסינגל הדיגיטלי ל־29 במרץ.",
+			en: "The song links wartime endurance to Jewish religious identity. The verse speaks approvingly of taking land and puts fighting before peace for now; the closing lines nevertheless call for peace without proposing a settlement. The official video premiered on March 25, 2026; Apple Music dates the digital single to March 29.",
+			he: "השיר קושר את העמידה במלחמה לזהות דתית יהודית. הבית מתאר כיבוש אדמות בחיוב ומעדיף לחימה על פני שלום לעת עתה, אך שורות הסיום קוראות לשלום בלי להציע הסדר מדיני. הקליפ הרשמי פורסם ב־25 במרץ 2026; אפל מיוזיק מתארכת את הסינגל הדיגיטלי ל־29 במרץ.",
 			sources: [
 				{
-					url: "https://shomim.org/songs/avishai-shua-x-prod-by-drix",
-					en: "Shomim: official video indexed on March 25",
-					he: "שומעים את הקולות: הקליפ הרשמי מתוארך ל־25 במרץ",
+					url: "https://www.youtube.com/watch?v=iwg0W7u1dA4",
+					en: "Official video: March 25 premiere and lyrics in the description",
+					he: "הקליפ הרשמי: בכורה ב־25 במרץ ומילים בתיאור",
 				},
 				{
 					url: "https://music.apple.com/us/album/הר-סיני-single/1887937511",
@@ -34,7 +34,7 @@ export const avishaiHenNeeman2020s = [
 			],
 		},
 		links: {
-			lyrics: "https://hamchazek.com/watch/iwg0W7u1dA4",
+			lyrics: "https://www.youtube.com/watch?v=iwg0W7u1dA4",
 			song_info: "https://music.apple.com/us/album/הר-סיני-single/1887937511",
 		},
 	},
