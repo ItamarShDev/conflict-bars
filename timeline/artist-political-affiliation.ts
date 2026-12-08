@@ -12,6 +12,11 @@ export const artistPoliticalAffiliation: Record<
 		notes:
 			"Tel Aviv-based rapper Samuel Green; no artist-level political affiliation assigned.",
 	},
+	BLNKY: {
+		era: "2020s",
+		affiliation: "Unknown",
+		notes: "Israeli rapper; no artist-level affiliation assigned.",
+	},
 	"Ari Lesser": {
 		era: "2000s–present",
 		affiliation: "Unknown",
