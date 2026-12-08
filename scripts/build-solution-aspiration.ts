@@ -23,6 +23,65 @@ const REQUEST_DELAY_MS = 150;
 const REVIEWED_ANNOTATIONS: Partial<
 	Record<string, Omit<Classification, "id" | "key"> & { basis: EvidenceBasis }>
 > = {
+	"ari lesser::abraham": {
+		category: "peaceful_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "Share the land put down your gun",
+		rationaleEn:
+			"The verse explicitly calls for sharing the land and disarming, without specifying a political arrangement.",
+		rationaleHe:
+			"הבית קורא במפורש לחלוק את הארץ ולהניח את הנשק, בלי לפרט הסדר מדיני.",
+	},
+	"kosha dillz::dodging bullets": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "Defend my land from every coward",
+		rationaleEn:
+			"The verses defend identity and use a metaphor for hostility; they do not propose a resolution to the conflict.",
+		rationaleHe:
+			"הבתים מגינים על הזהות ומשתמשים בדימוי של עוינות, אך אינם מציעים דרך לפתור את הסכסוך.",
+	},
+	"kosha dillz::watermelon (avatiach / אבטיח)": {
+		category: "no_clear_resolution",
+		confidence: "medium",
+		basis: "full_lyrics",
+		evidence: "if you want the land give us our watermelon back",
+		rationaleEn:
+			"The chorus uses an emoji-for-land trade as satire rather than setting terms for a settlement.",
+		rationaleHe:
+			"הפזמון משתמש בעסקה של אימוג׳י תמורת שטח כסאטירה ולא מציע תנאים להסדר.",
+	},
+	"residente::bajo los escombros": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "كنت الدار وصرت حجار يا غزة",
+		rationaleEn:
+			"The verses and refrain depict destruction and endurance without offering a settlement.",
+		rationaleHe: "הבתים והפזמון מתארים הרס והישרדות בלי להציע הסדר.",
+	},
+	"kosha dillz::with everything that's goin' on...what's goin' on?": {
+		category: "peaceful_resolution",
+		confidence: "medium",
+		basis: "full_lyrics",
+		evidence: "blood the same color all pools",
+		rationaleEn:
+			"The second verse calls for fewer casualties and recognizes a common search for peace without laying out terms.",
+		rationaleHe:
+			"הבית השני קורא לצמצום הנפגעים ומכיר בחיפוש משותף אחר שלום, בלי להציב תנאים להסדר.",
+	},
+	"kosha dillz::time for a conversation (macklemore response)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "free palestine but you gon' free the hostages first",
+		rationaleEn:
+			"The closing line prioritizes release of the hostages, but the song does not set out terms for ending the conflict.",
+		rationaleHe:
+			"שורת הסיום נותנת קדימות לשחרור החטופים, אך השיר אינו מפרט תנאים לסיום הסכסוך.",
+	},
 	"halutzei hahalal (חלוצי החלל)::סתכל לתוך עיני (stakel letokh einai / look into my eyes)":
 		{
 			category: "peaceful_resolution",
