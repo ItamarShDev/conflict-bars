@@ -690,6 +690,36 @@ const REVIEWED_ANNOTATIONS: Partial<
 			rationaleHe:
 				"השיר עוסק בחוסר אזרחות ובמעמד משפטי לא יציב, ולא מציע פתרון לסכסוך.",
 		},
+	"shabak samech (שבק ס)::מפילים את הפצצה (mepilim et haptzatza / dropping the bomb)":
+		{
+			category: "no_clear_resolution",
+			confidence: "high",
+			basis: "full_lyrics",
+			evidence: "שום שמחה שום אסון שירות בלבנון",
+			rationaleEn:
+				"The verse refers to military service in Lebanon but makes no proposal for ending the conflict.",
+			rationaleHe:
+				"הבית מזכיר שירות צבאי בלבנון אך אינו מציע דרך לסיים את הסכסוך.",
+		},
+	"hadag nahash (הדג נחש)::להתחלק בעיר (lehitchalek ba'ir / share the city)": {
+		category: "peaceful_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "נתחלק בעיר לא נפרק את העיר",
+		rationaleEn:
+			"The repeated appeal for Jews and Arabs to share Jerusalem advocates peaceful coexistence without setting out a two-state plan.",
+		rationaleHe:
+			"הקריאה החוזרת ליהודים ולערבים לחלוק את ירושלים מצדדת בחיים משותפים בלי להציע תוכנית לשתי מדינות.",
+	},
+	"subliminal (סאבלימינל)::עיניים להם (eynaim lahem / their eyes)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "לא אניות סיוע! זה אניות טרור!",
+		rationaleEn:
+			"The verse takes a hawkish position on the flotilla but does not propose a political resolution.",
+		rationaleHe: "הבית נוקט עמדה נצית כלפי המשט, אך אינו מציע הסדר מדיני.",
+	},
 };
 
 const MANUAL_REVIEW_OVERRIDES: Record<
