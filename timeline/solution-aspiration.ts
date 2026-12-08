@@ -29,6 +29,43 @@ export const solutionAspirationAnnotations: Record<
 	string,
 	SolutionAspirationAnnotation
 > = {
+	"shabak samech (שבק ס)::לעוף כמו ציפור (la’uf kmo tzipor / fly like a bird)":
+		{
+			category: "peaceful_resolution",
+			confidence: "high",
+			evidenceBasis: "full_lyrics",
+			evidence: "אדונים לעצמנו לא על אחינו, שכינינו",
+			sourceUrl:
+				"https://lyrics.az/shabak-samech-shb-q-s/boom-carnaval-bvm-qrnbl/laoof-kmo-zipor-l-vp-kmv-tsypvr.html",
+			rationale: {
+				en: "The song imagines an end to armed conflict and domination of neighbors without proposing a state arrangement.",
+				he: "השיר מדמיין סוף לעימות המזוין ולשליטה בשכנים, בלי להציע הסדר מדיני מסוים.",
+			},
+		},
+	"shabak samech (שבק ס)::מה שהיה היה (ma shehaya haya / what was is past)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "מחלון המקלט עוד לא הפרחתי יונה",
+		sourceUrl:
+			"https://lyrics.az/shabak-samech-shb-q-s/boom-carnaval-bvm-qrnbl/ma-shehaya-haya-mh-shhyh-hyh.html",
+		rationale: {
+			en: "The shelter and dove reflect an unfulfilled longing for quiet; the track does not advocate an outcome for the conflict.",
+			he: "המקלט והיונה מבטאים געגוע לשקט שטרם הגיע, בלי לקדם פתרון לסכסוך.",
+		},
+	},
+	"blnky::מגדל שמירה (migdal shmira / guard tower)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "אין אף פעם מנצח במלחמת אין ברירה",
+		sourceUrl:
+			"https://azlyrics.biz/b/blnky-lyrics/blnky-migdal-shmira-%d7%9e%d7%92%d7%93%d7%9c-%d7%a9%d7%9e%d7%99%d7%a8%d7%94-lyrics/",
+		rationale: {
+			en: "The artists recount military service and rocket alerts and question the cost of war without describing an alternative or settlement.",
+			he: "הראפרים מתארים שירות צבאי ואזעקות ומעלים שאלות על מחיר המלחמה בלי להציע חלופה או הסדר.",
+		},
+	},
 	"ari lesser::abraham": {
 		category: "peaceful_resolution",
 		confidence: "high",

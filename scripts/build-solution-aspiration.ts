@@ -23,6 +23,37 @@ const REQUEST_DELAY_MS = 150;
 const REVIEWED_ANNOTATIONS: Partial<
 	Record<string, Omit<Classification, "id" | "key"> & { basis: EvidenceBasis }>
 > = {
+	"shabak samech (שבק ס)::לעוף כמו ציפור (la’uf kmo tzipor / fly like a bird)":
+		{
+			category: "peaceful_resolution",
+			confidence: "high",
+			basis: "full_lyrics",
+			evidence: "אדונים לעצמנו לא על אחינו, שכינינו",
+			rationaleEn:
+				"The song imagines an end to armed conflict and domination of neighbors without proposing a state arrangement.",
+			rationaleHe:
+				"השיר מדמיין סוף לעימות המזוין ולשליטה בשכנים, בלי להציע הסדר מדיני מסוים.",
+		},
+	"shabak samech (שבק ס)::מה שהיה היה (ma shehaya haya / what was is past)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "מחלון המקלט עוד לא הפרחתי יונה",
+		rationaleEn:
+			"The shelter and dove reflect an unfulfilled longing for quiet; the track does not advocate an outcome for the conflict.",
+		rationaleHe:
+			"המקלט והיונה מבטאים געגוע לשקט שטרם הגיע, בלי לקדם פתרון לסכסוך.",
+	},
+	"blnky::מגדל שמירה (migdal shmira / guard tower)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "אין אף פעם מנצח במלחמת אין ברירה",
+		rationaleEn:
+			"The artists recount military service and rocket alerts and question the cost of war without describing an alternative or settlement.",
+		rationaleHe:
+			"הראפרים מתארים שירות צבאי ואזעקות ומעלים שאלות על מחיר המלחמה בלי להציע חלופה או הסדר.",
+	},
 	"ari lesser::abraham": {
 		category: "peaceful_resolution",
 		confidence: "high",
