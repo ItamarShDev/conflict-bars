@@ -6,6 +6,11 @@ export const artistPoliticalAffiliation: Record<
 		notes: string;
 	}
 > = {
+	BLNKY: {
+		era: "2020s",
+		affiliation: "Unknown",
+		notes: "Israeli rapper; no artist-level affiliation assigned.",
+	},
 	"Ari Lesser": {
 		era: "2000s–present",
 		affiliation: "Unknown",
