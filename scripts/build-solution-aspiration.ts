@@ -23,6 +23,37 @@ const REQUEST_DELAY_MS = 150;
 const REVIEWED_ANNOTATIONS: Partial<
 	Record<string, Omit<Classification, "id" | "key"> & { basis: EvidenceBasis }>
 > = {
+	"gido (גידו)::ההמרה (hahamara / the conversion)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "אמצע הלילה בעזה קר",
+		rationaleEn:
+			"The Gaza–studio contrast and fence reference highlight unequal conditions; the song advocates no specific outcome.",
+		rationaleHe:
+			"הניגוד בין עזה לאולפן והאזכור של הגדר מדגישים פער בתנאים, בלי להציע פתרון.",
+	},
+	"gido (גידו)::כולכם נאצ*ם (kulchem natzim / you’re all nazis)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "מה אם אוריד לך את הבית בכח",
+		rationaleEn:
+			"The rhetorical question asks listeners to imagine coercion directed at themselves; it offers no proposal for ending the conflict.",
+		rationaleHe:
+			"השאלה הרטורית מבקשת מהמאזינים לדמיין שהכוח מופנה כלפיהם, בלי להציע דרך לסיום הסכסוך.",
+	},
+	"mp clan (מועצת הפועלים קלאן)::גליל מערבי (galil ma’aravi / western galilee)":
+		{
+			category: "peaceful_resolution",
+			confidence: "high",
+			basis: "full_lyrics",
+			evidence: "מלחמת אחים או קיום משותף בין יהודים וערבים",
+			rationaleEn:
+				"The track calls for the communities of the Western Galilee to choose coexistence over civil strife, without naming a political arrangement.",
+			rationaleHe:
+				"השיר קורא לקהילות הגליל המערבי לבחור בקיום משותף במקום במלחמת אחים, בלי לנקוב בהסדר מדיני.",
+		},
 	"antithesis (אנטיתזה)::ima mechaka babayit": {
 		category: "no_clear_resolution",
 		confidence: "high",
