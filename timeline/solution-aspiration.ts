@@ -885,6 +885,41 @@ export const solutionAspirationAnnotations: Record<
 			evidence: "عن دولة بدون حروب",
 			sourceUrl: "https://kalimat.anghami.com/lyrics/1146637055",
 		},
+	"sruli broncher (שרולי ברונכר)::די! (dai! / enough!)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "לא נכנע מול מחבל",
+		sourceUrl:
+			"https://bagels.tv/%d7%a9%d7%a8%d7%95%d7%9c%d7%99-%d7%9e%d7%90%d7%a8%d7%97-%d7%90%d7%aa-%d7%92%d7%a8%d7%99%d7%99%d7%9e%d7%9f-%d7%95%d7%90%d7%9c%d7%a2%d7%96%d7%a8-%d7%93%d7%99-official-music-video/",
+		rationale: {
+			en: "The song urges resistance to attacks without proposing a way to end the conflict.",
+			he: "השיר קורא לעמוד מול הפיגועים, בלי להציע דרך לסיום הסכסוך.",
+		},
+	},
+	"kosha dillz::bring the family home": {
+		category: "peaceful_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "I believe in coexisting",
+		sourceUrl: "https://koshadillz.bandcamp.com/track/bring-the-family-home",
+		rationale: {
+			en: "Alongside the call to bring hostages home, the verse endorses peace and coexistence without specifying a settlement.",
+			he: "לצד הקריאה להשבת החטופים, הבית מביע תמיכה בשלום ובחיים משותפים בלי לפרט הסדר מדיני.",
+		},
+	},
+	"avishai shua & hen neeman / grayman (אבישי שוע וחן נאמן / גריימן)::הר סיני (har sinai / mount sinai)":
+		{
+			category: "peaceful_resolution",
+			confidence: "high",
+			evidenceBasis: "full_lyrics",
+			evidence: "עם שלם דורש שלום",
+			sourceUrl: "https://www.youtube.com/watch?v=iwg0W7u1dA4",
+			rationale: {
+				en: "The verse puts fighting before peace for now, but the closing lines explicitly call for peace without specifying a settlement.",
+				he: "הבית מעדיף לחימה על פני שלום לעת עתה, אך שורות הסיום קוראות במפורש לשלום בלי לפרט הסדר מדיני.",
+			},
+		},
 	"maysa daw (ميسا ضو)::enough": {
 		category: "no_clear_resolution",
 		confidence: "high",
