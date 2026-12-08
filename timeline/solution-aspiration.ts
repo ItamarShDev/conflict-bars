@@ -29,6 +29,29 @@ export const solutionAspirationAnnotations: Record<
 	string,
 	SolutionAspirationAnnotation
 > = {
+	"antithesis (אנטיתזה)::ima mechaka babayit": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "Of the plight of the Israeli M.I.A.s",
+		sourceUrl: "https://www.mia.org.il/Song_ImaMechakaBabayit.html",
+		rationale: {
+			en: "The track campaigns for information and the return of missing soldiers or their remains, not for a particular settlement.",
+			he: "השיר קורא למסור מידע ולהשיב את החיילים הנעדרים או את גופותיהם, ולא מציע הסדר מדיני.",
+		},
+	},
+	"antithesis (אנטיתזה)::proud to be a zionist": {
+		category: "peaceful_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "People livin without fear, living in peace",
+		sourceUrl:
+			"https://israelmuse.blogspot.com/2010/11/arts-uk-rapper-antithesis-raps-how-he.html",
+		rationale: {
+			en: "The lyric imagines people living in safety and peace but does not name a political arrangement.",
+			he: "השיר מבקש שאנשים יחיו בביטחון ובשלום, אך אינו מציין הסדר מדיני.",
+		},
+	},
 	"shabak samech (שבק ס)::לעוף כמו ציפור (la’uf kmo tzipor / fly like a bird)":
 		{
 			category: "peaceful_resolution",
