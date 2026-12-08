@@ -23,73 +23,36 @@ const REQUEST_DELAY_MS = 150;
 const REVIEWED_ANNOTATIONS: Partial<
 	Record<string, Omit<Classification, "id" | "key"> & { basis: EvidenceBasis }>
 > = {
-	"hezi lahav (חזי להב)::מי שיורה עלינו בן זונה (mi sheyore aleinu ben zona)": {
-		category: "no_clear_resolution",
-		confidence: "medium",
-		basis: "full_lyrics",
-		evidence: "אך יש לי בית אחד אמא אחת וקשה לה לישון בלילות",
-		rationaleEn:
-			"The chorus threatens retaliation against attackers but gives no proposal for resolving the conflict.",
-		rationaleHe:
-			"הפזמון מאיים בתגובה אלימה נגד התוקפים, אך אינו מציע הסדר לסכסוך.",
-	},
-	"hadag nahash (הדג נחש)::קוסאמאמק (kusamak)": {
-		category: "no_clear_resolution",
-		confidence: "high",
-		basis: "full_lyrics",
-		evidence: "סעו כבר ליריחו ותקנו שמה ז'יטונים",
-		rationaleEn:
-			"The Jericho casino reference is a jab in a song about surveillance, not a proposal to resolve the conflict.",
-		rationaleHe:
-			"האזכור של הקזינו ביריחו הוא עקיצה בשיר על מעקב, ולא הצעה ליישוב הסכסוך.",
-	},
-	"quami (קוואמי)::מכשפות (machshefot / witches)": {
+	"shabak samech (שבק ס)::לעוף כמו ציפור (la’uf kmo tzipor / fly like a bird)":
+		{
+			category: "peaceful_resolution",
+			confidence: "high",
+			basis: "full_lyrics",
+			evidence: "אדונים לעצמנו לא על אחינו, שכינינו",
+			rationaleEn:
+				"The song imagines an end to armed conflict and domination of neighbors without proposing a state arrangement.",
+			rationaleHe:
+				"השיר מדמיין סוף לעימות המזוין ולשליטה בשכנים, בלי להציע הסדר מדיני מסוים.",
+		},
+	"shabak samech (שבק ס)::מה שהיה היה (ma shehaya haya / what was is past)": {
 		category: "no_clear_resolution",
 		confidence: "high",
 		basis: "full_lyrics",
-		evidence: "להיכנס בעם שלם - לא דרך לשרוד",
+		evidence: "מחלון המקלט עוד לא הפרחתי יונה",
 		rationaleEn:
-			"The song rejects collective blame and ethnic or religious hatred without proposing a political settlement.",
+			"The shelter and dove reflect an unfulfilled longing for quiet; the track does not advocate an outcome for the conflict.",
 		rationaleHe:
-			"השיר דוחה האשמה קולקטיבית ושנאה על רקע לאומי או דתי, בלי להציע הסדר מדיני.",
+			"המקלט והיונה מבטאים געגוע לשקט שטרם הגיע, בלי לקדם פתרון לסכסוך.",
 	},
-	"hanouneh (hanna cinthio)::gaza/nye (oh gaza / أوه غزّة)": {
-		category: "no_clear_resolution",
-		confidence: "medium",
-		basis: "partial_lyrics",
-		evidence: "سنة جديدة حرب قدميه, بقصّة جديده",
-		rationaleEn:
-			"The verse describes repeated war and danger for civilians without setting out a resolution.",
-		rationaleHe: "הבית מתאר מלחמה חוזרת וסכנה לאזרחים בלי להציע פתרון.",
-	},
-	"ari lesser::boycott israel": {
+	"blnky::מגדל שמירה (migdal shmira / guard tower)": {
 		category: "no_clear_resolution",
 		confidence: "high",
 		basis: "full_lyrics",
-		evidence: "Boycott Israel, if you think that’s just",
+		evidence: "אין אף פעם מנצח במלחמת אין ברירה",
 		rationaleEn:
-			"The song criticizes a boycott tactic without proposing terms for resolving the conflict.",
-		rationaleHe: "השיר מבקר את השימוש בחרם בלי להציע תנאים ליישוב הסכסוך.",
-	},
-	"ari lesser::indigenous": {
-		category: "peaceful_resolution",
-		confidence: "high",
-		basis: "full_lyrics",
-		evidence: "And all we’re asking is for little peace",
-		rationaleEn:
-			"The chorus explicitly asks for peace while affirming Jewish historical ties, without proposing borders or a governing arrangement.",
+			"The artists recount military service and rocket alerts and question the cost of war without describing an alternative or settlement.",
 		rationaleHe:
-			"הפזמון מבקש במפורש שלום ומדגיש את הזיקה היהודית ההיסטורית, בלי להציע גבולות או הסדר שלטוני.",
-	},
-	"emsallam (مسلّم)::إدوارد سعيد (edward sa’ed)": {
-		category: "no_clear_resolution",
-		confidence: "high",
-		basis: "full_lyrics",
-		evidence: "و اظل عمّاني من أصول فلسطينية",
-		rationaleEn:
-			"The verse describes inherited displacement and belonging without setting out terms for a settlement.",
-		rationaleHe:
-			"הבית מתאר עקירה שעוברת מדור לדור ותחושת שייכות, בלי להציע תנאים להסדר.",
+			"הראפרים מתארים שירות צבאי ואזעקות ומעלים שאלות על מחיר המלחמה בלי להציע חלופה או הסדר.",
 	},
 	"ari lesser::abraham": {
 		category: "peaceful_resolution",
@@ -756,6 +719,74 @@ const REVIEWED_ANNOTATIONS: Partial<
 		rationaleEn:
 			"The verse takes a hawkish position on the flotilla but does not propose a political resolution.",
 		rationaleHe: "הבית נוקט עמדה נצית כלפי המשט, אך אינו מציע הסדר מדיני.",
+	},
+	"hezi lahav (חזי להב)::מי שיורה עלינו בן זונה (mi sheyore aleinu ben zona)": {
+		category: "no_clear_resolution",
+		confidence: "medium",
+		basis: "full_lyrics",
+		evidence: "אך יש לי בית אחד אמא אחת וקשה לה לישון בלילות",
+		rationaleEn:
+			"The chorus threatens retaliation against attackers but gives no proposal for resolving the conflict.",
+		rationaleHe:
+			"הפזמון מאיים בתגובה אלימה נגד התוקפים, אך אינו מציע הסדר לסכסוך.",
+	},
+	"hadag nahash (הדג נחש)::קוסאמאמק (kusamak)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "סעו כבר ליריחו ותקנו שמה ז'יטונים",
+		rationaleEn:
+			"The Jericho casino reference is a jab in a song about surveillance, not a proposal to resolve the conflict.",
+		rationaleHe:
+			"האזכור של הקזינו ביריחו הוא עקיצה בשיר על מעקב, ולא הצעה ליישוב הסכסוך.",
+	},
+	"quami (קוואמי)::מכשפות (machshefot / witches)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "להיכנס בעם שלם - לא דרך לשרוד",
+		rationaleEn:
+			"The song rejects collective blame and ethnic or religious hatred without proposing a political settlement.",
+		rationaleHe:
+			"השיר דוחה האשמה קולקטיבית ושנאה על רקע לאומי או דתי, בלי להציע הסדר מדיני.",
+	},
+	"hanouneh (hanna cinthio)::gaza/nye (oh gaza / أوه غزّة)": {
+		category: "no_clear_resolution",
+		confidence: "medium",
+		basis: "partial_lyrics",
+		evidence: "سنة جديدة حرب قدميه, بقصّة جديده",
+		rationaleEn:
+			"The verse describes repeated war and danger for civilians without setting out a resolution.",
+		rationaleHe: "הבית מתאר מלחמה חוזרת וסכנה לאזרחים בלי להציע פתרון.",
+	},
+	"ari lesser::boycott israel": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "Boycott Israel, if you think that’s just",
+		rationaleEn:
+			"The song criticizes a boycott tactic without proposing terms for resolving the conflict.",
+		rationaleHe: "השיר מבקר את השימוש בחרם בלי להציע תנאים ליישוב הסכסוך.",
+	},
+	"ari lesser::indigenous": {
+		category: "peaceful_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "And all we’re asking is for little peace",
+		rationaleEn:
+			"The chorus explicitly asks for peace while affirming Jewish historical ties, without proposing borders or a governing arrangement.",
+		rationaleHe:
+			"הפזמון מבקש במפורש שלום ומדגיש את הזיקה היהודית ההיסטורית, בלי להציע גבולות או הסדר שלטוני.",
+	},
+	"emsallam (مسلّم)::إدوارد سعيد (edward sa’ed)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "و اظل عمّاني من أصول فلسطينية",
+		rationaleEn:
+			"The verse describes inherited displacement and belonging without setting out terms for a settlement.",
+		rationaleHe:
+			"הבית מתאר עקירה שעוברת מדור לדור ותחושת שייכות, בלי להציע תנאים להסדר.",
 	},
 };
 

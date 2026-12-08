@@ -6,20 +6,10 @@ export const artistPoliticalAffiliation: Record<
 		notes: string;
 	}
 > = {
-	"Emsallam (مسلّم)": {
-		era: "2010s",
+	BLNKY: {
+		era: "2020s",
 		affiliation: "Unknown",
-		notes: "Jordanian-Palestinian rapper and The Synaptik collaborator.",
-	},
-	"Hanouneh (Hanna Cinthio)": {
-		era: "2010s",
-		affiliation: "Unknown",
-		notes: "Reggae vocalist and DAM collaborator.",
-	},
-	"Hezi Lahav (חזי להב)": {
-		era: "2010s",
-		affiliation: "Unknown",
-		notes: "Israeli singer and The Shadow collaborator.",
+		notes: "Israeli rapper; no artist-level affiliation assigned.",
 	},
 	"Ari Lesser": {
 		era: "2000s–present",
@@ -915,5 +905,20 @@ export const artistPoliticalAffiliation: Record<
 		era: "2020s",
 		affiliation: "Palestinian electronic pop / hip-hop collaboration",
 		notes: "Palestinian electronic pop artist and Tamer Nafar collaborator.",
+	},
+	"Emsallam (مسلّم)": {
+		era: "2010s",
+		affiliation: "Unknown",
+		notes: "Jordanian-Palestinian rapper and The Synaptik collaborator.",
+	},
+	"Hanouneh (Hanna Cinthio)": {
+		era: "2010s",
+		affiliation: "Unknown",
+		notes: "Reggae vocalist and DAM collaborator.",
+	},
+	"Hezi Lahav (חזי להב)": {
+		era: "2010s",
+		affiliation: "Unknown",
+		notes: "Israeli singer and The Shadow collaborator.",
 	},
 } as const;
