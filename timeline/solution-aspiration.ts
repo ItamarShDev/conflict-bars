@@ -29,6 +29,40 @@ export const solutionAspirationAnnotations: Record<
 	string,
 	SolutionAspirationAnnotation
 > = {
+	"gido (גידו)::ההמרה (hahamara / the conversion)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "אמצע הלילה בעזה קר",
+		sourceUrl: "https://gidotherapper.bandcamp.com/track/--41",
+		rationale: {
+			en: "The Gaza–studio contrast and fence reference highlight unequal conditions; the song advocates no specific outcome.",
+			he: "הניגוד בין עזה לאולפן והאזכור של הגדר מדגישים פער בתנאים, בלי להציע פתרון.",
+		},
+	},
+	"gido (גידו)::כולכם נאצ*ם (kulchem natzim / you’re all nazis)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "מה אם אוריד לך את הבית בכח",
+		sourceUrl: "https://gidotherapper.bandcamp.com/track/--43",
+		rationale: {
+			en: "The rhetorical question asks listeners to imagine coercion directed at themselves; it offers no proposal for ending the conflict.",
+			he: "השאלה הרטורית מבקשת מהמאזינים לדמיין שהכוח מופנה כלפיהם, בלי להציע דרך לסיום הסכסוך.",
+		},
+	},
+	"mp clan (מועצת הפועלים קלאן)::גליל מערבי (galil ma’aravi / western galilee)":
+		{
+			category: "peaceful_resolution",
+			confidence: "high",
+			evidenceBasis: "full_lyrics",
+			evidence: "מלחמת אחים או קיום משותף בין יהודים וערבים",
+			sourceUrl: "https://mpclanmusic.bandcamp.com/track/-",
+			rationale: {
+				en: "The track calls for the communities of the Western Galilee to choose coexistence over civil strife, without naming a political arrangement.",
+				he: "השיר קורא לקהילות הגליל המערבי לבחור בקיום משותף במקום במלחמת אחים, בלי לנקוב בהסדר מדיני.",
+			},
+		},
 	"antithesis (אנטיתזה)::ima mechaka babayit": {
 		category: "no_clear_resolution",
 		confidence: "high",

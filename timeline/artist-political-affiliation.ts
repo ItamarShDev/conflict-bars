@@ -6,6 +6,17 @@ export const artistPoliticalAffiliation: Record<
 		notes: string;
 	}
 > = {
+	"Gido (גידו)": {
+		era: "2020s",
+		affiliation: "Unknown",
+		notes: "Israeli rapper; no artist-level political affiliation assigned.",
+	},
+	"MP Clan (מועצת הפועלים קלאן)": {
+		era: "2010s",
+		affiliation: "Unknown",
+		notes:
+			"Western Galilee hip-hop crew; no artist-level political affiliation assigned.",
+	},
 	"Antithesis (אנטיתזה)": {
 		era: "2000s–present",
 		affiliation: "Unknown",
