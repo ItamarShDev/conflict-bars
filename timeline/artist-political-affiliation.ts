@@ -6,6 +6,30 @@ export const artistPoliticalAffiliation: Record<
 		notes: string;
 	}
 > = {
+	"51% (51 אחוז)": {
+		era: "2000s–2010s",
+		affiliation: "Unknown",
+		notes:
+			"Israeli hip-hop group; no artist-level political affiliation assigned.",
+	},
+	"Pele Ozen (פלא אוזן)": {
+		era: "2010s–present",
+		affiliation: "Unknown",
+		notes:
+			"Israeli hip-hop group; no artist-level political affiliation assigned.",
+	},
+	WC: {
+		era: "2010s–present",
+		affiliation: "Unknown",
+		notes:
+			"Israeli electro, rock and hip-hop duo; no artist-level political affiliation assigned.",
+	},
+	"Yonatan Kunda (יונתן קונדה)": {
+		era: "2010s–present",
+		affiliation: "Unknown",
+		notes:
+			"Israeli rapper and spoken-word artist; no artist-level political affiliation assigned.",
+	},
 	"Antithesis (אנטיתזה)": {
 		era: "2000s–present",
 		affiliation: "Unknown",
