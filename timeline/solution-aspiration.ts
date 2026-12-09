@@ -29,6 +29,31 @@ export const solutionAspirationAnnotations: Record<
 	string,
 	SolutionAspirationAnnotation
 > = {
+	"subliminal & the shadow::האור והצל (ha'or vehatzel / the light and the shadow)":
+		{
+			category: "no_clear_resolution",
+			confidence: "high",
+			evidenceBasis: "full_lyrics",
+			evidence: "אוהב ת'מדינה אבל זה לא אומר שיש בה צדק",
+			sourceUrl:
+				"https://lyrics.az/subliminal-sblymynl/ha-or-veha-tzel-hvr-vhtsl/haor-vehatzel-hvr-vhtsl.html",
+			rationale: {
+				en: "The verse mentions attacks and questions justice at home without proposing a way to end the conflict.",
+				he: "הבית מזכיר פיגועים ומטיל ספק בצדק במדינה, בלי להציע דרך לסיים את הסכסוך.",
+			},
+		},
+	"tamir bar (תמיר בר)::קולג׳ (college)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "כל המלחמות – אני אשם",
+		sourceUrl:
+			"https://yosmusic.com/%d7%aa%d7%9e%d7%99%d7%a8-%d7%91%d7%a8-%d7%a7%d7%95%d7%9c%d7%92%d7%b3/",
+		rationale: {
+			en: "The verse satirizes collective blame and does not propose an end to the war.",
+			he: "הבית לועג להאשמה קולקטיבית ואינו מציע דרך לסיים את המלחמה.",
+		},
+	},
 	"gido (גידו)::ההמרה (hahamara / the conversion)": {
 		category: "no_clear_resolution",
 		confidence: "high",

@@ -1,5 +1,34 @@
 export const subliminal2000s = [
 	{
+		name: "האור והצל (Ha'or Vehatzel / The Light and the Shadow)",
+		artist: "Subliminal & The Shadow",
+		language: "Hebrew",
+		published_date: "2002",
+		political_leaning: "unknown",
+		lyric_sample: {
+			original_language: "he",
+			hebrew: "אוהב ת'מדינה אבל זה לא אומר שיש בה צדק",
+			english_translation:
+				"I love the country, but that doesn't mean there's justice in it.",
+		},
+		context: {
+			he: "הצל מזכיר פיגועים לצד פרטים מחייו, ואומר שאהבת המדינה אינה מבטיחה שיש בה צדק. שיר הנושא יצא באלבום שהעיתונות קשרה בזמן אמת לפיגועי ההתאבדות של האינתיפאדה השנייה. השיר עצמו אינו מציע תגובה לפיגועים או הסדר מדיני.",
+			en: "The Shadow mentions attacks alongside details of his life and says loving the country does not mean it is just. Contemporary coverage linked the album to suicide bombings during the Second Intifada. The title track itself proposes neither a response to the attacks nor a political settlement.",
+			sources: [
+				{
+					url: "https://www.latimes.com/archives/la-xpm-2002-dec-27-et-ackerman27-story.html",
+					he: "לוס אנג׳לס טיימס: האלבום והאינתיפאדה השנייה",
+					en: "Los Angeles Times: the album and the Second Intifada",
+				},
+			],
+		},
+		links: {
+			lyrics:
+				"https://lyrics.az/subliminal-sblymynl/ha-or-veha-tzel-hvr-vhtsl/haor-vehatzel-hvr-vhtsl.html",
+			song_info: "https://www.deezer.com/us/album/13530899",
+		},
+	},
+	{
 		name: "Peace in the Middle East",
 		artist: "Subliminal (סאבלימינל)",
 		collaborators: [

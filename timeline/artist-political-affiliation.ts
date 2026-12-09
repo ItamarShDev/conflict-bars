@@ -974,4 +974,10 @@ export const artistPoliticalAffiliation: Record<
 		notes:
 			"Israeli rapper and spoken-word artist; no artist-level political affiliation assigned.",
 	},
+	"Tamir Bar (תמיר בר)": {
+		era: "2020s–present",
+		affiliation: "Unknown",
+		notes:
+			"Israeli rapper and comedian; no artist-level political affiliation assigned.",
+	},
 } as const;
