@@ -852,6 +852,83 @@ const MANUAL_REVIEW_OVERRIDES: Record<
 		basis?: EvidenceBasis;
 	}
 > = {
+	"51% (51 אחוז)::למה ת'סתם (lama ta stam)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: 'נוסעים לצפון הופעות בממ"ד',
+		rationaleEn:
+			"It recalls performing near rocket fire without suggesting a way to end the conflict.",
+		rationaleHe:
+			"השיר מתאר הופעות בצל ירי רקטות, בלי להציע דרך לסיים את הסכסוך.",
+	},
+	"pele ozen (פלא אוזן)::כאוס (chaos)": {
+		category: "peaceful_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "כולנו מאותו מקום אז די להילחם",
+		rationaleEn:
+			"The verse explicitly calls for an end to fighting but does not specify a settlement.",
+		rationaleHe: "הבית קורא במפורש להפסיק להילחם, בלי להציע הסדר.",
+	},
+	"wc::היינו מסטולים (hayinu mastulim / we were stoned)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "היינו מסטולים כשהקימו את גוש אמונים",
+		rationaleEn:
+			"The closing verse calls for protest, not for specific terms to end the conflict.",
+		rationaleHe: "הבית האחרון קורא למחאה, אך אינו מציע תנאים לסיום הסכסוך.",
+	},
+	"yonatan kunda (יונתן קונדה)::אבא כדברא (aba kadabra)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "אבא מה זה אזעקה? אבא מה זה הפגנה?",
+		rationaleEn:
+			"The song portrays a family's experience of war without calling for a resolution.",
+		rationaleHe: "השיר מתאר חוויה של משפחה בזמן מלחמה, בלי לקרוא לפתרון מסוים.",
+	},
+	"yonatan kunda (יונתן קונדה)::באיזה צד? (be'eize tzad? / which side?)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "בצד של הירוק – או בצד של הקו?",
+		rationaleEn:
+			"The duet questions binary loyalties without advancing a position on how to end the conflict.",
+		rationaleHe:
+			"הדואט מערער על חלוקה לשני מחנות, בלי לנקוט עמדה ברורה לגבי סיום הסכסוך.",
+	},
+	"yonatan kunda (יונתן קונדה)::משאלה / ما شاء الله (mish'ala / wish)": {
+		category: "peaceful_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "احنا سوا في هاذ",
+		rationaleEn:
+			"The bilingual refrain treats living together as the response to destruction, without proposing a settlement.",
+		rationaleHe:
+			"הפזמון הדו־לשוני מציג חיים משותפים כתשובה להרס, בלי להציע הסדר.",
+	},
+	"yonatan kunda (יונתן קונדה)::אובדי אדמה (ovdei adama / lost of the land)": {
+		category: "peaceful_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "שלא נמשיך לחיות בך על חרב",
+		rationaleEn:
+			"The song urges people to stop living by the sword and prays for everyone between the river and the sea.",
+		rationaleHe:
+			"השיר קורא להפסיק לחיות על החרב ומתפלל לרפואת כל יושבי הארץ בין הירדן לים.",
+	},
+	"yonatan kunda (יונתן קונדה)::מי מכאן? (mi mikan? / who is from here?)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "מי שגר כאן? מי שנגרר לכאן?",
+		rationaleEn:
+			"The questions complicate claims to belonging without proposing a way to end the conflict.",
+		rationaleHe:
+			"השאלות מציגות את המורכבות שבטענות לשייכות, בלי להציע דרך לסיים את הסכסוך.",
+	},
 	"abul3ees (أبو العيس)::s7eet (صحيت ما ماليش)": {
 		category: "no_clear_resolution",
 		confidence: "medium",
