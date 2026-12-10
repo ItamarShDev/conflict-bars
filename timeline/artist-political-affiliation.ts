@@ -6,6 +6,12 @@ export const artistPoliticalAffiliation: Record<
 		notes: string;
 	}
 > = {
+	"Netanel Kahaniel (נתנאל קהניאל)": {
+		era: "2020s",
+		affiliation: "Unknown",
+		notes:
+			"Israeli rapper and producer; no artist-level political affiliation assigned.",
+	},
 	"Gido (גידו)": {
 		era: "2020s",
 		affiliation: "Unknown",

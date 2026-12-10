@@ -1,5 +1,37 @@
 export const ariLesser2010s = [
 	{
+		name: "Hamas",
+		artist: "Ari Lesser",
+		language: "English",
+		published_date: "2014",
+		political_leaning: "unknown",
+		lyric_sample: {
+			original_language: "en",
+			hebrew: "הפלסטינים אינם חמאס",
+			english_translation: "Palestinians are not the same as Hamas",
+		},
+		context: {
+			he: "לסר מבחין בין הפלסטינים לחמאס וקורא שלא לתמוך בארגון. כתבה מן התקופה קושרת את הסינגל למלחמה בין ישראל לחמאס ב־2014; השיר מציג את השימוש הישראלי בכוח כהגנתי, אך אינו מציע הסדר.",
+			en: "Lesser distinguishes Palestinians from Hamas while arguing against support for the group. Contemporary reporting identifies the single as a response to the 2014 Israel–Hamas war; the track defends Israeli use of force as defensive but offers no settlement.",
+			sources: [
+				{
+					url: "https://www.timesofisrael.com/new-video-makes-hamas-take-the-rap/",
+					en: "Contemporary report on the single and the 2014 war",
+					he: "כתבה מהתקופה על הסינגל ועל המלחמה ב־2014",
+				},
+				{
+					url: "https://www.israelnationalnews.com/news/263872",
+					en: "Lesser performing in Safed",
+					he: "הופעתו של לסר בצפת",
+				},
+			],
+		},
+		links: {
+			lyrics: "https://arithemc.bandcamp.com/track/hamas",
+			song_info: "https://www.israelnationalnews.com/news/184909",
+		},
+	},
+	{
 		name: "Boycott Israel",
 		artist: "Ari Lesser",
 		language: "English",

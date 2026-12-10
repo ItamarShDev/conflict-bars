@@ -33,6 +33,46 @@ const REVIEWED_ANNOTATIONS: Partial<
 		rationaleHe:
 			"הניגוד בין עזה לאולפן והאזכור של הגדר מדגישים פער בתנאים, בלי להציע פתרון.",
 	},
+	"ari lesser::hamas": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "Palestinians are not the same as Hamas",
+		rationaleEn:
+			"The track argues against support for Hamas without proposing a settlement.",
+		rationaleHe: "השיר קורא שלא לתמוך בחמאס, בלי להציע הסדר.",
+	},
+	"netanel kahaniel (נתנאל קהניאל)::פרזות (parazot / unwalled)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "ירושלים עיר הבירה",
+		rationaleEn:
+			"The lyric imagines Jerusalem without walls in a religious vision, not a specific settlement.",
+		rationaleHe:
+			"השיר מדמיין את ירושלים ללא חומות בחזון דתי, בלי להציע הסדר מסוים.",
+	},
+	"netanel kahaniel (נתנאל קהניאל)::ניגון מהלב (nigun mehalev / a melody from the heart)":
+		{
+			category: "no_clear_resolution",
+			confidence: "high",
+			basis: "full_lyrics",
+			evidence: "עזבת תגיטרה והרמת את הנשק",
+			rationaleEn:
+				"The song mourns a friend killed on October 7 without proposing a way to end the war.",
+			rationaleHe:
+				"השיר מתאבל על חבר שנהרג ב־7 באוקטובר, בלי להציע דרך לסיום המלחמה.",
+		},
+	"netanel kahaniel (נתנאל קהניאל)::תבחרו משיח 2024 (vote moshiach 2024)": {
+		category: "peaceful_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "Why settle for a ceasefire we want peace",
+		rationaleEn:
+			"The verse explicitly calls for lasting peace and an end to the Gaza war without specifying a political arrangement.",
+		rationaleHe:
+			"הבית קורא מפורשות לשלום מתמשך ולסיום המלחמה בעזה, בלי להציע הסדר מדיני.",
+	},
 	"gido (גידו)::כולכם נאצ*ם (kulchem natzim / you’re all nazis)": {
 		category: "no_clear_resolution",
 		confidence: "high",
