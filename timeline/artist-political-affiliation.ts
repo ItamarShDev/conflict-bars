@@ -980,4 +980,9 @@ export const artistPoliticalAffiliation: Record<
 		notes:
 			"Israeli rapper and spoken-word artist; no artist-level political affiliation assigned.",
 	},
+	"Bar Alfandari (בר אלפנדרי)": {
+		era: "2020s",
+		affiliation: "Unknown",
+		notes: "Israeli musician; no artist-level political affiliation assigned.",
+	},
 } as const;

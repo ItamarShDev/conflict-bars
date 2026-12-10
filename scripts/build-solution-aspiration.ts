@@ -33,6 +33,16 @@ const REVIEWED_ANNOTATIONS: Partial<
 		rationaleHe:
 			"הניגוד בין עזה לאולפן והאזכור של הגדר מדגישים פער בתנאים, בלי להציע פתרון.",
 	},
+	"bar alfandari (בר אלפנדרי)::בין הנהר לים (from the river to the sea) [2025 version]":
+		{
+			category: "peaceful_resolution",
+			confidence: "high",
+			basis: "full_lyrics",
+			evidence: "And all we're asking is for a little peace",
+			rationaleEn:
+				"The rap verse explicitly asks for peace without proposing a border or a governing arrangement.",
+			rationaleHe: "בית הראפ מבקש שלום במפורש, בלי להציע גבול או הסדר שלטוני.",
+		},
 	"netanel kahaniel (נתנאל קהניאל)::פרזות (parazot / unwalled)": {
 		category: "no_clear_resolution",
 		confidence: "high",
