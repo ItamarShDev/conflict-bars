@@ -224,7 +224,8 @@ export const solutionAspirationAnnotations: Record<
 			confidence: "high",
 			evidenceBasis: "full_lyrics",
 			evidence: "מלחמות זה די חרא עדיף לתפוס גלים",
-			sourceUrl: "https://ryskinder.bandcamp.com/track/surfing-palestine#lyrics",
+			sourceUrl:
+				"https://ryskinder.bandcamp.com/track/surfing-palestine#lyrics",
 			rationale: {
 				en: "The satire rejects war and reserve duty but does not call for a specific way to end the conflict.",
 				he: "הסאטירה דוחה מלחמה ושירות מילואים, אך אינה קוראת לדרך מסוימת לסיום הסכסוך.",
