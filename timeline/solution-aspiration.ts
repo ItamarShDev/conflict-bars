@@ -218,6 +218,54 @@ export const solutionAspirationAnnotations: Record<
 			he: "השיר מתאר פיגועים ואבל ושואל איך חיים לצידם, בלי להציע דרך לסיים את הסכסוך.",
 		},
 	},
+	"ryskinder (רייסקינדר)::גולשים בפלסטין (golshim bepalestine / surfing palastine)":
+		{
+			category: "no_clear_resolution",
+			confidence: "high",
+			evidenceBasis: "full_lyrics",
+			evidence: "מלחמות זה די חרא עדיף לתפוס גלים",
+			sourceUrl: "https://ryskinder.bandcamp.com/track/surfing-palestine#lyrics",
+			rationale: {
+				en: "The satire rejects war and reserve duty but does not call for a specific way to end the conflict.",
+				he: "הסאטירה דוחה מלחמה ושירות מילואים, אך אינה קוראת לדרך מסוימת לסיום הסכסוך.",
+			},
+		},
+	"tau tau (טאו טאו)::שבע עשר שש שלושים (seven ten six thirty)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "ומסיבת הטבע הפכה למסיבת הטבח",
+		sourceUrl:
+			"https://www.lirikcinta.com/t/tau-tau-%D7%98%D7%90%D7%95-%D7%98%D7%90%D7%95/%D7%A9%D7%91%D7%A2-%D7%A2%D7%A9%D7%A8-%D7%A9%D7%A9-%D7%A9%D7%9C%D7%95%D7%A9%D7%99%D7%9D-seven-ten-six-thirty-tau-tau-%D7%98%D7%90%D7%95-%D7%98%D7%90%D7%95/",
+		rationale: {
+			en: "The recording mourns victims of the October 7 attacks without proposing a resolution.",
+			he: "השיר מבטא אבל על קורבנות מתקפות 7 באוקטובר בלי להציע דרך לסיום הסכסוך.",
+		},
+	},
+	"talisman (טליסמאן)::מעזה ועד לבנון (me’aza ve’ad levanon / from gaza to lebanon)":
+		{
+			category: "no_clear_resolution",
+			confidence: "high",
+			evidenceBasis: "full_lyrics",
+			evidence: "וכמה דמעות יש מעזה ועד לבנון",
+			sourceUrl:
+				"https://yosmusic.com/%D7%98%D7%9C%D7%99%D7%A1%D7%9E%D7%90%D7%9F-%D7%9E%D7%A2%D7%96%D7%94-%D7%95%D7%A2%D7%93-%D7%9C%D7%91%D7%A0%D7%95%D7%9F/",
+			rationale: {
+				en: "The song puts personal distress alongside wartime grief but does not suggest an outcome for the conflict.",
+				he: "השיר מציב מצוקה אישית לצד אבל בזמן מלחמה, בלי להציע פתרון לסכסוך.",
+			},
+		},
+	"social waste::αίμα (aima / blood)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "انا خوفك ورعبك تحت القصف",
+		sourceUrl: "https://socialwaste.org/songs/aima/",
+		rationale: {
+			en: "The verses call for exiles to return but do not specify a political settlement or say how the conflict should end.",
+			he: "הבתים קוראים לשיבת הגולים, אך אינם מפרטים הסדר מדיני או דרך לסיים את הסכסוך.",
+		},
+	},
 	"kla 6 (כלא 6)::זמנים (zmanim / times)": {
 		category: "peaceful_resolution",
 		confidence: "high",
