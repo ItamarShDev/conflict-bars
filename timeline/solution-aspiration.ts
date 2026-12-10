@@ -40,17 +40,6 @@ export const solutionAspirationAnnotations: Record<
 			he: "הניגוד בין עזה לאולפן והאזכור של הגדר מדגישים פער בתנאים, בלי להציע פתרון.",
 		},
 	},
-	"ari lesser::hamas": {
-		category: "no_clear_resolution",
-		confidence: "high",
-		evidenceBasis: "full_lyrics",
-		evidence: "Palestinians are not the same as Hamas",
-		sourceUrl: "https://arithemc.bandcamp.com/track/hamas",
-		rationale: {
-			en: "The track argues against support for Hamas without proposing a settlement.",
-			he: "השיר קורא שלא לתמוך בחמאס, בלי להציע הסדר.",
-		},
-	},
 	"netanel kahaniel (נתנאל קהניאל)::פרזות (parazot / unwalled)": {
 		category: "no_clear_resolution",
 		confidence: "high",

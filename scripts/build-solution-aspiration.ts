@@ -33,15 +33,6 @@ const REVIEWED_ANNOTATIONS: Partial<
 		rationaleHe:
 			"הניגוד בין עזה לאולפן והאזכור של הגדר מדגישים פער בתנאים, בלי להציע פתרון.",
 	},
-	"ari lesser::hamas": {
-		category: "no_clear_resolution",
-		confidence: "high",
-		basis: "full_lyrics",
-		evidence: "Palestinians are not the same as Hamas",
-		rationaleEn:
-			"The track argues against support for Hamas without proposing a settlement.",
-		rationaleHe: "השיר קורא שלא לתמוך בחמאס, בלי להציע הסדר.",
-	},
 	"netanel kahaniel (נתנאל קהניאל)::פרזות (parazot / unwalled)": {
 		category: "no_clear_resolution",
 		confidence: "high",
