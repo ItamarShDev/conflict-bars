@@ -1,8 +1,9 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { createModalPortal } from "@/components/ModalPortal";
 import { SubmitSongForm } from "@/components/SubmitSongForm";
+import { ArchiveIcon } from "@/components/timeline/ArchiveIcon";
 import type { SubmitSongFormTranslations } from "@/components/timeline/translations";
 
 export function SubmitSongModal({
@@ -20,21 +21,17 @@ export function SubmitSongModal({
 }) {
 	const [isOpen, setIsOpen] = useState(false);
 
+	const dialogRef = useRef<HTMLDialogElement>(null);
+
 	useEffect(() => {
-		if (!isOpen) {
-			return;
-		}
-
-		const handleKeyDown = (event: KeyboardEvent) => {
-			if (event.key === "Escape") {
-				setIsOpen(false);
-			}
-		};
-
-		window.addEventListener("keydown", handleKeyDown);
-
+		const dialog = dialogRef.current;
+		if (!isOpen || !dialog) return;
+		const previousOverflow = document.body.style.overflow;
+		dialog.showModal();
+		document.body.style.overflow = "hidden";
 		return () => {
-			window.removeEventListener("keydown", handleKeyDown);
+			dialog.close();
+			document.body.style.overflow = previousOverflow;
 		};
 	}, [isOpen]);
 
@@ -43,38 +40,40 @@ export function SubmitSongModal({
 			<button
 				type="button"
 				onClick={() => setIsOpen(true)}
-				className="boombox-submit-trigger pass-it-on-dock-submit fab fixed bottom-4 end-4 z-40 min-h-11 px-4 py-2 text-sm font-black transition hover:scale-105 focus:outline-none focus-visible:ring-2 focus-visible:ring-(--color-accent) sm:bottom-6 sm:end-6 sm:min-h-0 sm:px-6 sm:py-3 sm:text-base"
+				className="boombox-submit-trigger"
+				aria-label={label}
+				aria-haspopup="dialog"
 			>
-				{label}
+				<ArchiveIcon name="add" />
+				<span>{label}</span>
 			</button>
 
 			{isOpen &&
 				createModalPortal(
-					<div
+					<dialog
+						ref={dialogRef}
 						lang={lang}
 						dir={lang === "he" ? "rtl" : "ltr"}
-						className="fixed inset-0 z-50 flex items-center justify-center bg-black/70 px-3 sm:px-4"
+						aria-label={translations.title}
+						onClose={() => setIsOpen(false)}
+						onClick={(event) => {
+							if (event.target === event.currentTarget)
+								event.currentTarget.close();
+						}}
+						onKeyDown={(event) => {
+							if (event.key === "Escape") event.currentTarget.close();
+						}}
+						className="pass-it-on-dialog fixed inset-0 m-auto w-[calc(100%_-_2rem)] max-w-2xl max-h-[90dvh] overflow-y-auto text-(--color-card-foreground) backdrop:bg-black/70"
 					>
-						<button
-							type="button"
-							onClick={() => setIsOpen(false)}
-							onKeyDown={(event) => {
-								if (event.key === "Enter" || event.key === " ") {
-									setIsOpen(false);
-								}
-							}}
-							className="absolute inset-0 cursor-default"
-							aria-label={translations.modalCloseAria}
-						/>
-						<div className="glass-card pass-it-on-dialog relative z-10 w-full max-w-2xl max-h-[90vh] overflow-y-auto border-2 border-(--color-control-border) p-4 sm:p-6 no-scrollbar tape">
+						<div className="p-4 sm:p-6">
 							<div className="mb-3 sm:mb-4 flex items-center justify-between">
 								<h2 className="font-display text-base font-black sm:text-lg">
 									{translations.title}
 								</h2>
 								<button
 									type="button"
-									onClick={() => setIsOpen(false)}
-									className="p-2 text-(--color-muted-foreground) transition hover:bg-(--color-card-foreground)/10 hover:text-(--color-card-foreground) focus:outline-none focus-visible:ring-2 focus-visible:ring-(--color-accent)"
+									onClick={() => dialogRef.current?.close()}
+									className="min-h-11 min-w-11 text-(--color-muted-foreground) transition hover:bg-(--color-card-foreground)/10 hover:text-(--color-card-foreground) focus:outline-none focus-visible:ring-2 focus-visible:ring-(--color-accent)"
 									aria-label={translations.modalCloseAria}
 								>
 									&#x2715;
@@ -87,7 +86,7 @@ export function SubmitSongModal({
 								translations={translations}
 							/>
 						</div>
-					</div>,
+					</dialog>,
 				)}
 		</>
 	);

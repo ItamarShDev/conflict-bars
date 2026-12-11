@@ -87,9 +87,7 @@ export function Timeline({
 		},
 		[clearManualScrollLock],
 	);
-	const scrollToYear = useCallback((year: number) => {
-		const section = sectionRefs.current[year];
-		if (!section) return;
+	const scrollToEntry = (section: HTMLElement, behavior: ScrollBehavior) => {
 		const isMobileDock = window.matchMedia(
 			`(max-width: ${MOBILE_DOCK_BREAKPOINT}px)`,
 		).matches;
@@ -103,12 +101,8 @@ export function Timeline({
 			railHeight,
 			!isMobileDock,
 		);
-		const behavior = window.matchMedia("(prefers-reduced-motion: reduce)")
-			.matches
-			? "auto"
-			: "smooth";
 		window.scrollTo({ top, behavior });
-	}, []);
+	};
 	useEffect(() => () => clearManualScrollLock(), [clearManualScrollLock]);
 
 	useEffect(() => {
@@ -133,9 +127,14 @@ export function Timeline({
 	const selectYear = (year: number) => {
 		beginManualScrollLock(year);
 		setSelectedYear(year);
-		scrollToYear(year);
-		sectionRefs.current[year]
-			?.querySelector<HTMLElement>(".pass-it-on-year-spool")
+		const section = sectionRefs.current[year];
+		if (!section) return;
+		const reducedMotion = window.matchMedia(
+			"(prefers-reduced-motion: reduce)",
+		).matches;
+		scrollToEntry(section, reducedMotion ? "instant" : "smooth");
+		section
+			.querySelector<HTMLElement>(".pass-it-on-year-spool")
 			?.focus({ preventScroll: true });
 	};
 
@@ -217,27 +216,24 @@ export function Timeline({
 		return () => cardObserver.disconnect();
 	}, [yearGroups]);
 
-	const matchingSongCount = useMemo(
-		() =>
-			yearGroups.reduce(
-				(count, [, entries]) =>
-					count + entries.filter((entry) => entry.type === "song").length,
-				0,
-			),
-		[yearGroups],
-	);
-	const visibleEventCount = useMemo(
-		() =>
-			yearGroups.reduce(
-				(count, [, entries]) =>
-					count + entries.filter((entry) => entry.type === "conflict").length,
-				0,
-			),
-		[yearGroups],
-	);
-	const statusText = t.passItOn.status
-		.replace("{{songs}}", String(matchingSongCount))
-		.replace("{{events}}", String(visibleEventCount));
+	const openRandomTrack = () => {
+		const cards =
+			yearsContainerRef.current?.querySelectorAll<HTMLDetailsElement>(
+				".pass-it-on-song-disclosure",
+			);
+		if (!cards?.length) return;
+		const card = cards[Math.floor(Math.random() * cards.length)];
+		const year = Number(
+			card.closest<HTMLElement>(".pass-it-on-year")?.dataset.year,
+		);
+		if (!Number.isInteger(year)) return;
+		beginManualScrollLock(year);
+		setSelectedYear(year);
+		card.open = true;
+		card.dataset.inView = "true";
+		card.querySelector("summary")?.focus({ preventScroll: true });
+		scrollToEntry(card, "instant");
+	};
 
 	return (
 		<div
@@ -262,11 +258,19 @@ export function Timeline({
 					href: lang === "he" ? "/en" : "/",
 					label: t.languageToggle,
 				}}
-			/>
+			>
+				<SubmitSongModal
+					label={t.submitSongButton}
+					translations={t.submitSongForm}
+					lang={lang}
+					artistNames={artistNames}
+					languageNames={languageNames}
+				/>
+			</TimelineHeader>
 
 			<main>
 				<PassItOnHero
-					lang={lang}
+					onRandom={openRandomTrack}
 					stats={catalogStats}
 					eventCount={events.length}
 					copy={t.passItOn}
@@ -287,17 +291,6 @@ export function Timeline({
 						copy={t.passItOn}
 					/>
 
-					<SubmitSongModal
-						label={t.submitSongButton}
-						translations={t.submitSongForm}
-						lang={lang}
-						artistNames={artistNames}
-						languageNames={languageNames}
-					/>
-
-					<p className="pass-it-on-count" role="status" aria-live="polite">
-						{statusText}
-					</p>
 					<div className="pass-it-on-spectrum-axis" dir="ltr">
 						<span className="pass-it-on-spectrum-pill pass-it-on-spectrum-left">
 							{t.passItOn.spectrumLeft}
