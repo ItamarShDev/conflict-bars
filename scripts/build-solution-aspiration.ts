@@ -23,6 +23,74 @@ const REQUEST_DELAY_MS = 150;
 const REVIEWED_ANNOTATIONS: Partial<
 	Record<string, Omit<Classification, "id" | "key"> & { basis: EvidenceBasis }>
 > = {
+	"ohav givati (אוהב גבעתי)::השמיים (hashamayim / the skies)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "תמיד אפשר לשקוע בעבר",
+		rationaleEn:
+			"The closing line returns to traumatic memory rather than proposing an end to the conflict.",
+		rationaleHe:
+			"שורת הסיום חוזרת לזיכרון הטראומטי ואינה מציעה דרך לסיים את הסכסוך.",
+	},
+	"ohav givati (אוהב גבעתי)::צללים (tzlalim / shadows)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "אתה רודף אחרי צללים",
+		rationaleEn:
+			"The duet depicts combat trauma at home without proposing a political settlement.",
+		rationaleHe: "הדואט מתאר את הטראומה מהקרב בתוך הבית ואינו מציע הסדר מדיני.",
+	},
+	"ohav givati (אוהב גבעתי)::הבא בתור (haba bator / next in line)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "רק אני עוד סוחב את הקיטבג",
+		rationaleEn:
+			"The narrator seeks recognition for combat trauma, not a proposed end to the conflict.",
+		rationaleHe: "הדובר מבקש הכרה בטראומה מהקרב, ולא מציע דרך לסיים את הסכסוך.",
+	},
+	"ohav givati (אוהב גבעתי)::דם על המים (dam al hamayim / blood on the water)":
+		{
+			category: "no_clear_resolution",
+			confidence: "high",
+			basis: "full_lyrics",
+			evidence: "הדי מלחמה נבלעים בהרים",
+			rationaleEn:
+				"The war imagery describes the veteran’s inner life rather than advocating a political outcome.",
+			rationaleHe:
+				"דימויי המלחמה מתארים את עולמו הפנימי של הלוחם ואינם מציעים תוצאה מדינית.",
+		},
+	"belly (ahmad balshe)::crucifix": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "This one for my Palestinian brothers with the crucifix",
+		rationaleEn:
+			"The track emphasizes Palestinian Muslim–Christian solidarity under fire; it does not name a resolution.",
+		rationaleHe:
+			"השיר מדגיש סולידריות בין מוסלמים לנוצרים פלסטינים תחת אש, ואינו מציע פתרון לסכסוך.",
+	},
+	"moshe korsia (משה כורסיה)::עזה בובי (aza bubi / gaza, bye)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "עזה בובי אחרי יותר מידי זמן אנחנו נפרדים",
+		rationaleEn:
+			"The song calls for unity within Israel, not a way to resolve the conflict.",
+		rationaleHe: "השיר קורא לאחדות בתוך ישראל, ולא מציע דרך ליישב את הסכסוך.",
+	},
+	"yair shalom (יאיר שלום)::פאזל של אוקטובר (pazel shel october / october puzzle)":
+		{
+			category: "no_clear_resolution",
+			confidence: "high",
+			basis: "full_lyrics",
+			evidence: "מלחמות באות כמו עונות",
+			rationaleEn:
+				"The narrator recounts the attack and survival without arguing for a specific outcome.",
+			rationaleHe: "הדובר מתאר את המתקפה ואת ההישרדות בלי להציע פתרון מדיני.",
+		},
 	"gido (גידו)::ההמרה (hahamara / the conversion)": {
 		category: "no_clear_resolution",
 		confidence: "high",
