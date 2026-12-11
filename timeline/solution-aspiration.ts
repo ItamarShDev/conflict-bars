@@ -29,55 +29,6 @@ export const solutionAspirationAnnotations: Record<
 	string,
 	SolutionAspirationAnnotation
 > = {
-	"ohav givati (אוהב גבעתי)::השמיים (hashamayim / the skies)": {
-		category: "no_clear_resolution",
-		confidence: "high",
-		evidenceBasis: "full_lyrics",
-		evidence: "תמיד אפשר לשקוע בעבר",
-		sourceUrl:
-			"https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=15552&wrkid=57700",
-		rationale: {
-			en: "The closing line returns to traumatic memory rather than proposing an end to the conflict.",
-			he: "שורת הסיום חוזרת לזיכרון הטראומטי ואינה מציעה דרך לסיים את הסכסוך.",
-		},
-	},
-	"ohav givati (אוהב גבעתי)::צללים (tzlalim / shadows)": {
-		category: "no_clear_resolution",
-		confidence: "high",
-		evidenceBasis: "full_lyrics",
-		evidence: "אתה רודף אחרי צללים",
-		sourceUrl:
-			"https://shironet.mako.co.il/artist?lang=1&prfid=15552&type=lyrics&wrkid=57699",
-		rationale: {
-			en: "The duet depicts combat trauma at home without proposing a political settlement.",
-			he: "הדואט מתאר את הטראומה מהקרב בתוך הבית ואינו מציע הסדר מדיני.",
-		},
-	},
-	"ohav givati (אוהב גבעתי)::הבא בתור (haba bator / next in line)": {
-		category: "no_clear_resolution",
-		confidence: "high",
-		evidenceBasis: "full_lyrics",
-		evidence: "רק אני עוד סוחב את הקיטבג",
-		sourceUrl:
-			"https://shironet.mako.co.il/artist?lang=1&prfid=15552&type=lyrics&wrkid=58113",
-		rationale: {
-			en: "The narrator seeks recognition for combat trauma, not a proposed end to the conflict.",
-			he: "הדובר מבקש הכרה בטראומה מהקרב, ולא מציע דרך לסיים את הסכסוך.",
-		},
-	},
-	"ohav givati (אוהב גבעתי)::דם על המים (dam al hamayim / blood on the water)":
-		{
-			category: "no_clear_resolution",
-			confidence: "high",
-			evidenceBasis: "full_lyrics",
-			evidence: "הדי מלחמה נבלעים בהרים",
-			sourceUrl:
-				"https://shironet.mako.co.il/artist?type=lyrics&lang=1&prfid=25493&wrkid=60316",
-			rationale: {
-				en: "The war imagery describes the veteran’s inner life rather than advocating a political outcome.",
-				he: "דימויי המלחמה מתארים את עולמו הפנימי של הלוחם ואינם מציעים תוצאה מדינית.",
-			},
-		},
 	"belly (ahmad balshe)::crucifix": {
 		category: "no_clear_resolution",
 		confidence: "high",
@@ -87,18 +38,6 @@ export const solutionAspirationAnnotations: Record<
 		rationale: {
 			en: "The track emphasizes Palestinian Muslim–Christian solidarity under fire; it does not name a resolution.",
 			he: "השיר מדגיש סולידריות בין מוסלמים לנוצרים פלסטינים תחת אש, ואינו מציע פתרון לסכסוך.",
-		},
-	},
-	"moshe korsia (משה כורסיה)::עזה בובי (aza bubi / gaza, bye)": {
-		category: "no_clear_resolution",
-		confidence: "high",
-		evidenceBasis: "full_lyrics",
-		evidence: "עזה בובי אחרי יותר מידי זמן אנחנו נפרדים",
-		sourceUrl:
-			"https://shironet.mako.co.il/artist?lang=1&prfid=19852&type=lyrics&wrkid=59912",
-		rationale: {
-			en: "The song calls for unity within Israel, not a way to resolve the conflict.",
-			he: "השיר קורא לאחדות בתוך ישראל, ולא מציע דרך ליישב את הסכסוך.",
 		},
 	},
 	"yair shalom (יאיר שלום)::פאזל של אוקטובר (pazel shel october / october puzzle)":

@@ -974,12 +974,6 @@ export const artistPoliticalAffiliation: Record<
 		notes:
 			"Israeli rapper and spoken-word artist; no artist-level political affiliation assigned.",
 	},
-	"Moshe Korsia (משה כורסיה)": {
-		era: "2020s–present",
-		affiliation: "Unknown",
-		notes:
-			"Israeli vocalist who recorded rap about returning from wartime reserve duty.",
-	},
 	"Yair Shalom (יאיר שלום)": {
 		era: "2020s–present",
 		affiliation: "Unknown",
