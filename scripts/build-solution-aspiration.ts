@@ -43,6 +43,105 @@ const REVIEWED_ANNOTATIONS: Partial<
 				"The narrator recounts the attack and survival without arguing for a specific outcome.",
 			rationaleHe: "הדובר מתאר את המתקפה ואת ההישרדות בלי להציע פתרון מדיני.",
 		},
+	"ortega (أورتيغا)::2ahwe sade (قهوة سادة / plain coffee)": {
+		category: "exclusive_or_opposed",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "لاني للقدس راح اعود",
+		rationaleEn:
+			"The call to return to Jerusalem includes an appeal to take up arms, not a negotiated proposal.",
+		rationaleHe: "הקריאה לשוב לירושלים כוללת פנייה לאחוז בנשק, ולא הצעה להסדר.",
+	},
+	"ortega (أورتيغا)::wein 3a ramallah (وين ع رام الله / which way to ramallah?)":
+		{
+			category: "no_clear_resolution",
+			confidence: "high",
+			basis: "full_lyrics",
+			evidence: "مستوطنات في كل مكان بس إيماني بالله",
+			rationaleEn:
+				"Protests settlement building and asserts Palestinian attachment to Ramallah without laying out a political settlement.",
+			rationaleHe:
+				"מוחה על בניית התנחלויות ומדגיש את הזיקה הפלסטינית לרמאללה, בלי להציע הסדר מדיני.",
+		},
+	"ortega (أورتيغا)::inte melke (إنتِ ملكي / you are mine)": {
+		category: "exclusive_or_opposed",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "انتي حياتي انتي انتي فلسطين",
+		rationaleEn:
+			"The speaker acknowledges several religions’ links to Palestine but claims it as always his and always Islamic.",
+		rationaleHe:
+			"הדובר מכיר בזיקה של כמה דתות לפלסטין, אך מתאר אותה כשייכת לו ומוסלמית תמיד.",
+	},
+	"ortega (أورتيغا)::le2anhom palestinians (لأنهم فلسطينيين / because they’re palestinian)":
+		{
+			category: "no_clear_resolution",
+			confidence: "high",
+			basis: "full_lyrics",
+			evidence: "نفسي اعيش بحرية انا مسالمة ماني جندية",
+			rationaleEn:
+				"The children ask for freedom and safety but do not set out a political arrangement.",
+			rationaleHe: "הילדים מבקשים חופש וביטחון, אך אינם מציעים הסדר מדיני.",
+		},
+	"ortega (أورتيغا)::israel (إسرائيل)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "انت مواطن انا لاجئ",
+		rationaleEn:
+			"Contrasts citizenship and refugee status and disputes control of Jerusalem without specifying a political arrangement.",
+		rationaleHe:
+			"מעמיד אזרחות מול מעמד פליט ומתנגד לשליטה בירושלים, בלי להציג הסדר מדיני.",
+	},
+	"ortega (أورتيغا)::el e7telal heek 3awadne (الاحتلال هيك عودني / the occupation made me this way)":
+		{
+			category: "no_clear_resolution",
+			confidence: "high",
+			basis: "full_lyrics",
+			evidence: "بفصلونا عن بعض و هذا يلي حاليا حاصل",
+			rationaleEn:
+				"Condemns the barrier and restrictions without specifying a negotiated outcome.",
+			rationaleHe: "מגנה את הגדר ואת ההגבלות, בלי להציע הסדר במשא ומתן.",
+		},
+	"ortega (أورتيغا)::virus-anta": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "انجاز بريطاني رعاية امريكيه",
+		rationaleEn:
+			"The verse attacks the origins of Israel but puts forward no future arrangement.",
+		rationaleHe: "הבית תוקף את מקורות הקמתה של ישראל אך אינו מציג הסדר עתידי.",
+	},
+	"ortega (أورتيغا)::beite el tane (بيتي التاني / my second home)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "فلسطين بيتي و سوريا بيتي الثاني رغم الاحتلال",
+		rationaleEn:
+			"Expresses shared hopes of return, without laying out borders or how return would be achieved.",
+		rationaleHe:
+			"מבטא תקווה משותפת לשיבה, בלי לפרט גבולות או דרך למימוש השיבה.",
+	},
+	"ortega (أورتيغا)::haweyte (هويتي / my identity)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "مسلم مسيحي ايد وحدة فلسطين",
+		rationaleEn:
+			"Calls for solidarity among Palestinians of different faiths without setting out a settlement with Israel.",
+		rationaleHe:
+			"קורא לסולידריות בין פלסטינים בני דתות שונות, בלי לפרט הסדר עם ישראל.",
+	},
+	"eddy mack::the sound of war": {
+		category: "exclusive_or_opposed",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "I've got brothers at the checkpoint",
+		rationaleEn:
+			"The bid to take Palestine back is coupled with an explicit readiness for war rather than a negotiated outcome.",
+		rationaleHe:
+			"הקריאה להשיב את פלסטין מלווה בנכונות מפורשת למלחמה, ולא בהצעה להסדר במשא ומתן.",
+	},
 	"gido (גידו)::ההמרה (hahamara / the conversion)": {
 		category: "no_clear_resolution",
 		confidence: "high",

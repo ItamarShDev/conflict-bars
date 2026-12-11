@@ -1004,4 +1004,16 @@ export const artistPoliticalAffiliation: Record<
 		notes:
 			"Israeli recording artist whose hip-hop single recounts October 7, 2023.",
 	},
+	"OrTeGa (أورتيغا)": {
+		era: "2000s–present",
+		affiliation: "Unknown",
+		notes:
+			"Palestinian hip-hop artist based in the UAE; no artist-level political affiliation assigned.",
+	},
+	"Eddy Mack": {
+		era: "2020s–present",
+		affiliation: "Unknown",
+		notes:
+			"Jordanian-American rapper and producer; this entry features Palestinian rapper Abu Batata.",
+	},
 } as const;
