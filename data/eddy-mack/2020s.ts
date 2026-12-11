@@ -26,9 +26,9 @@ export const eddyMack2020s = [
 					he: "דיווח OCHA על לחימה ועקירה ביום יציאת הסינגל",
 				},
 				{
-					url: "https://arabcon.org/speakers/",
-					en: "Abu Batata’s Palestinian hip-hop background",
-					he: "הרקע של אבו בטאטא בהיפ־הופ פלסטיני",
+					url: "https://www.kuffiyehcoffee.co/",
+					en: "Abu Batata’s Palestinian-American background and 2024 Art of War benefit appearance",
+					he: "הרקע הפלסטיני־אמריקאי של אבו בטאטא והופעתו באירוע ההתרמה Art of War ב־2024",
 				},
 			],
 		},
