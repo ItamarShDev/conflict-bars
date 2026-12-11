@@ -53,6 +53,123 @@ export const solutionAspirationAnnotations: Record<
 				he: "הדובר מתאר את המתקפה ואת ההישרדות בלי להציע פתרון מדיני.",
 			},
 		},
+	"ortega (أورتيغا)::2ahwe sade (قهوة سادة / plain coffee)": {
+		category: "exclusive_or_opposed",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "لاني للقدس راح اعود",
+		sourceUrl:
+			"https://alhassanortega.bandcamp.com/track/2ahwe-sade-ft-rim-banna",
+		rationale: {
+			en: "The call to return to Jerusalem includes an appeal to take up arms, not a negotiated proposal.",
+			he: "הקריאה לשוב לירושלים כוללת פנייה לאחוז בנשק, ולא הצעה להסדר.",
+		},
+	},
+	"ortega (أورتيغا)::wein 3a ramallah (وين ع رام الله / which way to ramallah?)":
+		{
+			category: "no_clear_resolution",
+			confidence: "high",
+			evidenceBasis: "full_lyrics",
+			evidence: "مستوطنات في كل مكان بس إيماني بالله",
+			sourceUrl: "https://alhassanortega.bandcamp.com/track/wein-3a-ramallah",
+			rationale: {
+				en: "Protests settlement building and asserts Palestinian attachment to Ramallah without laying out a political settlement.",
+				he: "מוחה על בניית התנחלויות ומדגיש את הזיקה הפלסטינית לרמאללה, בלי להציע הסדר מדיני.",
+			},
+		},
+	"ortega (أورتيغا)::inte melke (إنتِ ملكي / you are mine)": {
+		category: "exclusive_or_opposed",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "انتي حياتي انتي انتي فلسطين",
+		sourceUrl: "https://alhassanortega.bandcamp.com/track/inte-melke",
+		rationale: {
+			en: "The speaker acknowledges several religions’ links to Palestine but claims it as always his and always Islamic.",
+			he: "הדובר מכיר בזיקה של כמה דתות לפלסטין, אך מתאר אותה כשייכת לו ומוסלמית תמיד.",
+		},
+	},
+	"ortega (أورتيغا)::le2anhom palestinians (لأنهم فلسطينيين / because they’re palestinian)":
+		{
+			category: "no_clear_resolution",
+			confidence: "high",
+			evidenceBasis: "full_lyrics",
+			evidence: "نفسي اعيش بحرية انا مسالمة ماني جندية",
+			sourceUrl:
+				"https://alhassanortega.bandcamp.com/track/le2anhom-palestinians",
+			rationale: {
+				en: "The children ask for freedom and safety but do not set out a political arrangement.",
+				he: "הילדים מבקשים חופש וביטחון, אך אינם מציעים הסדר מדיני.",
+			},
+		},
+	"ortega (أورتيغا)::israel (إسرائيل)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "انت مواطن انا لاجئ",
+		sourceUrl: "https://alhassanortega.bandcamp.com/track/israel",
+		rationale: {
+			en: "Contrasts citizenship and refugee status and disputes control of Jerusalem without specifying a political arrangement.",
+			he: "מעמיד אזרחות מול מעמד פליט ומתנגד לשליטה בירושלים, בלי להציג הסדר מדיני.",
+		},
+	},
+	"ortega (أورتيغا)::el e7telal heek 3awadne (الاحتلال هيك عودني / the occupation made me this way)":
+		{
+			category: "no_clear_resolution",
+			confidence: "high",
+			evidenceBasis: "full_lyrics",
+			evidence: "بفصلونا عن بعض و هذا يلي حاليا حاصل",
+			sourceUrl:
+				"https://alhassanortega.bandcamp.com/track/el-e7telal-heek-3awadne",
+			rationale: {
+				en: "Condemns the barrier and restrictions without specifying a negotiated outcome.",
+				he: "מגנה את הגדר ואת ההגבלות, בלי להציע הסדר במשא ומתן.",
+			},
+		},
+	"ortega (أورتيغا)::virus-anta": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "انجاز بريطاني رعاية امريكيه",
+		sourceUrl: "https://alhassanortega.bandcamp.com/track/virus-anta",
+		rationale: {
+			en: "The verse attacks the origins of Israel but puts forward no future arrangement.",
+			he: "הבית תוקף את מקורות הקמתה של ישראל אך אינו מציג הסדר עתידי.",
+		},
+	},
+	"ortega (أورتيغا)::beite el tane (بيتي التاني / my second home)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "فلسطين بيتي و سوريا بيتي الثاني رغم الاحتلال",
+		sourceUrl: "https://alhassanortega.bandcamp.com/track/beite-el-tane",
+		rationale: {
+			en: "Expresses shared hopes of return, without laying out borders or how return would be achieved.",
+			he: "מבטא תקווה משותפת לשיבה, בלי לפרט גבולות או דרך למימוש השיבה.",
+		},
+	},
+	"ortega (أورتيغا)::haweyte (هويتي / my identity)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "مسلم مسيحي ايد وحدة فلسطين",
+		sourceUrl: "https://alhassanortega.bandcamp.com/track/haweyte",
+		rationale: {
+			en: "Calls for solidarity among Palestinians of different faiths without setting out a settlement with Israel.",
+			he: "קורא לסולידריות בין פלסטינים בני דתות שונות, בלי לפרט הסדר עם ישראל.",
+		},
+	},
+	"eddy mack::the sound of war": {
+		category: "exclusive_or_opposed",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "I've got brothers at the checkpoint",
+		sourceUrl:
+			"https://lyrics.lol/artist/1399820-Eddy-Mack/lyrics/9722028-The-Sound-Of-War",
+		rationale: {
+			en: "The bid to take Palestine back is coupled with an explicit readiness for war rather than a negotiated outcome.",
+			he: "הקריאה להשיב את פלסטין מלווה בנכונות מפורשת למלחמה, ולא בהצעה להסדר במשא ומתן.",
+		},
+	},
 	"subliminal & the shadow::האור והצל (ha'or vehatzel / the light and the shadow)":
 		{
 			category: "no_clear_resolution",
