@@ -6,6 +6,12 @@ export const artistPoliticalAffiliation: Record<
 		notes: string;
 	}
 > = {
+	"Netanel Kahaniel (נתנאל קהניאל)": {
+		era: "2020s",
+		affiliation: "Unknown",
+		notes:
+			"Israeli rapper and producer; no artist-level political affiliation assigned.",
+	},
 	"Gido (גידו)": {
 		era: "2020s",
 		affiliation: "Unknown",
@@ -997,6 +1003,11 @@ export const artistPoliticalAffiliation: Record<
 		affiliation: "Unknown",
 		notes:
 			"Israeli rapper and spoken-word artist; no artist-level political affiliation assigned.",
+	},
+	"Bar Alfandari (בר אלפנדרי)": {
+		era: "2020s",
+		affiliation: "Unknown",
+		notes: "Israeli musician; no artist-level political affiliation assigned.",
 	},
 	"Yair Shalom (יאיר שלום)": {
 		era: "2020s–present",
