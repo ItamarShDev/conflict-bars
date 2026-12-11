@@ -23,6 +23,26 @@ const REQUEST_DELAY_MS = 150;
 const REVIEWED_ANNOTATIONS: Partial<
 	Record<string, Omit<Classification, "id" | "key"> & { basis: EvidenceBasis }>
 > = {
+	"belly (ahmad balshe)::crucifix": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "This one for my Palestinian brothers with the crucifix",
+		rationaleEn:
+			"The track emphasizes Palestinian Muslim–Christian solidarity under fire; it does not name a resolution.",
+		rationaleHe:
+			"השיר מדגיש סולידריות בין מוסלמים לנוצרים פלסטינים תחת אש, ואינו מציע פתרון לסכסוך.",
+	},
+	"yair shalom (יאיר שלום)::פאזל של אוקטובר (pazel shel october / october puzzle)":
+		{
+			category: "no_clear_resolution",
+			confidence: "high",
+			basis: "full_lyrics",
+			evidence: "מלחמות באות כמו עונות",
+			rationaleEn:
+				"The narrator recounts the attack and survival without arguing for a specific outcome.",
+			rationaleHe: "הדובר מתאר את המתקפה ואת ההישרדות בלי להציע פתרון מדיני.",
+		},
 	"ortega (أورتيغا)::2ahwe sade (قهوة سادة / plain coffee)": {
 		category: "exclusive_or_opposed",
 		confidence: "high",
@@ -315,6 +335,48 @@ const REVIEWED_ANNOTATIONS: Partial<
 			rationaleHe:
 				"המילים מעמידות את שגרת החיים הקודמת מול הטלטלה של משבר החטופים, בלי להציע פתרון מדיני.",
 		},
+	"ryskinder (רייסקינדר)::גולשים בפלסטין (golshim bepalestine / surfing palastine)":
+		{
+			category: "no_clear_resolution",
+			confidence: "high",
+			basis: "full_lyrics",
+			evidence: "מלחמות זה די חרא עדיף לתפוס גלים",
+			rationaleEn:
+				"The satire rejects war and reserve duty but does not call for a specific way to end the conflict.",
+			rationaleHe:
+				"הסאטירה דוחה מלחמה ושירות מילואים, אך אינה קוראת לדרך מסוימת לסיום הסכסוך.",
+		},
+	"tau tau (טאו טאו)::שבע עשר שש שלושים (seven ten six thirty)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "ומסיבת הטבע הפכה למסיבת הטבח",
+		rationaleEn:
+			"The recording mourns victims of the October 7 attacks without proposing a resolution.",
+		rationaleHe:
+			"השיר מבטא אבל על קורבנות מתקפות 7 באוקטובר בלי להציע דרך לסיום הסכסוך.",
+	},
+	"talisman (טליסמאן)::מעזה ועד לבנון (me’aza ve’ad levanon / from gaza to lebanon)":
+		{
+			category: "no_clear_resolution",
+			confidence: "high",
+			basis: "full_lyrics",
+			evidence: "וכמה דמעות יש מעזה ועד לבנון",
+			rationaleEn:
+				"The song puts personal distress alongside wartime grief but does not suggest an outcome for the conflict.",
+			rationaleHe:
+				"השיר מציב מצוקה אישית לצד אבל בזמן מלחמה, בלי להציע פתרון לסכסוך.",
+		},
+	"social waste::αίμα (aima / blood)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "انا خوفك ورعبك تحت القصف",
+		rationaleEn:
+			"The verses call for exiles to return but do not specify a political settlement or say how the conflict should end.",
+		rationaleHe:
+			"הבתים קוראים לשיבת הגולים, אך אינם מפרטים הסדר מדיני או דרך לסיים את הסכסוך.",
+	},
 	"avi mesika (אבי מסיקה)::יד ביד (yad beyad / hand in hand)": {
 		category: "no_clear_resolution",
 		confidence: "high",
