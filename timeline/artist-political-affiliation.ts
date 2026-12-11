@@ -242,6 +242,30 @@ export const artistPoliticalAffiliation: Record<
 		notes:
 			"Collaborators on a recording about Cohen’s experience of the Nova festival attack.",
 	},
+	"Ryskinder (רייסקינדר)": {
+		era: "2010s",
+		affiliation: "Unknown",
+		notes:
+			"Jerusalem underground musician blending hip-hop, psych rock, and electronics.",
+	},
+	"Tau Tau (טאו טאו)": {
+		era: "2020s",
+		affiliation: "Unknown",
+		notes:
+			"Hebrew-language rapper Itay Tor; no artist-level political affiliation assigned.",
+	},
+	"Talisman (טליסמאן)": {
+		era: "2020s",
+		affiliation: "Unknown",
+		notes:
+			"Israeli rapper and producer Tal Ben Nun; no artist-level political affiliation assigned.",
+	},
+	"Social Waste": {
+		era: "2020s",
+		affiliation: "Unknown",
+		notes:
+			"Greek rap group; this recording features Palestinian rapper DeeFlexTwice.",
+	},
 	"Palestinian Rapperz (P.R.)": {
 		era: "2000s–2010s",
 		affiliation: "Unknown",
@@ -984,5 +1008,11 @@ export const artistPoliticalAffiliation: Record<
 		era: "2020s",
 		affiliation: "Unknown",
 		notes: "Israeli musician; no artist-level political affiliation assigned.",
+	},
+	"Yair Shalom (יאיר שלום)": {
+		era: "2020s–present",
+		affiliation: "Unknown",
+		notes:
+			"Israeli recording artist whose hip-hop single recounts October 7, 2023.",
 	},
 } as const;

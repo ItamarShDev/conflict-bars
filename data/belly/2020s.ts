@@ -123,4 +123,33 @@ export const belly2020s = [
 			song_info: "https://en.wikipedia.org/wiki/96_Miles_from_Bethlehem",
 		},
 	},
+	{
+		name: "Crucifix",
+		artist: "Belly (Ahmad Balshe)",
+		language: "English",
+		published_date: "2024-05-30",
+		political_leaning: "unknown",
+		lyric_sample: {
+			original_language: "en",
+			hebrew: "את השיר הזה אני מקדיש לאחיי הפלסטינים שנושאים צלב",
+			english_translation:
+				"This one for my Palestinian brothers with the crucifix",
+		},
+		context: {
+			he: "בלי מקדיש את השיר לנוצרים פלסטינים ומציב את התפילה המוסלמית לצד טקס האוכריסטיה. באלבום שיצר בתגובה למלחמה בעזה, הבית מדגיש שאזרחים תחת אש חולקים את אותה סכנה, בלי קשר לדתם.",
+			en: "Belly dedicates the song to Palestinian Christians and pairs Muslim prayer with the Eucharist. On an album he made in response to the Gaza war, the verse says that civilians under fire share the same danger, regardless of faith.",
+			sources: [
+				{
+					url: "https://www.rollingstone.com/music/music-news/belly-96-miles-from-bethlehem-honors-palestinian-roots-1235030257/",
+					he: "על האלבום שנכתב בתגובה למלחמה בעזה",
+					en: "Coverage of the album’s response to the Gaza war",
+				},
+			],
+		},
+		links: {
+			lyrics: "https://www.lyricshub.org/lyrics/belly/crucifix-10430902/",
+			song_info:
+				"https://music.apple.com/us/album/crucifix/1747619394?i=1747619656",
+		},
+	},
 ];
