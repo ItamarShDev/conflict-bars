@@ -15,11 +15,6 @@ export const yairShalom2020s = [
 			en: "The line compares wars to recurring seasons in southern Israel. The song traces the morning of the Hamas-led October 7, 2023 attack from familiar sirens on Simchat Torah to casualties on the roads and the aftermath at the festival site.",
 			sources: [
 				{
-					url: "http://www.mizrahit.co/viewtopic.php?f=44&t=406501",
-					he: "פרטי הסינגל ותיאור האירועים במילים",
-					en: "Dated single listing and the song’s account of the attack",
-				},
-				{
 					url: "https://www.britannica.com/event/Israel-Hamas-War",
 					he: "רקע על מתקפת 7 באוקטובר",
 					en: "Background on the October 7 attack",
