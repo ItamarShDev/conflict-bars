@@ -974,4 +974,10 @@ export const artistPoliticalAffiliation: Record<
 		notes:
 			"Israeli rapper and spoken-word artist; no artist-level political affiliation assigned.",
 	},
+	"Yair Shalom (יאיר שלום)": {
+		era: "2020s–present",
+		affiliation: "Unknown",
+		notes:
+			"Israeli recording artist whose hip-hop single recounts October 7, 2023.",
+	},
 } as const;

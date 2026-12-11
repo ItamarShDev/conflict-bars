@@ -23,6 +23,26 @@ const REQUEST_DELAY_MS = 150;
 const REVIEWED_ANNOTATIONS: Partial<
 	Record<string, Omit<Classification, "id" | "key"> & { basis: EvidenceBasis }>
 > = {
+	"belly (ahmad balshe)::crucifix": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "This one for my Palestinian brothers with the crucifix",
+		rationaleEn:
+			"The track emphasizes Palestinian Muslim–Christian solidarity under fire; it does not name a resolution.",
+		rationaleHe:
+			"השיר מדגיש סולידריות בין מוסלמים לנוצרים פלסטינים תחת אש, ואינו מציע פתרון לסכסוך.",
+	},
+	"yair shalom (יאיר שלום)::פאזל של אוקטובר (pazel shel october / october puzzle)":
+		{
+			category: "no_clear_resolution",
+			confidence: "high",
+			basis: "full_lyrics",
+			evidence: "מלחמות באות כמו עונות",
+			rationaleEn:
+				"The narrator recounts the attack and survival without arguing for a specific outcome.",
+			rationaleHe: "הדובר מתאר את המתקפה ואת ההישרדות בלי להציע פתרון מדיני.",
+		},
 	"gido (גידו)::ההמרה (hahamara / the conversion)": {
 		category: "no_clear_resolution",
 		confidence: "high",

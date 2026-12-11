@@ -29,6 +29,30 @@ export const solutionAspirationAnnotations: Record<
 	string,
 	SolutionAspirationAnnotation
 > = {
+	"belly (ahmad balshe)::crucifix": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "This one for my Palestinian brothers with the crucifix",
+		sourceUrl: "https://www.lyricshub.org/lyrics/belly/crucifix-10430902/",
+		rationale: {
+			en: "The track emphasizes Palestinian Muslim–Christian solidarity under fire; it does not name a resolution.",
+			he: "השיר מדגיש סולידריות בין מוסלמים לנוצרים פלסטינים תחת אש, ואינו מציע פתרון לסכסוך.",
+		},
+	},
+	"yair shalom (יאיר שלום)::פאזל של אוקטובר (pazel shel october / october puzzle)":
+		{
+			category: "no_clear_resolution",
+			confidence: "high",
+			evidenceBasis: "full_lyrics",
+			evidence: "מלחמות באות כמו עונות",
+			sourceUrl:
+				"https://www.tab4u.com/lyrics/songs/75751_%D7%99%D7%90%D7%99%D7%A8_%D7%A9%D7%9C%D7%95%D7%9D_-_%D7%A4%D7%90%D7%96%D7%9C_%D7%A9%D7%9C_%D7%90%D7%95%D7%A7%D7%98%D7%95%D7%91%D7%A8.html",
+			rationale: {
+				en: "The narrator recounts the attack and survival without arguing for a specific outcome.",
+				he: "הדובר מתאר את המתקפה ואת ההישרדות בלי להציע פתרון מדיני.",
+			},
+		},
 	"gido (גידו)::ההמרה (hahamara / the conversion)": {
 		category: "no_clear_resolution",
 		confidence: "high",
