@@ -1027,4 +1027,10 @@ export const artistPoliticalAffiliation: Record<
 		notes:
 			"Jordanian-American rapper and producer; this entry features Palestinian rapper Abu Batata.",
 	},
+	"Tamir Bar (תמיר בר)": {
+		era: "2020s–present",
+		affiliation: "Unknown",
+		notes:
+			"Israeli rapper and comedian; no artist-level political affiliation assigned.",
+	},
 } as const;

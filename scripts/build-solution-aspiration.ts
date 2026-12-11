@@ -142,6 +142,26 @@ const REVIEWED_ANNOTATIONS: Partial<
 		rationaleHe:
 			"הקריאה להשיב את פלסטין מלווה בנכונות מפורשת למלחמה, ולא בהצעה להסדר במשא ומתן.",
 	},
+	"subliminal & the shadow::האור והצל (ha'or vehatzel / the light and the shadow)":
+		{
+			category: "no_clear_resolution",
+			confidence: "high",
+			basis: "full_lyrics",
+			evidence: "אוהב ת'מדינה אבל זה לא אומר שיש בה צדק",
+			rationaleEn:
+				"The verse mentions attacks and questions justice at home without proposing a way to end the conflict.",
+			rationaleHe:
+				"הבית מזכיר פיגועים ומטיל ספק בצדק במדינה, בלי להציע דרך לסיים את הסכסוך.",
+		},
+	"tamir bar (תמיר בר)::קולג׳ (college)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "כל המלחמות – אני אשם",
+		rationaleEn:
+			"The verse satirizes collective blame and does not propose an end to the war.",
+		rationaleHe: "הבית לועג להאשמה קולקטיבית ואינו מציע דרך לסיים את המלחמה.",
+	},
 	"gido (גידו)::ההמרה (hahamara / the conversion)": {
 		category: "no_clear_resolution",
 		confidence: "high",
