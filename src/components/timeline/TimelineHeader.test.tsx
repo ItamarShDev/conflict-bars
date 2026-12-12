@@ -12,7 +12,7 @@ const props = {
 	nav: { href: "/bubble", label: "תרשים" },
 };
 const headerStyles = readFileSync(
-	new URL("../../app/globals.css", import.meta.url),
+	new URL("../../app/archive-cover.css", import.meta.url),
 	"utf8",
 );
 
@@ -49,12 +49,12 @@ describe("TimelineHeader layouts", () => {
 		expect(html).toContain(">English</a>");
 	});
 
-	it("aligns the compact header controls to one accessible outer height", () => {
-		const sharedControlRule = headerStyles.match(
-			/\.pass-it-on \.pass-it-on-utility-button,\s*\.pass-it-on \.pass-it-on-theme-switch,\s*\.pass-it-on \.pass-it-on-theme-track\s*\{([^}]+)\}/,
-		)?.[1];
-
-		expect(sharedControlRule).toContain("height: 3rem;");
-		expect(sharedControlRule).toContain("min-height: 3rem;");
+	it("keeps the localized home link and accessible compact controls", () => {
+		const html = renderToStaticMarkup(<TimelineHeader {...props} compact />);
+		expect(html).toContain('href="/"');
+		expect(html).toContain(props.title);
+		expect(headerStyles).toMatch(
+			/\.pass-it-on \.pass-it-on-utility-button\s*\{[^}]*min-height: ?3rem;/,
+		);
 	});
 });

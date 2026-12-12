@@ -12,15 +12,15 @@ describe("getConflictHipHopIntro", () => {
 			wikipedia_url: "https://en.wikipedia.org/wiki/Second_Intifada",
 		};
 
-		const en = getConflictHipHopIntro(secondIntifada, 2000, "en");
-		const he = getConflictHipHopIntro(secondIntifada, 2000, "he");
+		const en = getConflictHipHopIntro(secondIntifada, "en");
+		const he = getConflictHipHopIntro(secondIntifada, "he");
 
 		expect(en).toContain("Second Intifada");
 		expect(en).toContain("DAM");
 		expect(he).toContain("האינתיפאדה");
 	});
 
-	it("matches October 7 / Swords of Iron by Hebrew or English title and year", () => {
+	it("matches October 7 / Swords of Iron by title", () => {
 		const swordsOfIron = {
 			title: "Swords of Iron",
 			title_he: "מלחמת חרבות ברזל",
@@ -30,12 +30,8 @@ describe("getConflictHipHopIntro", () => {
 			wikipedia_url: "https://en.wikipedia.org/wiki/Gaza_war",
 		};
 
-		expect(getConflictHipHopIntro(swordsOfIron, 2023, "en")).toContain(
-			"October 7",
-		);
-		expect(getConflictHipHopIntro(swordsOfIron, 2023, "he")).toContain(
-			"באוקטובר",
-		);
+		expect(getConflictHipHopIntro(swordsOfIron, "en")).toContain("October 7");
+		expect(getConflictHipHopIntro(swordsOfIron, "he")).toContain("באוקטובר");
 	});
 
 	it("returns null for unmatched minor or unrelated events", () => {
@@ -48,7 +44,25 @@ describe("getConflictHipHopIntro", () => {
 			wikipedia_url: "",
 		};
 
-		expect(getConflictHipHopIntro(unknownEvent, 1979, "en")).toBeNull();
-		expect(getConflictHipHopIntro(unknownEvent, 1979, "he")).toBeNull();
+		expect(getConflictHipHopIntro(unknownEvent, "en")).toBeNull();
+		expect(getConflictHipHopIntro(unknownEvent, "he")).toBeNull();
+	});
+
+	it("gives the October 2000 protests their own music context", () => {
+		const protests = {
+			title: "October 2000 Protests in Israel",
+			reason: "Protests",
+		};
+		expect(getConflictHipHopIntro(protests, "en")).toContain(
+			"Innocent Criminals",
+		);
+	});
+
+	it.each([
+		"2006 Gaza Escalation (Operation Summer Rains)",
+		"July 2023 Israeli Operation in Jenin",
+		"Israel–Hezbollah Fighting (2023–24)",
+	])("does not borrow music context from another event for %s", (title) => {
+		expect(getConflictHipHopIntro({ title, reason: "" }, "en")).toBeNull();
 	});
 });

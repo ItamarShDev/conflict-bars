@@ -50,6 +50,16 @@ const REVIEWED_ANNOTATIONS: Partial<
 			"The song mourns loss and division without outlining a political settlement.",
 		rationaleHe: "השיר מקונן על אובדן ופילוג בלי לפרט הסדר מדיני.",
 	},
+	"subliminal (סאבלימינל)::אם אתה איתי (מי יכול עלינו?!)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "לא מוכנים לחזור יותר – לשישה באוקטובר.",
+		rationaleEn:
+			"The chorus calls for Israeli solidarity after October 7 rather than a particular end to the conflict.",
+		rationaleHe:
+			"הפזמון קורא ללכידות בחברה הישראלית אחרי 7 באוקטובר, ולא לדרך מסוימת לסיום הסכסוך.",
+	},
 	"belly (ahmad balshe)::crucifix": {
 		category: "no_clear_resolution",
 		confidence: "high",

@@ -2,6 +2,8 @@ export type EventsTimeline = {
 	time: { start: string; end?: string };
 	conflict?: {
 		title: string;
+		backgroundImage?: string;
+		cardImagePosition?: string;
 		title_he?: string; // Hebrew translation
 		reason: string;
 		reason_he?: string; // Hebrew translation
@@ -10,6 +12,7 @@ export type EventsTimeline = {
 		effects?: string; // Effects and impact of the conflict
 		effects_he?: string; // Hebrew translation of effects
 		wikipedia_url?: string; // Wikipedia page URL
+		sources?: { url: string; en: string; he: string }[];
 	};
 };
 

@@ -1,6 +1,9 @@
+import { existsSync } from "node:fs";
+import { join } from "node:path";
 import { renderToStaticMarkup } from "react-dom/server";
 import { describe, expect, it, vi } from "vitest";
 import { filterYearGroups, getEntriesByYear } from "@/utils/timeline";
+import { israeliConflicts } from "../../../timeline/conflicts";
 import type { EventsTimeline, FileSong } from "../../../timeline/types";
 import { PassItOnYearSection } from "./PassItOnYearSection";
 import { translations } from "./translations";
@@ -32,12 +35,19 @@ const events: EventsTimeline[] = [
 			reason_he: "סיבה מתועדת.",
 			description: "A sourced description.",
 			effects: "A sourced effect.",
+			sources: [
+				{
+					url: "https://example.com/primary-source",
+					en: "Historical report",
+					he: "דו״ח היסטורי",
+				},
+			],
 		},
 	},
 	{
 		time: { start: "2008-07-04", end: "2009-03-10" },
 		conflict: {
-			title: "Second historical note",
+			title: "Operation Cast Lead",
 			reason: "Another sourced reason.",
 			wikipedia_url: "https://example.com/historical-source",
 		},
@@ -64,6 +74,30 @@ function renderYear(lang: "en" | "he", view: "all" | "music" | "history") {
 }
 
 describe("Pass It On year rendering", () => {
+	it("gives every event its own local illustration, including events in the same year", () => {
+		const images = new Set<string>();
+		for (const [year, entries] of getEntriesByYear([], israeliConflicts)) {
+			const html = renderToStaticMarkup(
+				<PassItOnYearSection
+					year={year}
+					entries={entries}
+					lang="en"
+					highlightTerm=""
+					translations={translations.en}
+					sectionRef={null}
+					isActive={false}
+					view="history"
+				/>,
+			);
+			for (const [, src] of html.matchAll(/data-event-image="([^"]+)"/g)) {
+				expect(html).toContain(`src="${src}"`);
+				expect(existsSync(join("public", src)), src).toBe(true);
+				images.add(src);
+			}
+		}
+		expect(images.size).toBe(israeliConflicts.length);
+	});
+
 	it.each(["en", "he"] as const)(
 		"renders all tracks and historical notes with localized structure in %s",
 		(lang) => {
@@ -85,14 +119,22 @@ describe("Pass It On year rendering", () => {
 				lang === "he" ? "הערה היסטורית ראשונה" : "First historical note",
 			);
 			expect(html).toContain(
-				lang === "he" ? "אירוע היסטורי" : "Second historical note",
+				lang === "he" ? "אירוע היסטורי" : "Operation Cast Lead",
 			);
-			expect(html).toContain("2008-05-06");
-			expect(html).toContain("2008-12-02");
-			expect(html).toContain("2008-07-04");
-			expect(html).toContain("2009-03-10");
+			expect(html).toContain(
+				lang === "he"
+					? '<time dateTime="2008-05-06">6 במאי 2008</time>'
+					: '<time dateTime="2008-05-06">6 May 2008</time>',
+			);
+			expect(html).toContain('dateTime="2008-12-02"');
+			expect(html).toContain('dateTime="2008-07-04"');
+			expect(html).toContain('dateTime="2009-03-10"');
+			expect(html).toContain('href="https://example.com/primary-source"');
+			expect(html).toContain(
+				lang === "he" ? "דו״ח היסטורי" : "Historical report",
+			);
 			if (lang === "he") {
-				expect(html).not.toContain("Second historical note");
+				expect(html).not.toContain("Operation Cast Lead");
 				expect(html).not.toContain("Another sourced reason.");
 				expect(html).toContain("https://example.com/historical-source");
 			}
@@ -203,7 +245,9 @@ describe("Pass It On year rendering", () => {
 		expect(html).toContain('data-leaning="left"');
 		expect(html).toContain('data-leaning="right"');
 		expect(html).toContain('class="pass-it-on-leaning-edge"');
-		expect(html).toContain('class="pass-it-on-event-hiphop-intro"');
+		expect(html.match(/class="pass-it-on-event-hiphop-intro"/g)).toHaveLength(
+			1,
+		);
 		expect(html).toContain(translations.en.passItOn.hipHopEffectLabel);
 	});
 });

@@ -1,6 +1,6 @@
 import { type ReactNode, useState } from "react";
-import { createModalPortal } from "@/components/ModalPortal";
-import { SubmitSongForm } from "@/components/SubmitSongForm";
+import { SongFormDialog } from "@/components/SubmitSongModal";
+import { ArchiveIcon } from "@/components/timeline/ArchiveIcon";
 import { FullLyricsDialog } from "@/components/timeline/FullLyricsDialog";
 import { translations } from "@/components/timeline/translations";
 import type { FileSong } from "../../../timeline/types";
@@ -29,6 +29,36 @@ const LEANING_BORDER: Record<"left" | "right" | "center" | "unknown", string> =
 		center: "leaning-center",
 		unknown: "leaning-unknown",
 	};
+
+function getLyricExcerpts(sample: FileSong["lyric_sample"], lang: "he" | "en") {
+	if (!sample) return [];
+
+	const labels = translations[lang].lyricExcerpt;
+	const original = sample.original_language;
+	const ar = { lang: "ar", text: sample.arabic, label: labels.original };
+	const he = { lang: "he", text: sample.hebrew, label: labels.hebrew };
+	const en = {
+		lang: "en",
+		text: sample.english_translation,
+		label: labels.english,
+	};
+
+	if (original) {
+		const first = { ar, he, en }[original];
+		return [
+			{ ...first, label: labels.original },
+			...[he, en].filter((line) => line.lang !== original),
+		].filter((line) => line.text?.trim());
+	}
+
+	// Older records show one localized sample, preceded by Arabic when available.
+	const preferred = lang === "he" ? [he, en] : [en, he];
+	const localized = preferred.find((line) => line.text?.trim());
+	if (ar.text?.trim()) {
+		return localized && localized.text !== ar.text ? [ar, localized] : [ar];
+	}
+	return localized ? [{ ...localized, label: labels.excerpt }] : [];
+}
 
 export function SongEntry({
 	song,
@@ -121,50 +151,7 @@ export function SongEntry({
 		</button>
 	);
 
-	const lyricHebrew = lyricSample?.hebrew?.trim()
-		? lyricSample.hebrew
-		: undefined;
-	const lyricEnglish = lyricSample?.english_translation?.trim()
-		? lyricSample.english_translation
-		: undefined;
-	const lyricArabic = lyricSample?.arabic?.trim()
-		? lyricSample.arabic
-		: undefined;
-	const lyricContent =
-		lang === "he"
-			? (lyricHebrew ?? lyricEnglish ?? lyricArabic)
-			: (lyricEnglish ?? lyricHebrew ?? lyricArabic);
-	const lyricDir =
-		lang === "he"
-			? lyricHebrew || !lyricEnglish
-				? "rtl"
-				: "ltr"
-			: lyricEnglish
-				? "ltr"
-				: "rtl";
-	const originalArabicLyric =
-		lyricArabic && lyricArabic !== lyricContent ? lyricArabic : undefined;
-	const originalLanguage = lyricSample?.original_language;
-	const labeledLyrics = originalLanguage
-		? [
-				{
-					lang: originalLanguage,
-					text:
-						originalLanguage === "he"
-							? lyricHebrew
-							: originalLanguage === "en"
-								? lyricEnglish
-								: lyricArabic,
-					label: t.lyricExcerpt.original,
-				},
-				...(originalLanguage !== "he"
-					? [{ lang: "he", text: lyricHebrew, label: t.lyricExcerpt.hebrew }]
-					: []),
-				...(originalLanguage !== "en"
-					? [{ lang: "en", text: lyricEnglish, label: t.lyricExcerpt.english }]
-					: []),
-			]
-		: undefined;
+	const excerpts = getLyricExcerpts(lyricSample, lang);
 
 	const contextHebrew = songContext?.he?.trim() ? songContext.he : undefined;
 	const contextEnglish = songContext?.en?.trim() ? songContext.en : undefined;
@@ -245,7 +232,7 @@ export function SongEntry({
 					</div>
 				)}
 
-				{!isCompact && (lyricContent || contextContent) && (
+				{!isCompact && (excerpts.length > 0 || contextContent) && (
 					<div className="pt-3 border-t border-(--color-border) space-y-2">
 						{contextContent && (
 							<p
@@ -274,43 +261,24 @@ export function SongEntry({
 								))}
 							</ul>
 						) : null}
-						{labeledLyrics?.map(
-							(excerpt) =>
-								excerpt.text && (
-									<div key={excerpt.lang}>
-										<p className="text-xs font-medium text-(--color-muted-foreground)">
+						{excerpts.length > 0 && (
+							<div className="pass-it-on-song-lyrics">
+								{excerpts.map((excerpt, index) => (
+									<figure key={excerpt.lang}>
+										<figcaption>
+											{index === 0 && <ArchiveIcon name="mic" />}
 											{excerpt.label}
-										</p>
-										<p
-											className="pass-it-on-song-quote text-sm leading-relaxed italic text-(--color-muted-foreground) text-start"
-											dir={
-												excerpt.lang === "he" || excerpt.lang === "ar"
-													? "rtl"
-													: "ltr"
-											}
+										</figcaption>
+										<blockquote
+											className="pass-it-on-song-quote"
+											dir={excerpt.lang === "en" ? "ltr" : "rtl"}
 											lang={excerpt.lang}
 										>
 											"{highlightText(excerpt.text)}"
-										</p>
-									</div>
-								),
-						)}
-						{!labeledLyrics && originalArabicLyric && (
-							<p
-								className="pass-it-on-song-quote text-sm leading-relaxed italic text-(--color-muted-foreground) text-start"
-								dir="rtl"
-								lang="ar"
-							>
-								"{highlightText(originalArabicLyric)}"
-							</p>
-						)}
-						{!labeledLyrics && lyricContent && (
-							<p
-								className="pass-it-on-song-quote text-sm leading-relaxed italic text-(--color-muted-foreground) text-start"
-								dir={lyricDir}
-							>
-								"{highlightText(lyricContent)}"
-							</p>
+										</blockquote>
+									</figure>
+								))}
+							</div>
 						)}
 					</div>
 				)}
@@ -385,61 +353,16 @@ export function SongEntry({
 				/>
 			)}
 
-			{hasSongIdentity &&
-				isEditModalOpen &&
-				createModalPortal(
-					<div
-						lang={lang}
-						dir={lang === "he" ? "rtl" : "ltr"}
-						className="fixed inset-0 z-50 flex items-center justify-center bg-black/70 px-4"
-					>
-						<button
-							type="button"
-							onClick={() => setIsEditModalOpen(false)}
-							onKeyDown={(event) => {
-								if (event.key === "Enter" || event.key === " ") {
-									setIsEditModalOpen(false);
-								}
-							}}
-							className="absolute inset-0 cursor-default"
-							aria-label={t.submitSongForm.modalCloseAria}
-						/>
-						<div
-							className="relative z-10 w-full max-w-2xl overflow-y-auto border-2 border-(--color-control-border) glass-card pass-it-on-dialog tape p-6 pb-8 max-h-[calc(100vh-1rem)]"
-							style={{
-								paddingBottom: "calc(env(safe-area-inset-bottom, 0px) + 2rem)",
-							}}
-						>
-							<div className="mb-4 flex items-center justify-between">
-								<h2 className="text-lg font-black">
-									{t.submitSongForm.editTitle}
-								</h2>
-								<button
-									type="button"
-									onClick={() => setIsEditModalOpen(false)}
-									className="p-2 text-(--color-muted-foreground) transition hover:bg-(--color-card-foreground)/10 hover:text-(--color-card-foreground) focus:outline-none focus-visible:ring-2 focus-visible:ring-(--color-accent)"
-									aria-label={t.submitSongForm.modalCloseAria}
-								>
-									&#x2715;
-								</button>
-							</div>
-							<SubmitSongForm
-								lang={lang}
-								artistNames={[songObj.artist]}
-								languageNames={songObj.language ? [songObj.language] : []}
-								editSong={{
-									name: songObj.name,
-									artist: songObj.artist,
-									published_date: songObj.published_date,
-									language: songObj.language,
-									lyric_sample: songObj.lyric_sample,
-									links: songObj.links,
-								}}
-								translations={translations[lang].submitSongForm}
-							/>
-						</div>
-					</div>,
-				)}
+			{hasSongIdentity && isEditModalOpen && (
+				<SongFormDialog
+					lang={lang}
+					artistNames={[songObj.artist]}
+					languageNames={songObj.language ? [songObj.language] : []}
+					editSong={songObj}
+					translations={t.submitSongForm}
+					onClose={() => setIsEditModalOpen(false)}
+				/>
+			)}
 		</>
 	);
 }

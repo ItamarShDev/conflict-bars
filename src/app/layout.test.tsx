@@ -4,6 +4,8 @@ import RootLayout, { metadata, viewport } from "./layout";
 
 vi.mock("./globals.css", () => ({}));
 vi.mock("next/font/google", () => ({
+	Barlow_Condensed: () => ({ variable: "barlow" }),
+	Heebo: () => ({ variable: "heebo" }),
 	Frank_Ruhl_Libre: () => ({ variable: "frank-ruhl" }),
 	Geist: () => ({ variable: "geist" }),
 	Geist_Mono: () => ({ variable: "geist-mono" }),

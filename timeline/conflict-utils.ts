@@ -1,18 +1,11 @@
 import type { EventsTimeline } from "./types";
 
-export interface ConflictEntry {
+type ConflictDetails = NonNullable<EventsTimeline["conflict"]>;
+
+export interface ConflictEntry extends ConflictDetails {
 	id: string;
 	startDate: Date;
 	endDate: Date | null;
-	title: string;
-	title_he?: string; // Hebrew translation
-	reason: string;
-	reason_he?: string; // Hebrew translation
-	description?: string; // Detailed description of the conflict
-	description_he?: string; // Hebrew translation of description
-	effects?: string; // Effects and impact of the conflict
-	effects_he?: string; // Hebrew translation of effects
-	wikipedia_url?: string; // Wikipedia page URL
 	year: number;
 	timestamp: string;
 	song: {
@@ -22,17 +15,7 @@ export interface ConflictEntry {
 		language: string;
 	};
 	leaning: "center";
-	conflict: {
-		title: string;
-		title_he?: string; // Hebrew translation
-		reason: string;
-		reason_he?: string; // Hebrew translation
-		description?: string; // Detailed description of the conflict
-		description_he?: string; // Hebrew translation of description
-		effects?: string; // Effects and impact of the conflict
-		effects_he?: string; // Hebrew translation of effects
-		wikipedia_url?: string; // Wikipedia page URL
-	};
+	conflict: ConflictDetails;
 }
 
 export function parseConflictsForTimeline(
@@ -55,18 +38,10 @@ export function parseConflictsForTimeline(
 
 		return [
 			{
+				...c.conflict,
 				id: `conflict-${index}`,
 				startDate,
 				endDate,
-				title: c.conflict.title,
-				title_he: c.conflict.title_he,
-				reason: c.conflict.reason,
-				reason_he: c.conflict.reason_he,
-				description: c.conflict.description,
-				description_he: c.conflict.description_he,
-				effects: c.conflict.effects,
-				effects_he: c.conflict.effects_he,
-				wikipedia_url: c.conflict.wikipedia_url,
 				year,
 				timestamp: c.time.end
 					? `${startDate.toLocaleDateString()} - ${endDate?.toLocaleDateString()}`
@@ -78,17 +53,7 @@ export function parseConflictsForTimeline(
 					language: "",
 				},
 				leaning: "center" as const,
-				conflict: {
-					title: c.conflict.title,
-					title_he: c.conflict.title_he,
-					reason: c.conflict.reason,
-					reason_he: c.conflict.reason_he,
-					description: c.conflict.description,
-					description_he: c.conflict.description_he,
-					effects: c.conflict.effects,
-					effects_he: c.conflict.effects_he,
-					wikipedia_url: c.conflict.wikipedia_url,
-				},
+				conflict: c.conflict,
 			},
 		];
 	});
