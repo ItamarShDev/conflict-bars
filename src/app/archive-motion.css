@@ -4,6 +4,7 @@
 		--spring: cubic-bezier(0.2, 1.55, 0.35, 1);
 	}
 	.pass-it-on-title span {
+		--stamp-width: 1.08;
 		animation: stamp 480ms 70ms both;
 	}
 	.pass-it-on-title span:last-child {
@@ -69,7 +70,7 @@
 }
 @keyframes stamp {
 	from {
-		transform: scale(1.55) rotate(-8deg);
+		transform: scale(var(--stamp-width, 1.55), 1.55) rotate(-8deg);
 		opacity: 0;
 	}
 	50% {

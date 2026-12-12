@@ -38,7 +38,7 @@ export function PassItOnHero({
 				</div>
 				<div className="archive-art">
 					<Image
-						src="/pass-it-on/mixtape.webp"
+						src="/pass-it-on/skyline.webp"
 						alt={copy.cassetteAlt}
 						width={1536}
 						height={1024}
