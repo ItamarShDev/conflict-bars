@@ -395,14 +395,6 @@
 			animation-timeline: --year;
 			animation-range: entry 0% cover 48%;
 		}
-		.pass-it-on-song-disclosure[data-leaning="left"] {
-			--slide: -2.5rem;
-			--slant: -2deg;
-		}
-		.pass-it-on-song-disclosure[data-leaning="right"] {
-			--slide: 2.5rem;
-			--slant: 2deg;
-		}
 		:is(.pass-it-on-song-disclosure, .pass-it-on-event-disclosure):not(
 				[open]
 			):not(:focus-within) {
