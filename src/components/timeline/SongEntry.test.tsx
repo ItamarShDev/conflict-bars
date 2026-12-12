@@ -51,6 +51,7 @@ describe("SongEntry lyrics vs context rendering", () => {
 			"A song describing daily life near Gaza during the war.",
 		);
 		expect(heHtml).not.toContain("italic");
+		expect(heHtml).not.toContain("<blockquote");
 		expect(heHtml).toContain('dir="rtl"');
 
 		const enHtml = renderToStaticMarkup(
@@ -64,6 +65,7 @@ describe("SongEntry lyrics vs context rendering", () => {
 		);
 		expect(enHtml).not.toContain("שיר המתאר את החיים בעוטף עזה בזמן המלחמה.");
 		expect(enHtml).not.toContain("italic");
+		expect(enHtml).not.toContain("<blockquote");
 		expect(enHtml).toContain('dir="ltr"');
 	});
 
@@ -83,6 +85,8 @@ describe("SongEntry lyrics vs context rendering", () => {
 		);
 		expect(heHtml).toContain('dir="rtl" lang="ar"');
 		expect(heHtml).toContain("&quot;بعد الحرب نعود نحن&quot;");
+		expect(heHtml).toContain("המילים במקור");
+		expect(heHtml).toContain("תרגום לעברית");
 		expect(heHtml).toContain("&quot;אחרי המלחמה אנחנו חוזרים.&quot;");
 		expect(heHtml).not.toContain("After the war, we return.");
 
@@ -91,6 +95,8 @@ describe("SongEntry lyrics vs context rendering", () => {
 		);
 		expect(enHtml).toContain('dir="rtl" lang="ar"');
 		expect(enHtml).toContain("&quot;بعد الحرب نعود نحن&quot;");
+		expect(enHtml).toContain("Original lyric");
+		expect(enHtml).toContain("English translation");
 		expect(enHtml).toContain("&quot;After the war, we return.&quot;");
 		expect(enHtml).not.toContain("אחרי המלחמה אנחנו חוזרים.");
 	});
@@ -148,6 +154,9 @@ describe("SongEntry lyrics vs context rendering", () => {
 			<SongEntry song={song} lang="he" leaning="unknown" />,
 		);
 		expect(heHtml).toContain("&quot;והעיקר לא לפחד כלל&quot;");
+		expect(heHtml).toMatch(
+			/הסינגל\.<\/p>.*<figcaption>.*קטע מהשיר<\/figcaption><blockquote/,
+		);
 		expect(heHtml).toContain("המשפט של רבי נחמן חוזר כפזמון הסינגל.");
 		expect(heHtml).not.toContain(
 			"&quot;המשפט של רבי נחמן חוזר כפזמון הסינגל.&quot;",

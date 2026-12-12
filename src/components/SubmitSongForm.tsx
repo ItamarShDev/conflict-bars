@@ -132,10 +132,7 @@ export function SubmitSongForm({
 		"min-w-0 border-2 border-(--color-control-border) px-3 py-2 text-sm sm:text-base bg-(--color-control-background) text-(--color-control-foreground) outline-none transition placeholder:text-(--color-control-muted) focus:border-(--color-accent) wobble-sm";
 
 	return (
-		<div className="glass-card border-2 border-(--color-control-border) p-4 text-start sm:p-6">
-			<h2 className="mb-3 font-display text-lg font-black text-(--color-card-foreground) sm:mb-4 sm:text-xl">
-				{isEditMode ? t.editTitle : t.title}
-			</h2>
+		<div className="text-start">
 			<form
 				onChange={handleFormChange}
 				onSubmit={handleSubmit}

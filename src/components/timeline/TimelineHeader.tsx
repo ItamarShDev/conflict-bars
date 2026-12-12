@@ -1,8 +1,9 @@
 "use client";
 
 import Link from "next/link";
+import { ArchiveIcon } from "./ArchiveIcon";
 import { HelpModal, type HelpModalStats } from "./HelpModal";
-import type { translations } from "./translations";
+import { translations } from "./translations";
 
 interface TimelineHeaderProps {
 	title: string;
@@ -15,6 +16,7 @@ interface TimelineHeaderProps {
 	railOffset?: boolean;
 	id?: string;
 	compact?: boolean;
+	children?: React.ReactNode;
 }
 
 export function TimelineHeader({
@@ -28,6 +30,7 @@ export function TimelineHeader({
 	railOffset = true,
 	id,
 	compact = false,
+	children,
 }: TimelineHeaderProps) {
 	return (
 		<header
@@ -40,7 +43,12 @@ export function TimelineHeader({
 						}`
 			}
 		>
-			{!compact && (
+			{compact ? (
+				<Link className="archive-brand" href={lang === "he" ? "/" : "/en"}>
+					<ArchiveIcon name="wave" />
+					{translations[lang].title}
+				</Link>
+			) : (
 				<div className="min-w-0">
 					<h1 className="font-display text-2xl font-black leading-none tracking-tight text-(--color-control-foreground) md:text-4xl">
 						{title}
@@ -67,7 +75,12 @@ export function TimelineHeader({
 								: "z-30 flex h-9 shrink-0 items-center justify-center rounded-full border-2 border-(--color-control-border) bg-(--color-control-background) px-3 text-sm font-black text-(--color-control-foreground) hover:bg-(--color-control-foreground)/10 hover:text-(--color-accent) md:h-10"
 						}
 					>
-						{nav.label}
+						{compact && (
+							<ArchiveIcon
+								name={nav.href.endsWith("/stats") ? "stats" : "timeline"}
+							/>
+						)}
+						<span>{nav.label}</span>
 					</Link>
 				)}
 				{languageToggle && (
@@ -79,6 +92,7 @@ export function TimelineHeader({
 								: "z-30 flex h-9 shrink-0 items-center justify-center rounded-full border-2 border-(--color-control-border) bg-(--color-control-background) px-3 text-sm font-black text-(--color-control-foreground) hover:bg-(--color-control-foreground)/10 hover:text-(--color-accent) md:h-10"
 						}
 					>
+						{compact && <ArchiveIcon name="globe" />}
 						{languageToggle.label}
 					</Link>
 				)}
@@ -94,6 +108,7 @@ export function TimelineHeader({
 						}
 					/>
 				)}
+				{children}
 			</div>
 		</header>
 	);

@@ -1,12 +1,25 @@
 import type { Metadata, Viewport } from "next";
 import {
+	Barlow_Condensed,
 	Frank_Ruhl_Libre,
 	Geist,
 	Geist_Mono,
+	Heebo,
 	Libre_Franklin,
 } from "next/font/google";
 import "./globals.css";
 import { Analytics } from "@vercel/analytics/next";
+
+const barlow = Barlow_Condensed({
+	variable: "--font-barlow",
+	weight: "900",
+	subsets: ["latin"],
+});
+
+const heebo = Heebo({
+	variable: "--font-heebo",
+	subsets: ["hebrew"],
+});
 
 const geistSans = Geist({
 	variable: "--font-geist-sans",
@@ -62,11 +75,12 @@ export default function RootLayout({
 			lang="he"
 			dir="rtl"
 			data-theme="boombox"
+			data-scroll-behavior="smooth"
 			className={frankRuhl.variable}
 			suppressHydrationWarning
 		>
 			<body
-				className={`${geistSans.variable} ${geistMono.variable} ${libreFranklin.variable} antialiased bg-(--color-background) text-(--color-foreground)`}
+				className={`${barlow.variable} ${heebo.variable} ${geistSans.variable} ${geistMono.variable} ${libreFranklin.variable} antialiased bg-(--color-background) text-(--color-foreground)`}
 			>
 				{children}
 				<Analytics />

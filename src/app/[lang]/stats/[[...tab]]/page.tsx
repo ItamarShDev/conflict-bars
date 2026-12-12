@@ -85,9 +85,8 @@ export default async function StatsPage({
 			/>
 
 			<header className="pass-it-on-chart-intro stats-intro">
-				<p className="stats-kicker">{t.nav.stats}</p>
+				<p className="archive-kicker mb-3">{t.nav.stats}</p>
 				<h1 className="pass-it-on-chart-title">{t.stats.title}</h1>
-				<p className="pass-it-on-chart-subtitle">{t.stats.subtitle}</p>
 				<p className="stats-description">{t.stats.description}</p>
 				<StatsTabs lang={lang} active={tab} />
 			</header>
