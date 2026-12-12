@@ -10,7 +10,6 @@ import {
 import { SolutionShiftChart } from "@/components/stats/SolutionShiftChart";
 import { StatsTabs } from "@/components/stats/StatsTabs";
 import { parseStatsTab, statsHref } from "@/components/stats/stats-routes";
-import { TimelineHeader } from "@/components/timeline/TimelineHeader";
 import { translations } from "@/components/timeline/translations";
 import { loadFileSongs } from "@/utils/file-songs";
 import { requireLocale } from "@/utils/locale";
@@ -60,58 +59,22 @@ export default async function StatsPage({
 	if (!tab) notFound();
 
 	const songs = loadFileSongs();
-	const t = translations[lang];
-	const stats = getCatalogStats(songs);
-	const languageTogglePath = statsHref(lang === "he" ? "en" : "he", tab);
+	const bands = getConflictBands(undefined, lang);
 
 	return (
-		<div
+		<StatsTabs
 			lang={lang}
-			dir={lang === "he" ? "rtl" : "ltr"}
-			className="relative min-h-screen pass-it-on pass-it-on-chart-page"
-		>
-			<TimelineHeader
-				title={t.stats.title}
-				subtitle={t.stats.subtitle}
-				helpModal={t.helpModal}
-				stats={stats}
-				lang={lang}
-				compact
-				nav={{ href: lang === "he" ? "/" : `/${lang}`, label: t.nav.timeline }}
-				languageToggle={{
-					href: languageTogglePath,
-					label: t.languageToggle,
-				}}
-			/>
-
-			<header className="pass-it-on-chart-intro stats-intro">
-				<p className="archive-kicker mb-3">{t.nav.stats}</p>
-				<h1 className="pass-it-on-chart-title">{t.stats.title}</h1>
-				<p className="stats-description">{t.stats.description}</p>
-				<StatsTabs lang={lang} active={tab} />
-			</header>
-
-			<main className="pass-it-on-chart-main">
-				<div className="pass-it-on-chart-content">
-					{tab === "resolution" && (
-						<SolutionShiftChart
-							songs={songs}
-							lang={lang}
-							bands={getConflictBands(undefined, lang)}
-						/>
-					)}
-					{tab === "leaning" && (
-						<BubbleChart
-							songs={songs}
-							lang={lang}
-							bands={getConflictBands(undefined, lang)}
-						/>
-					)}
-					{tab === "response" && <ConflictResponse lang={lang} />}
-					{tab === "popularity" && <Popularity lang={lang} />}
-					{tab === "collaborations" && <Collaborations lang={lang} />}
-				</div>
-			</main>
-		</div>
+			initialTab={tab}
+			stats={getCatalogStats(songs)}
+			panels={{
+				resolution: (
+					<SolutionShiftChart songs={songs} lang={lang} bands={bands} />
+				),
+				leaning: <BubbleChart songs={songs} lang={lang} bands={bands} />,
+				response: <ConflictResponse lang={lang} />,
+				popularity: <Popularity lang={lang} />,
+				collaborations: <Collaborations lang={lang} />,
+			}}
+		/>
 	);
 }

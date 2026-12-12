@@ -206,6 +206,13 @@ export const translations = {
 			description:
 				"Explore political themes, release timing, chart performance, and collaborations across the archive.",
 			tabsLabel: "Statistics views",
+			shortTabs: {
+				resolution: "Resolution",
+				leaning: "Leanings",
+				response: "Response",
+				popularity: "Charts",
+				collaborations: "Collabs",
+			},
 			tabs: {
 				resolution: "Resolution aspirations",
 				leaning: "Releases by leaning",
@@ -229,7 +236,7 @@ export const translations = {
 			title: "Releases by political leaning",
 			subtitle: "Songs per year — left vs right",
 			description:
-				"Israeli hip-hop releases counted per year by the artist's political leaning, with conflict periods marked behind the bars.",
+				"Releases by year and political leaning. Each song’s classification takes priority over the artist’s. Shaded bands mark conflict periods.",
 		},
 	},
 	he: {
@@ -437,6 +444,13 @@ export const translations = {
 			description:
 				"נושאים פוליטיים, זמני יציאה, הישגים במצעדים ושיתופי פעולה מתוך הארכיון.",
 			tabsLabel: "תצוגות סטטיסטיקה",
+			shortTabs: {
+				resolution: "פתרון",
+				leaning: "נטיות",
+				response: "תגובה",
+				popularity: "מצעדים",
+				collaborations: "שיתופים",
+			},
 			tabs: {
 				resolution: "כמיהה לפתרון",
 				leaning: "שירים לפי נטייה",
@@ -460,7 +474,7 @@ export const translations = {
 			title: "שירים לפי נטייה פוליטית",
 			subtitle: "שירים לפי שנה — שמאל מול ימין",
 			description:
-				"מספר שירי ההיפ־הופ הישראליים שיצאו בכל שנה לפי הנטייה הפוליטית של האמן, עם תקופות הסכסוך מסומנות ברקע.",
+				"שירים לפי שנת יציאה ונטייה פוליטית. סיווג השיר מקבל עדיפות על פני סיווג האמן. האזורים המוצללים מציינים תקופות של עימות.",
 		},
 	},
 };

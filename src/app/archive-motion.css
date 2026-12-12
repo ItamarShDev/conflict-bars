@@ -321,9 +321,61 @@
 	.pass-it-on-song-disclosure[open] .pass-it-on-track-number {
 		animation: punch 400ms var(--spring);
 	}
-	.pass-it-on-chart-title,
-	.pass-it-on-chart-content {
+	.pass-it-on-chart-title {
 		animation: slide-up 340ms ease-out;
+	}
+	.stats-section[data-active="true"] h2::before {
+		animation: cue-in 300ms ease-out;
+	}
+	.stats-section[data-active="true"]
+		:is(.resolution-chart-summary, .pass-it-on-chart-stats) {
+		animation: stats-lift 260ms ease-out;
+	}
+	@supports (animation-timeline: view()) {
+		.stats-section > * {
+			animation: stats-lift linear both;
+			animation-timeline: view();
+			animation-range: entry 0% entry 35%;
+		}
+		.pass-it-on-chart-intro::before {
+			animation: stats-spin linear both;
+			animation-timeline: view();
+			animation-range: exit 0% exit 100%;
+		}
+		.stats-tabs::after {
+			content: "";
+			position: absolute;
+			inset: auto 0 -1px;
+			height: 2px;
+			background: var(--vermilion);
+			animation: stats-progress linear both;
+			animation-timeline: scroll(root);
+			transform-origin: left;
+		}
+		[dir="rtl"] .stats-tabs::after {
+			transform-origin: right;
+		}
+	}
+}
+@keyframes stats-lift {
+	from {
+		opacity: 0.72;
+		translate: 0 0.9rem;
+	}
+}
+@keyframes stats-progress {
+	from {
+		transform: scaleX(0);
+	}
+}
+@keyframes stats-spin {
+	to {
+		rotate: 32deg;
+	}
+}
+@keyframes cue-in {
+	from {
+		scale: 0.3 1;
 	}
 }
 @keyframes lyric-in {
