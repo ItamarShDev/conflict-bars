@@ -134,10 +134,12 @@
 	letter-spacing: -0.008em;
 	margin: 0.13em 0 0 -0.02em;
 	width: fit-content;
-	mask-image: url("/pass-it-on/ink.webp");
 }
 .pass-it-on-title span {
 	display: block;
+	mask-image: url("/pass-it-on/ink.webp");
+}
+.pass-it-on-title span:last-child {
 	color: var(--vermilion);
 }
 .pass-it-on[dir="rtl"] .pass-it-on-title {
@@ -146,12 +148,45 @@
 	letter-spacing: -0.045em;
 }
 .archive-art {
+	position: relative;
 	grid-area: 1 / 2 / 3 / 3;
 	align-self: center;
 	width: 110%;
 	max-width: none;
 	height: auto;
 	margin-inline-start: -1%;
+}
+/* Keep the cutout and moving hubs registered to the source collage at every size. */
+.archive-tape {
+	position: absolute;
+	top: calc(210 / 1024 * 100%);
+	left: calc(300 / 1536 * 100%);
+	width: calc(980 / 1536 * 100%);
+}
+.archive-hub {
+	position: absolute;
+	left: calc(279 / 980 * 100%);
+	top: calc(347 / 624 * 100%);
+	width: calc(116 / 980 * 100%);
+	aspect-ratio: 1;
+	translate: -50% -50%;
+	border-radius: 50%;
+	background: url("/pass-it-on/hub.webp") center / cover;
+}
+.archive-hub:last-child {
+	left: calc(703 / 980 * 100%);
+	top: calc(291 / 624 * 100%);
+}
+.archive-sparks {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	fill: none;
+	stroke: #fffcdf;
+	stroke-linecap: round;
+	stroke-width: 15;
+	opacity: 0;
+	pointer-events: none;
 }
 .archive-intro {
 	margin-top: 1.8rem;
@@ -324,7 +359,7 @@
 		font-size: min(10.6vw, 4.8rem);
 	}
 	.pass-it-on-title span {
-		display: inline;
+		display: inline-block;
 	}
 	.archive-art {
 		width: min(105%, 29rem);

@@ -59,6 +59,7 @@ export function Timeline({
 	const years = useMemo(() => yearGroups.map(([year]) => year), [yearGroups]);
 	const sectionRefs = useRef<Record<number, HTMLElement | null>>({});
 	const yearsContainerRef = useRef<HTMLDivElement | null>(null);
+	const fastForwardRef = useRef<HTMLDivElement>(null);
 	const clearManualScrollLock = useCallback((expected?: ManualScrollLock) => {
 		const lock = manualScrollLockRef.current;
 		if (!lock || (expected && lock !== expected)) return;
@@ -233,6 +234,15 @@ export function Timeline({
 		card.dataset.inView = "true";
 		card.querySelector("summary")?.focus({ preventScroll: true });
 		scrollToEntry(card, "instant");
+
+		// Keep navigation synchronous, even if the transition is interrupted.
+		const overlay = fastForwardRef.current;
+		if (
+			overlay &&
+			window.matchMedia("(prefers-reduced-motion: no-preference)").matches
+		) {
+			overlay.dataset.year = String(year);
+		}
 	};
 
 	return (
@@ -241,6 +251,17 @@ export function Timeline({
 			lang={lang}
 			dir={lang === "he" ? "rtl" : "ltr"}
 		>
+			<div
+				ref={fastForwardRef}
+				className="archive-fast-forward"
+				aria-hidden="true"
+				dir="ltr"
+				onAnimationEnd={(event) => {
+					if (event.animationName === "tape-wipe") {
+						delete event.currentTarget.dataset.year;
+					}
+				}}
+			/>
 			<TimelineHeader
 				id="pass-it-on-header"
 				title={t.title}

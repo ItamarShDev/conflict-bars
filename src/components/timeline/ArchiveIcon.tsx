@@ -1,5 +1,4 @@
 const paths = {
-	wave: "M2 10v4 M6 6v12 M10 2v20 M14 7v10 M18 4v16 M22 9v6",
 	timeline: "M2 12h5m4 0h11 M7 12a2 2 0 1 1 4 0 2 2 0 0 1-4 0 M9 4v6m8 2v7",
 	stats: "M4 20V10m8 10V4m8 16v-7",
 	globe:
@@ -16,7 +15,7 @@ const paths = {
 		"M5 5h14q2 0 2 2v12q0 2-2 2H5q-2 0-2-2V7q0-2 2-2ZM7 3v4m10-4v4M3 10h18M7 14h1m3 0h1m3 0h1m-9 3h1m3 0h1",
 };
 
-export function ArchiveIcon({ name }: { name: keyof typeof paths }) {
+export function ArchiveIcon({ name }: { name: keyof typeof paths | "wave" }) {
 	return (
 		<svg
 			aria-hidden="true"
@@ -29,7 +28,16 @@ export function ArchiveIcon({ name }: { name: keyof typeof paths }) {
 			strokeLinecap="round"
 			strokeLinejoin="round"
 		>
-			<path d={paths[name]} />
+			{name === "wave" ? (
+				[4, 12, 20, 10, 16, 6].map((height, index) => (
+					<path
+						key={height}
+						d={`M${2 + index * 4} ${12 - height / 2}v${height}`}
+					/>
+				))
+			) : (
+				<path d={paths[name]} />
+			)}
 		</svg>
 	);
 }

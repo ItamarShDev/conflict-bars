@@ -33,18 +33,40 @@ export function PassItOnHero({
 				<div className="archive-heading">
 					<p className="archive-kicker">{copy.archive}</p>
 					<h1 id="pass-it-on-title" className="pass-it-on-title">
-						{copy.titleLead} <span>{copy.titleEmphasis}</span>
+						<span>{copy.titleLead}</span> <span>{copy.titleEmphasis}</span>
 					</h1>
 				</div>
-				<Image
-					className="archive-art"
-					src="/pass-it-on/mixtape.webp"
-					alt={copy.cassetteAlt}
-					width={1536}
-					height={1024}
-					sizes="(max-width: 760px) 100vw, (min-width: 1550px) 850px, 57vw"
-					preload
-				/>
+				<div className="archive-art">
+					<Image
+						src="/pass-it-on/mixtape.webp"
+						alt={copy.cassetteAlt}
+						width={1536}
+						height={1024}
+						sizes="(max-width: 760px) 100vw, (min-width: 1550px) 850px, 57vw"
+						preload
+					/>
+					<div className="archive-tape" dir="ltr" aria-hidden="true">
+						<Image
+							src="/pass-it-on/cassette.webp"
+							alt=""
+							width={980}
+							height={624}
+							sizes="(max-width: 760px) 64vw, (min-width: 1550px) 540px, 36vw"
+							preload
+						/>
+						<span className="archive-hub" />
+						<span className="archive-hub" />
+					</div>
+					<svg
+						className="archive-sparks"
+						aria-hidden="true"
+						viewBox="0 0 1536 1024"
+					>
+						<path pathLength="1" d="M297 301l-81-46m110 20-42-88m83 78 4-55" />
+						<path pathLength="1" d="M1162 174l37-74m12 91 94-63m-68 106 90-7" />
+						<path pathLength="1" d="M487 850l-34 75m-14-90-90 53m189-29 5 41" />
+					</svg>
+				</div>
 				<div className="archive-intro">
 					<p>{copy.subtitle}</p>
 					<div className="archive-actions">

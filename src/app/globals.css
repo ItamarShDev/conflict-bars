@@ -1,5 +1,6 @@
 @import "tailwindcss";
 @import "./archive-cover.css";
+@import "./archive-motion.css";
 
 /* min-height, not height: with height: 100% the root box is one viewport tall,
    so body's propagated background tiles once per viewport down the page. */
@@ -1913,7 +1914,7 @@ html[data-theme="boombox"] .pass-it-on .pass-it-on-scrolly-backdrop-wash-dark {
 	box-shadow: 0 6px 20px #0003;
 	transition:
 		opacity 0.35s ease,
-		transform 0.35s ease,
+		transform 420ms var(--spring),
 		background-color 0.2s ease;
 }
 .pass-it-on .pass-it-on-song-disclosure[open] {
@@ -1971,13 +1972,13 @@ html[data-theme="boombox"] .pass-it-on .pass-it-on-scrolly-backdrop-wash-dark {
 		.pass-it-on-song-disclosure[data-leaning="left"]:not([data-in-view]):not(
 			:focus-within
 		):not([open]) {
-		transform: translateX(-2rem);
+		transform: translate(-2rem, 1rem) rotate(-2deg) scale(0.94);
 	}
 	.pass-it-on-years[data-reveal-ready]
 		.pass-it-on-song-disclosure[data-leaning="right"]:not([data-in-view]):not(
 			:focus-within
 		):not([open]) {
-		transform: translateX(2rem);
+		transform: translate(2rem, 1rem) rotate(2deg) scale(0.94);
 	}
 }
 
