@@ -94,10 +94,14 @@ describe("Pass It On year rendering", () => {
 			expect(html).toContain(
 				lang === "he" ? "אירוע היסטורי" : "Operation Cast Lead",
 			);
-			expect(html).toContain("2008-05-06");
-			expect(html).toContain("2008-12-02");
-			expect(html).toContain("2008-07-04");
-			expect(html).toContain("2009-03-10");
+			expect(html).toContain(
+				lang === "he"
+					? '<time dateTime="2008-05-06">6 במאי 2008</time>'
+					: '<time dateTime="2008-05-06">6 May 2008</time>',
+			);
+			expect(html).toContain('dateTime="2008-12-02"');
+			expect(html).toContain('dateTime="2008-07-04"');
+			expect(html).toContain('dateTime="2009-03-10"');
 			expect(html).toContain('href="https://example.com/primary-source"');
 			expect(html).toContain(
 				lang === "he" ? "דו״ח היסטורי" : "Historical report",

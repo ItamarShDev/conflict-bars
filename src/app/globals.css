@@ -2988,6 +2988,11 @@ html[data-theme="boombox"] .pass-it-on .pass-it-on-scrolly-backdrop-wash-dark {
 		white-space: normal;
 	}
 
+	.pass-it-on .pass-it-on-source-link {
+		/* Keep links clear of the floating submit button while scrolling. */
+		max-inline-size: calc(100% - 7rem);
+	}
+
 	.pass-it-on .pass-it-on-year {
 		padding-inline-start: 0;
 		scroll-margin-top: 12px;
