@@ -71,6 +71,7 @@ export const translations = {
 		},
 		lyrics: "Lyrics",
 		lyricExcerpt: {
+			excerpt: "Lyric excerpt",
 			original: "Original lyric",
 			hebrew: "Hebrew translation",
 			english: "English translation",
@@ -300,6 +301,7 @@ export const translations = {
 		},
 		lyrics: "מילים",
 		lyricExcerpt: {
+			excerpt: "קטע מהשיר",
 			original: "המילים במקור",
 			hebrew: "תרגום לעברית",
 			english: "תרגום לאנגלית",

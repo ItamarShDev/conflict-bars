@@ -1260,9 +1260,47 @@ html[data-theme="boombox"] .pass-it-on .pass-it-on-no-match button {
 	justify-self: end;
 	color: #211f1c;
 }
-.pass-it-on .pass-it-on-song-quote {
-	color: #302a22;
-	font-size: 1rem;
+.pass-it-on-song-lyrics {
+	padding: clamp(0.8rem, 3vw, 1.15rem);
+	border-radius: 0.35rem;
+	background: #211f1c;
+	box-shadow: inset 0 3px 7px #0006;
+	color: #fffaf0;
+	overflow-wrap: anywhere;
+}
+.pass-it-on-song-lyrics:not(:first-child) {
+	margin-block-start: 0.9rem;
+}
+.pass-it-on-song-lyrics figcaption {
+	display: flex;
+	align-items: center;
+	gap: 0.4rem;
+	margin-bottom: 0.4rem;
+	font: 700 0.76rem / 1.4 var(--archive-mono);
+	text-transform: uppercase;
+	letter-spacing: 0.06em;
+	color: #ff8a65;
+}
+.pass-it-on-song-lyrics:dir(rtl) figcaption {
+	font-size: 0.88rem;
+	letter-spacing: normal;
+}
+.pass-it-on-song-lyrics figure + figure {
+	margin-block-start: 0.8rem;
+	padding-block-start: 0.8rem;
+	border-block-start: 1px dashed #fffaf04d;
+	color: #e4dccf;
+}
+.pass-it-on-song-lyrics figure + figure figcaption {
+	color: #c8bdad;
+}
+.pass-it-on-song-quote {
+	font: 500 1rem / 1.6 var(--archive-sans);
+	text-align: start;
+	white-space: pre-line;
+}
+.pass-it-on-song-quote:lang(ar) {
+	font-size: 1.15rem;
 }
 .pass-it-on .pass-it-on-song-context {
 	color: #463f37;
@@ -1909,19 +1947,22 @@ html[data-theme="boombox"] .pass-it-on .pass-it-on-scrolly-backdrop-wash-dark {
 	background: #f7f3e9;
 	color: #201d19;
 	padding-inline: 1.35rem;
-	box-shadow: 0 6px 20px #0003;
+	box-shadow:
+		0 2px 0 #b9ad99,
+		0 6px 20px #0003;
 	transition:
 		opacity 0.35s ease,
 		transform 420ms var(--spring),
+		box-shadow 240ms ease,
 		background-color 0.2s ease;
 }
-.pass-it-on .pass-it-on-song-disclosure[open] {
-	transition: none;
-}
-.pass-it-on .pass-it-on-song-disclosure:hover {
+.pass-it-on .pass-it-on-song-disclosure:is(:hover, [open]) {
 	background: #fffdf8;
+	box-shadow:
+		0 3px 0 #c9bca8,
+		0 14px 28px #0007;
 }
-.pass-it-on .pass-it-on-song-disclosure:focus-within {
+.pass-it-on .pass-it-on-song-disclosure:has(> summary:focus-visible) {
 	outline: 2px solid var(--vermilion);
 	outline-offset: 3px;
 }
