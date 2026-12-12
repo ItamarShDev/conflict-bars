@@ -178,4 +178,33 @@ export const subliminal2020s = [
 			youtube: "https://www.youtube.com/watch?v=IfG529GxhgA",
 		},
 	},
+	{
+		name: "אם אתה איתי (מי יכול עלינו?!)",
+		artist: "Subliminal (סאבלימינל)",
+		collaborators: ["Noam Jacobson (נעם יעקובסון)"],
+		language: "Hebrew",
+		published_date: "2026-09-22",
+		political_leaning: "unknown",
+		lyric_sample: {
+			original_language: "he",
+			hebrew: "לא מוכנים לחזור יותר – לשישה באוקטובר.",
+			english_translation: "We’re not willing to go back to October 6.",
+		},
+		context: {
+			he: "הסירוב לחזור ל־6 באוקטובר מתייחס לשיח המפלג שלפני המתקפה. סאבלימינל סיפר שהשיר צמח מתוך הופעות בפני חיילים ומשפחות שכולות אחרי פרוץ המלחמה. זו קריאה לערבות הדדית בקרב ישראלים שחולקים זה על זה, בלי עמדה ברורה לגבי פתרון הסכסוך.",
+			en: "Refusing to go back to October 6 means rejecting the divisive rhetoric that preceded the attack. Subliminal said the song grew out of performances for soldiers and bereaved families after the war began. It calls for solidarity among Israelis who disagree, without taking a clear position on how to resolve the conflict.",
+			sources: [
+				{
+					url: "https://www.inn.co.il/news/706779",
+					en: "Arutz Sheva: the artists on the single’s wartime origins",
+					he: "ערוץ 7: היוצרים על הרקע לכתיבת הסינגל בזמן המלחמה",
+				},
+			],
+		},
+		links: {
+			lyrics:
+				"https://yosmusic.com/%d7%a1%d7%90%d7%91%d7%9c%d7%99%d7%9e%d7%99%d7%a0%d7%9c-%d7%95%d7%a0%d7%a2%d7%9d-%d7%99%d7%a2%d7%a7%d7%95%d7%91%d7%a1%d7%95%d7%9f-%d7%90%d7%9d-%d7%90%d7%aa%d7%94-%d7%90%d7%99%d7%aa%d7%99/",
+			song_info: "https://www.qobuz.com/us-en/album/-and-/tbyyjcv8e889h",
+		},
+	},
 ];

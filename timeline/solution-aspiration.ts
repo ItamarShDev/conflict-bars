@@ -585,6 +585,18 @@ export const solutionAspirationAnnotations: Record<
 			he: "הדיאלוג מציב את החיים בישראל מול החשש מירי רקטות ומשכול צבאי. אף אחת מהדמויות אינה מציעה פתרון לסכסוך.",
 		},
 	},
+	"subliminal (סאבלימינל)::אם אתה איתי (מי יכול עלינו?!)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "לא מוכנים לחזור יותר – לשישה באוקטובר.",
+		sourceUrl:
+			"https://yosmusic.com/%d7%a1%d7%90%d7%91%d7%9c%d7%99%d7%9e%d7%99%d7%a0%d7%9c-%d7%95%d7%a0%d7%a2%d7%9d-%d7%99%d7%a2%d7%a7%d7%95%d7%91%d7%a1%d7%95%d7%9f-%d7%90%d7%9d-%d7%90%d7%aa%d7%94-%d7%90%d7%99%d7%aa%d7%99/",
+		rationale: {
+			en: "The chorus calls for Israeli solidarity after October 7 rather than a particular end to the conflict.",
+			he: "הפזמון קורא ללכידות בחברה הישראלית אחרי 7 באוקטובר, ולא לדרך מסוימת לסיום הסכסוך.",
+		},
+	},
 	"subliminal (סאבלימינל)::חומות (homot / walls)": {
 		category: "no_clear_resolution",
 		confidence: "high",
