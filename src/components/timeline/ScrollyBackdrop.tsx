@@ -46,52 +46,45 @@ export function ScrollyBackdrop({
 }: {
 	selectedYear: number | null;
 }) {
-	const rootRef = useRef<HTMLDivElement | null>(null);
+	const vinylRef = useRef<HTMLDivElement | null>(null);
 	const activeIndex = getLayerIndexForYear(selectedYear);
 
 	useEffect(() => {
-		const el = rootRef.current;
-		if (!el) return;
+		const vinyl = vinylRef.current;
+		if (!vinyl) return;
 
 		const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 		let rafId = 0;
 
-		const updateParallax = () => {
+		const updateRotation = () => {
 			rafId = 0;
 			if (reducedMotion.matches) {
-				el.style.setProperty("--scrolly-parallax-y", "0px");
-				el.style.removeProperty("--record-angle");
+				vinyl.style.removeProperty("--record-angle");
 				return;
 			}
-			// Travel a bounded distance even in years with hundreds of tracks.
-			const scroll = Math.max(0, window.scrollY);
-			const offset = Math.sin(scroll / 580) * -6;
-			el.style.setProperty("--scrolly-parallax-y", `${offset.toFixed(2)}%`);
-			el.style.setProperty("--record-angle", `${scroll * 0.075}deg`);
+			// Six degrees per 1,000px keeps the label legible during fast scrolls.
+			const angle = Math.max(0, window.scrollY) * 0.006;
+			vinyl.style.setProperty("--record-angle", `${angle}deg`);
 		};
 
 		const onScroll = () => {
 			if (!rafId) {
-				rafId = window.requestAnimationFrame(updateParallax);
+				rafId = window.requestAnimationFrame(updateRotation);
 			}
 		};
 
-		updateParallax();
+		updateRotation();
 		window.addEventListener("scroll", onScroll, { passive: true });
-		reducedMotion.addEventListener("change", updateParallax);
+		reducedMotion.addEventListener("change", onScroll);
 		return () => {
 			window.removeEventListener("scroll", onScroll);
-			reducedMotion.removeEventListener("change", updateParallax);
+			reducedMotion.removeEventListener("change", onScroll);
 			if (rafId) window.cancelAnimationFrame(rafId);
 		};
 	}, []);
 
 	return (
-		<div
-			ref={rootRef}
-			className="pass-it-on-scrolly-backdrop"
-			aria-hidden="true"
-		>
+		<div className="pass-it-on-scrolly-backdrop" aria-hidden="true">
 			{BACKDROP_LAYERS.map((layer, index) => (
 				<div
 					key={layer.id}
@@ -113,7 +106,7 @@ export function ScrollyBackdrop({
 				</div>
 			))}
 			<div className="pass-it-on-scrolly-backdrop-ambient" />
-			<div className="archive-vinyl" />
+			<div ref={vinylRef} className="archive-vinyl" />
 			<div className="pass-it-on-scrolly-backdrop-grain" />
 		</div>
 	);
