@@ -23,6 +23,33 @@ const REQUEST_DELAY_MS = 150;
 const REVIEWED_ANNOTATIONS: Partial<
 	Record<string, Omit<Classification, "id" | "key"> & { basis: EvidenceBasis }>
 > = {
+	"hatikva 6 (התקווה 6)::שווייה שווייה (shvoye shvoye)": {
+		category: "no_clear_resolution",
+		confidence: "medium",
+		basis: "full_lyrics",
+		evidence: "יש צד לאויב",
+		rationaleEn:
+			"The song hopes for a return to regular life without saying how the conflict should end.",
+		rationaleHe: "השיר מייחל לחזרה לשגרה בלי לפרט כיצד לסיים את העימות.",
+	},
+	"el far3i (الفرعي)::احتواء (ihtiwaa)": {
+		category: "no_clear_resolution",
+		confidence: "medium",
+		basis: "full_lyrics",
+		evidence: 'عم بطالبوا بحدود ال "67"..و هذا طلب زهيد',
+		rationaleEn:
+			"The 1967 lines are presented as a demand made by others, not as the narrator’s proposed settlement.",
+		rationaleHe: "קווי 1967 מוצגים כדרישה של אחרים ולא כהסדר שמציע הדובר.",
+	},
+	"el far3i (الفرعي)::في العتمة (fil atmeh / in the dark)": {
+		category: "no_clear_resolution",
+		confidence: "medium",
+		basis: "full_lyrics",
+		evidence: "قال كيف بتعيش إذا كل يوم بموت حبيبك",
+		rationaleEn:
+			"The song mourns loss and division without outlining a political settlement.",
+		rationaleHe: "השיר מקונן על אובדן ופילוג בלי לפרט הסדר מדיני.",
+	},
 	"subliminal (סאבלימינל)::אם אתה איתי (מי יכול עלינו?!)": {
 		category: "no_clear_resolution",
 		confidence: "high",
