@@ -157,11 +157,28 @@
 	margin-inline-start: -1%;
 }
 /* Keep the cutout and moving hubs registered to the source collage at every size. */
-.archive-tape {
+.archive-tape-sleeve {
 	position: absolute;
 	top: calc(210 / 1024 * 100%);
 	left: calc(300 / 1536 * 100%);
 	width: calc(980 / 1536 * 100%);
+}
+.archive-tape {
+	position: relative;
+}
+.archive-ribbon {
+	display: block;
+	width: 100%;
+	height: clamp(3rem, 7vw, 7rem);
+	fill: none;
+}
+.pass-it-on[dir="rtl"] .archive-ribbon {
+	scale: -1 1;
+}
+.archive-ribbon-trace {
+	stroke: var(--vermilion);
+	stroke-dasharray: 0.26 0.74;
+	stroke-dashoffset: -0.52;
 }
 .archive-sparks {
 	position: absolute;

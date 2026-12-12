@@ -75,6 +75,7 @@ export default function RootLayout({
 			lang="he"
 			dir="rtl"
 			data-theme="boombox"
+			data-scroll-behavior="smooth"
 			className={frankRuhl.variable}
 			suppressHydrationWarning
 		>

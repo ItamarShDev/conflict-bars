@@ -169,6 +169,7 @@ export function Timeline({
 		const container = yearsContainerRef.current;
 		if (!container || yearGroups.length === 0) return;
 		if (
+			CSS.supports("animation-timeline: view()") ||
 			typeof IntersectionObserver === "undefined" ||
 			window.matchMedia("(prefers-reduced-motion: reduce)").matches
 		) {

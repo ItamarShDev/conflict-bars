@@ -60,15 +60,14 @@ export function ScrollyBackdrop({
 			rafId = 0;
 			if (reducedMotion.matches) {
 				el.style.setProperty("--scrolly-parallax-y", "0px");
+				el.style.removeProperty("--record-angle");
 				return;
 			}
-			const maxScroll = Math.max(
-				1,
-				document.documentElement.scrollHeight - window.innerHeight,
-			);
-			const progress = Math.min(1, Math.max(0, window.scrollY / maxScroll));
-			const offset = (progress - 0.5) * -44;
-			el.style.setProperty("--scrolly-parallax-y", `${offset.toFixed(1)}px`);
+			// Travel a bounded distance even in years with hundreds of tracks.
+			const scroll = Math.max(0, window.scrollY);
+			const offset = Math.sin(scroll / 580) * -6;
+			el.style.setProperty("--scrolly-parallax-y", `${offset.toFixed(2)}%`);
+			el.style.setProperty("--record-angle", `${scroll * 0.075}deg`);
 		};
 
 		const onScroll = () => {
@@ -114,6 +113,7 @@ export function ScrollyBackdrop({
 				</div>
 			))}
 			<div className="pass-it-on-scrolly-backdrop-ambient" />
+			<div className="archive-vinyl" />
 			<div className="pass-it-on-scrolly-backdrop-grain" />
 		</div>
 	);
