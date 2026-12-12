@@ -163,20 +163,6 @@
 	left: calc(300 / 1536 * 100%);
 	width: calc(980 / 1536 * 100%);
 }
-.archive-hub {
-	position: absolute;
-	left: calc(279 / 980 * 100%);
-	top: calc(347 / 624 * 100%);
-	width: calc(116 / 980 * 100%);
-	aspect-ratio: 1;
-	translate: -50% -50%;
-	border-radius: 50%;
-	background: url("/pass-it-on/hub.webp") center / cover;
-}
-.archive-hub:last-child {
-	left: calc(703 / 980 * 100%);
-	top: calc(291 / 624 * 100%);
-}
 .archive-sparks {
 	position: absolute;
 	inset: 0;
