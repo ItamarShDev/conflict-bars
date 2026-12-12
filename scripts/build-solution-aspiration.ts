@@ -23,6 +23,16 @@ const REQUEST_DELAY_MS = 150;
 const REVIEWED_ANNOTATIONS: Partial<
 	Record<string, Omit<Classification, "id" | "key"> & { basis: EvidenceBasis }>
 > = {
+	"subliminal (סאבלימינל)::אם אתה איתי (מי יכול עלינו?!)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		basis: "full_lyrics",
+		evidence: "לא מוכנים לחזור יותר – לשישה באוקטובר.",
+		rationaleEn:
+			"The chorus calls for Israeli solidarity after October 7 rather than a particular end to the conflict.",
+		rationaleHe:
+			"הפזמון קורא ללכידות בחברה הישראלית אחרי 7 באוקטובר, ולא לדרך מסוימת לסיום הסכסוך.",
+	},
 	"belly (ahmad balshe)::crucifix": {
 		category: "no_clear_resolution",
 		confidence: "high",
