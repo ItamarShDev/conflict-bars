@@ -10,6 +10,7 @@ export type EventsTimeline = {
 		effects?: string; // Effects and impact of the conflict
 		effects_he?: string; // Hebrew translation of effects
 		wikipedia_url?: string; // Wikipedia page URL
+		sources?: { url: string; en: string; he: string }[];
 	};
 };
 

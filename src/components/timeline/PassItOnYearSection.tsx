@@ -6,6 +6,17 @@ import type { TimelineEntryItem, TimelineView } from "@/utils/timeline";
 
 type PageTranslations = (typeof translations)["en"];
 
+const eventDateFormatters = {
+	en: new Intl.DateTimeFormat("en-GB", {
+		dateStyle: "medium",
+		timeZone: "UTC",
+	}),
+	he: new Intl.DateTimeFormat("he-IL", {
+		dateStyle: "medium",
+		timeZone: "UTC",
+	}),
+};
+
 function localizedText(lang: "en" | "he", english?: string, hebrew?: string) {
 	return lang === "he" ? hebrew?.trim() : english?.trim();
 }
@@ -23,13 +34,13 @@ function EventDetails({
 	const title =
 		localizedText(lang, conflict.title, conflict.title_he) ||
 		labels.passItOn.eventTitleFallback;
-	const start = conflictEntry.startDate.toISOString().slice(0, 10);
-	const end = conflictEntry.endDate?.toISOString().slice(0, 10);
+	const { startDate, endDate } = conflictEntry;
+	const dateFormatter = eventDateFormatters[lang];
 	const filedUnder = labels.passItOn.filedUnder.replace(
 		"{{year}}",
 		String(entry.year),
 	);
-	const hipHopIntro = getConflictHipHopIntro(conflict, entry.year, lang);
+	const hipHopIntro = getConflictHipHopIntro(conflict, lang);
 
 	return (
 		<details className="pass-it-on-event-disclosure">
@@ -39,15 +50,15 @@ function EventDetails({
 					<strong lang={lang} dir={lang === "he" ? "rtl" : "ltr"}>
 						{title}
 					</strong>
-					<span className="pass-it-on-event-dates" dir="ltr">
-						<time dateTime={conflictEntry.startDate.toISOString()}>
-							{start}
+					<span className="pass-it-on-event-dates">
+						<time dateTime={startDate.toISOString().slice(0, 10)}>
+							{dateFormatter.format(startDate)}
 						</time>
-						{end && (
+						{endDate && (
 							<>
 								<span aria-hidden="true">–</span>
-								<time dateTime={conflictEntry.endDate?.toISOString()}>
-									{end}
+								<time dateTime={endDate.toISOString().slice(0, 10)}>
+									{dateFormatter.format(endDate)}
 								</time>
 							</>
 						)}
@@ -103,6 +114,17 @@ function EventDetails({
 						{labels.wikipedia}
 					</a>
 				)}
+				{conflict.sources?.map((source) => (
+					<a
+						key={source.url}
+						className="pass-it-on-source-link"
+						href={source.url}
+						target="_blank"
+						rel="noreferrer"
+					>
+						{source[lang]}
+					</a>
+				))}
 			</div>
 		</details>
 	);

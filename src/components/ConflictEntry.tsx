@@ -68,6 +68,8 @@ export function ConflictEntry({ conflict, lang }: ConflictTimelineEntryProps) {
 						<ConflictLinks
 							wikipediaUrl={conflict.wikipedia_url}
 							wikipediaLabel={t.wikipedia}
+							sources={conflict.sources}
+							lang={lang}
 						/>
 					</div>
 				</div>
