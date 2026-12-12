@@ -1,6 +1,3 @@
-"use client";
-
-import { useEffect, useMemo, useState } from "react";
 import { translations } from "@/components/timeline/translations";
 import type { FileSongList } from "../../../timeline/types";
 import {
@@ -22,16 +19,7 @@ interface BubbleChartProps {
 export function BubbleChart({ songs, lang, bands }: BubbleChartProps) {
 	const t = translations[lang];
 	const labels = t.filters.leaning as Record<Leaning, string>;
-	const [isMobile, setIsMobile] = useState(false);
-	const data = useMemo(() => buildChartData(songs), [songs]);
-
-	useEffect(() => {
-		const media = window.matchMedia("(max-width: 640px)");
-		const update = () => setIsMobile(media.matches);
-		update();
-		media.addEventListener("change", update);
-		return () => media.removeEventListener("change", update);
-	}, []);
+	const data = buildChartData(songs);
 
 	if (!data) {
 		return (
@@ -50,6 +38,8 @@ export function BubbleChart({ songs, lang, bands }: BubbleChartProps) {
 
 	return (
 		<div className="pass-it-on-chart">
+			<h2>{t.bubble.title}</h2>
+			<p>{t.bubble.description}</p>
 			<ul className="pass-it-on-chart-stats" aria-label={t.bubble.title}>
 				{LEANINGS.map((leaning) => (
 					<li
@@ -71,12 +61,11 @@ export function BubbleChart({ songs, lang, bands }: BubbleChartProps) {
 			</ul>
 
 			<div className="pass-it-on-chart-plot">
-				<div dir="ltr">
-					{isMobile ? (
-						<DivergingRows {...chartProps} />
-					) : (
-						<DivergingColumns {...chartProps} />
-					)}
+				<div dir="ltr" className="leaning-rows">
+					<DivergingRows {...chartProps} />
+				</div>
+				<div dir="ltr" className="leaning-columns">
+					<DivergingColumns {...chartProps} />
 				</div>
 			</div>
 		</div>

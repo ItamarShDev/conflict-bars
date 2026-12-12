@@ -18,13 +18,11 @@ const copy = {
 		responseMethod:
 			"Each release has a day-level date and a source documenting its connection to the event. The archive is curated, so this view shows a selection of responses.",
 		popularityTitle: "Ness & Stilla on Spotify Israel",
-		popularityDescription:
-			"Spotify streams for four singles across {weeks} weekly charts, starting with each release week.",
+		popularityDescription: `Spotify streams for ${nessAndStillaChart.length} singles across {weeks} weekly charts, starting with each release week.`,
 		popularityMethod:
 			"Totals sum the streams recorded on Spotify’s weekly Israel Top 200, as archived by Kworb. The release week can be shorter than seven days.",
 		collaborationsTitle: "Artists who recorded together",
-		collaborationsDescription:
-			"Three recordings from the archive bring together artists across languages, scenes, and borders.",
+		collaborationsDescription: `${featuredCollaborations.length} recordings from the archive bring together artists across languages, scenes, and borders.`,
 		recording: "Listen",
 		source: "Source",
 		chartSource: "Chart history",
@@ -39,13 +37,11 @@ const copy = {
 		responseMethod:
 			"לכל שיר תאריך יציאה מדויק ומקור שמתעד את הקשר שלו לאירוע. התרשים מציג מבחר תגובות מתוך הארכיון.",
 		popularityTitle: "נס וסטילה בספוטיפיי ישראל",
-		popularityDescription:
-			"השמעות בספוטיפיי לארבעה סינגלים לאורך {weeks} מצעדים שבועיים, החל משבוע היציאה של כל שיר.",
+		popularityDescription: `השמעות בספוטיפיי ל־${nessAndStillaChart.length} סינגלים לאורך {weeks} מצעדים שבועיים, החל משבוע היציאה של כל שיר.`,
 		popularityMethod:
 			"הסכומים כוללים את ההשמעות שנרשמו במצעד 200 השירים השבועי של ספוטיפיי ישראל, לפי ארכיון Kworb. שבוע היציאה עשוי לכלול פחות משבעה ימים.",
 		collaborationsTitle: "אמנים שהקליטו יחד",
-		collaborationsDescription:
-			"שלוש הקלטות מהארכיון שמחברות בין אמנים מעבר לשפות, לקהילות מוזיקליות ולגבולות.",
+		collaborationsDescription: `${featuredCollaborations.length} הקלטות מהארכיון שמחברות בין אמנים מעבר לשפות, לקהילות מוזיקליות ולגבולות.`,
 		recording: "להאזנה",
 		source: "מקור",
 		chartSource: "היסטוריית המצעד",

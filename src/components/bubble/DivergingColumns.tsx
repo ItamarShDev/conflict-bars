@@ -102,7 +102,6 @@ export default function DivergingColumns({
 			<svg
 				viewBox={`0 0 ${width} ${height}`}
 				className="h-auto w-full"
-				style={{ minWidth: width }}
 				role="img"
 				aria-label={ariaLabel}
 			>

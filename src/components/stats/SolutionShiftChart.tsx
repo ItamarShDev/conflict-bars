@@ -30,6 +30,7 @@ export function SolutionShiftChart({
 			className="resolution-chart"
 			aria-labelledby="resolution-chart-title"
 		>
+			<h2 id="resolution-chart-title">{t.stats.resolutionChartTitle}</h2>
 			<div className="resolution-chart-summary">
 				<div>
 					<strong>{data.totals.positive}</strong>
@@ -45,9 +46,6 @@ export function SolutionShiftChart({
 				</div>
 			</div>
 
-			<h2 id="resolution-chart-title" className="resolution-chart-title">
-				{t.stats.resolutionChartTitle}
-			</h2>
 			<p className="resolution-chart-description">
 				{t.stats.resolutionChartDescription}
 			</p>
