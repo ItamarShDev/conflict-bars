@@ -8,14 +8,13 @@ export interface ConflictHipHopIntro {
 }
 
 interface ConflictIntroRule {
-	match: (conflict: ConflictDetails, startYear: number) => boolean;
+	match: (conflict: ConflictDetails) => boolean;
 	intro: ConflictHipHopIntro;
 }
 
 const CONFLICT_HIPHOP_INTRO_RULES: ConflictIntroRule[] = [
 	{
-		match: (conflict, year) =>
-			year === 1991 ||
+		match: (conflict) =>
 			/first intifada/i.test(conflict.title ?? "") ||
 			/האינתיפאדה הראשונה/.test(conflict.title_he ?? ""),
 		intro: {
@@ -24,18 +23,16 @@ const CONFLICT_HIPHOP_INTRO_RULES: ConflictIntroRule[] = [
 		},
 	},
 	{
-		match: (conflict, year) =>
-			year === 1993 ||
-			/oslo/i.test(conflict.title ?? "") ||
-			/אוסלו/.test(conflict.title_he ?? ""),
+		match: (conflict) =>
+			/oslo peace process/i.test(conflict.title) ||
+			/תהליך השלום של אוסלו/.test(conflict.title_he ?? ""),
 		intro: {
 			en: "Songs released around the Oslo period include early Hebrew rap singles alongside emerging Palestinian rap from Lod.",
 			he: "שירים מתקופת אוסלו כוללים סינגלים מוקדמים בעברית לצד ראפ פלסטיני מוקדם מלוד.",
 		},
 	},
 	{
-		match: (conflict, year) =>
-			year === 2000 ||
+		match: (conflict) =>
 			/second intifada|al-aqsa/i.test(conflict.title ?? "") ||
 			/האינתיפאדה השנייה/.test(conflict.title_he ?? ""),
 		intro: {
@@ -44,8 +41,25 @@ const CONFLICT_HIPHOP_INTRO_RULES: ConflictIntroRule[] = [
 		},
 	},
 	{
-		match: (conflict, year) =>
-			year === 2005 ||
+		match: (conflict) =>
+			/october 2000 protests/i.test(conflict.title) ||
+			/אירועי אוקטובר 2000/.test(conflict.title_he ?? ""),
+		intro: {
+			en: "DAM's “Innocent Criminals” and System Ali's “Uprising” refer to the October 2000 protests.",
+			he: "״פושעים חפים מפשע״ של דאם ו״אפרייזינג״ של סיסטם עלי מתייחסים לאירועי אוקטובר 2000.",
+		},
+	},
+	{
+		match: (conflict) =>
+			/operation defensive shield/i.test(conflict.title) ||
+			/מבצע חומת מגן/.test(conflict.title_he ?? ""),
+		intro: {
+			en: "Haykal recalls a military incursion in “Vespa” and “Sot Ramallah.” The 2002 entry into Ramallah provides historical context for both tracks.",
+			he: "היכל נזכר בכניסה צבאית בשירים ״Vespa״ ו״Sot Ramallah״. כניסת הצבא לרמאללה ב־2002 מספקת רקע היסטורי לשני השירים.",
+		},
+	},
+	{
+		match: (conflict) =>
 			/disengagement/i.test(conflict.title ?? "") ||
 			/ההתנתקות/.test(conflict.title_he ?? ""),
 		intro: {
@@ -54,18 +68,16 @@ const CONFLICT_HIPHOP_INTRO_RULES: ConflictIntroRule[] = [
 		},
 	},
 	{
-		match: (conflict, year) =>
-			year === 2006 ||
-			/lebanon/i.test(conflict.title ?? "") ||
-			/לבנון/.test(conflict.title_he ?? ""),
+		match: (conflict) =>
+			/(2006|second) lebanon war/i.test(conflict.title) ||
+			/מלחמת לבנון השנייה/.test(conflict.title_he ?? ""),
 		intro: {
 			en: "Tracks recorded around the Second Lebanon War describe sirens, shelters, reserve duty, and home-front anxiety.",
 			he: "שירים שנקלטו סביב מלחמת לבנון השנייה מתארים אזעקות, מקלטים, מילואים וחרדת עורף.",
 		},
 	},
 	{
-		match: (conflict, year) =>
-			year === 2008 ||
+		match: (conflict) =>
 			/cast lead/i.test(conflict.title ?? "") ||
 			/עופרת יצוקה/.test(conflict.title_he ?? ""),
 		intro: {
@@ -74,8 +86,7 @@ const CONFLICT_HIPHOP_INTRO_RULES: ConflictIntroRule[] = [
 		},
 	},
 	{
-		match: (conflict, year) =>
-			year === 2012 ||
+		match: (conflict) =>
 			/pillar of defense/i.test(conflict.title ?? "") ||
 			/עמוד ענן/.test(conflict.title_he ?? ""),
 		intro: {
@@ -84,8 +95,7 @@ const CONFLICT_HIPHOP_INTRO_RULES: ConflictIntroRule[] = [
 		},
 	},
 	{
-		match: (conflict, year) =>
-			year === 2014 ||
+		match: (conflict) =>
 			/protective edge/i.test(conflict.title ?? "") ||
 			/צוק איתן/.test(conflict.title_he ?? ""),
 		intro: {
@@ -94,8 +104,7 @@ const CONFLICT_HIPHOP_INTRO_RULES: ConflictIntroRule[] = [
 		},
 	},
 	{
-		match: (conflict, year) =>
-			year === 2018 ||
+		match: (conflict) =>
 			/march of return/i.test(conflict.title ?? "") ||
 			/צעדת השיבה/.test(conflict.title_he ?? ""),
 		intro: {
@@ -104,8 +113,7 @@ const CONFLICT_HIPHOP_INTRO_RULES: ConflictIntroRule[] = [
 		},
 	},
 	{
-		match: (conflict, year) =>
-			year === 2021 ||
+		match: (conflict) =>
 			/guardian of the walls/i.test(conflict.title ?? "") ||
 			/שומר החומות/.test(conflict.title_he ?? ""),
 		intro: {
@@ -114,8 +122,7 @@ const CONFLICT_HIPHOP_INTRO_RULES: ConflictIntroRule[] = [
 		},
 	},
 	{
-		match: (conflict, year) =>
-			year === 2023 ||
+		match: (conflict) =>
 			/swords of iron|israel-hamas/i.test(conflict.title ?? "") ||
 			/חרבות ברזל/.test(conflict.title_he ?? ""),
 		intro: {
@@ -127,11 +134,10 @@ const CONFLICT_HIPHOP_INTRO_RULES: ConflictIntroRule[] = [
 
 export function getConflictHipHopIntro(
 	conflict: ConflictDetails,
-	startYear: number,
 	lang: "en" | "he",
 ): string | null {
 	const matched = CONFLICT_HIPHOP_INTRO_RULES.find((rule) =>
-		rule.match(conflict, startYear),
+		rule.match(conflict),
 	);
 	return matched ? matched.intro[lang] : null;
 }

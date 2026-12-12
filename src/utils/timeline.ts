@@ -71,17 +71,7 @@ export type TimelineEntryItem =
 			timestamp: string;
 			song: Record<string, unknown>; // Empty song object for conflicts
 			leaning: "center";
-			conflict: {
-				title: string;
-				title_he?: string;
-				reason: string;
-				reason_he?: string;
-				description?: string;
-				description_he?: string;
-				effects?: string;
-				effects_he?: string;
-				wikipedia_url?: string;
-			};
+			conflict: ConflictEntry["conflict"];
 			conflictEntry: ConflictEntry;
 			maxStackLevel: number;
 			position: number;

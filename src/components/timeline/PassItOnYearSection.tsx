@@ -29,7 +29,7 @@ function EventDetails({
 		"{{year}}",
 		String(entry.year),
 	);
-	const hipHopIntro = getConflictHipHopIntro(conflict, entry.year, lang);
+	const hipHopIntro = getConflictHipHopIntro(conflict, lang);
 
 	return (
 		<details className="pass-it-on-event-disclosure">
@@ -103,6 +103,17 @@ function EventDetails({
 						{labels.wikipedia}
 					</a>
 				)}
+				{conflict.sources?.map((source) => (
+					<a
+						key={source.url}
+						className="pass-it-on-source-link"
+						href={source.url}
+						target="_blank"
+						rel="noreferrer"
+					>
+						{source[lang]}
+					</a>
+				))}
 			</div>
 		</details>
 	);
