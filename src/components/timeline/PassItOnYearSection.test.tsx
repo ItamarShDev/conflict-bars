@@ -1,6 +1,9 @@
+import { existsSync } from "node:fs";
+import { join } from "node:path";
 import { renderToStaticMarkup } from "react-dom/server";
 import { describe, expect, it, vi } from "vitest";
 import { filterYearGroups, getEntriesByYear } from "@/utils/timeline";
+import { israeliConflicts } from "../../../timeline/conflicts";
 import type { EventsTimeline, FileSong } from "../../../timeline/types";
 import { PassItOnYearSection } from "./PassItOnYearSection";
 import { translations } from "./translations";
@@ -71,6 +74,30 @@ function renderYear(lang: "en" | "he", view: "all" | "music" | "history") {
 }
 
 describe("Pass It On year rendering", () => {
+	it("gives every event its own local illustration, including events in the same year", () => {
+		const images = new Set<string>();
+		for (const [year, entries] of getEntriesByYear([], israeliConflicts)) {
+			const html = renderToStaticMarkup(
+				<PassItOnYearSection
+					year={year}
+					entries={entries}
+					lang="en"
+					highlightTerm=""
+					translations={translations.en}
+					sectionRef={null}
+					isActive={false}
+					view="history"
+				/>,
+			);
+			for (const [, src] of html.matchAll(/data-event-image="([^"]+)"/g)) {
+				expect(html).toContain(`src="${src}"`);
+				expect(existsSync(join("public", src)), src).toBe(true);
+				images.add(src);
+			}
+		}
+		expect(images.size).toBe(israeliConflicts.length);
+	});
+
 	it.each(["en", "he"] as const)(
 		"renders all tracks and historical notes with localized structure in %s",
 		(lang) => {

@@ -303,7 +303,10 @@ export function Timeline({
 					id="pass-it-on-chronology"
 					aria-label={t.passItOn.chronologyTitle}
 				>
-					<ScrollyBackdrop selectedYear={selectedYear} />
+					<ScrollyBackdrop
+						selectedYear={selectedYear}
+						yearsRef={yearsContainerRef}
+					/>
 
 					<PassItOnYearSpool
 						years={years}
@@ -355,6 +358,7 @@ export function Timeline({
 				<details>
 					<summary>{t.passItOn.credits}</summary>
 					<div>
+						<p>{t.passItOn.eventArtCredit}</p>
 						<p>{t.passItOn.photoCredit}</p>
 						<a
 							href="https://commons.wikimedia.org/wiki/File:Graffiti_Eilat_street_Tel_Aviv.jpg"

@@ -674,9 +674,6 @@ html[data-theme="boombox"]
 .pass-it-on .pass-it-on-song-actions button:focus-visible {
 	opacity: 1;
 }
-.pass-it-on .pass-it-on-event-tape {
-	position: absolute;
-}
 .pass-it-on .pass-it-on-event-dates {
 	display: inline-flex;
 	flex-wrap: wrap;
@@ -1590,6 +1587,9 @@ html[data-theme="boombox"] .pass-it-on .pass-it-on-no-match button {
 
 .pass-it-on .pass-it-on-scrolly-backdrop-layer[data-active="true"] {
 	opacity: 1;
+	@starting-style {
+		opacity: 0;
+	}
 }
 
 .pass-it-on .pass-it-on-scrolly-backdrop-photo {
@@ -1599,6 +1599,12 @@ html[data-theme="boombox"] .pass-it-on .pass-it-on-no-match button {
 	background-size: cover;
 	filter: grayscale(1) brightness(0.45) contrast(1.1);
 	opacity: 1;
+}
+
+.pass-it-on
+	.pass-it-on-scrolly-backdrop-layer[data-illustrated]
+	.pass-it-on-scrolly-backdrop-photo {
+	filter: saturate(0.55) brightness(0.85);
 }
 
 .pass-it-on .pass-it-on-scrolly-backdrop-wash {
@@ -1878,10 +1884,11 @@ html[data-theme="boombox"] .pass-it-on .pass-it-on-scrolly-backdrop-wash-dark {
 	gap: 1rem;
 }
 .pass-it-on .pass-it-on-event-disclosure {
+	--event-padding: 1.5rem;
 	border-radius: 8px;
 	border: 1px solid var(--pass-rule);
 	background: var(--pass-paper-hi);
-	padding-inline: 1.5rem;
+	padding-inline: var(--event-padding);
 	transition:
 		border-color 0.2s ease,
 		opacity 0.35s ease;
@@ -1890,8 +1897,24 @@ html[data-theme="boombox"] .pass-it-on .pass-it-on-scrolly-backdrop-wash-dark {
 	border-color: var(--vermilion);
 }
 
-.pass-it-on .pass-it-on-event-tape {
-	display: none;
+.pass-it-on .pass-it-on-event-disclosure[data-event-image] > summary {
+	position: relative;
+	isolation: isolate;
+	padding-top: clamp(5rem, 16vw, 8rem);
+}
+
+.pass-it-on-event-art {
+	position: absolute;
+	inset: 0 calc(-1 * var(--event-padding)) auto;
+	height: min(100%, clamp(10rem, 16vw + 5rem, 13rem));
+	z-index: -1;
+	overflow: hidden;
+	border-radius: 7px 7px 0 0;
+	mask-image: linear-gradient(black 0%, #000b 32%, #0002 60%, transparent);
+}
+
+.pass-it-on-event-art img {
+	object-fit: cover;
 }
 
 .pass-it-on .pass-it-on-event-summary strong {
@@ -2116,7 +2139,7 @@ html[data-theme="boombox"] .pass-it-on .pass-it-on-scrolly-backdrop-wash-dark {
 	}
 
 	.pass-it-on .pass-it-on-event-disclosure {
-		padding-inline: 1rem;
+		--event-padding: 1rem;
 	}
 
 	.pass-it-on .pass-it-on-lane {
