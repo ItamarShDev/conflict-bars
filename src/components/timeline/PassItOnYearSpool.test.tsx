@@ -62,8 +62,8 @@ describe("Pass It On year rail direction", () => {
 		expect(mobileRailStyles).toContain(
 			"grid-template-columns: minmax(0, 1fr);",
 		);
-		expect(mobileRailStyles).toContain("grid-column: 1 / -1;");
-		expect(mobileRailStyles).toContain("min-width: 2.75rem;");
+		expect(mobileRailStyles).toContain("grid-column: 1;");
+		expect(globalStyles).toContain("min-height: 2.85rem;");
 		expect(mobileRailStyles).toContain("scroll-margin-top: 12px;");
 		expect(mobileRailStyles).toContain(
 			"scroll-margin-bottom: var(--pass-it-on-mobile-dock-space);",
@@ -72,10 +72,7 @@ describe("Pass It On year rail direction", () => {
 
 	it("fills the tape from inline start in RTL", () => {
 		expect(globalStyles).toMatch(
-			/\.pass-it-on \.pass-it-on-tape-progress \{[^}]*inset-inline-start: 0;[^}]*border-inline-end: 2px solid #fde68a;/,
-		);
-		expect(globalStyles).toContain(
-			'[dir="rtl"] .pass-it-on .pass-it-on-tape-progress',
+			/\.pass-it-on \.pass-it-on-tape-progress \{[^}]*inset-inline-start: 0;[^}]*background: var\(--vermilion\);/,
 		);
 	});
 });

@@ -159,8 +159,7 @@ export function PassItOnYearSection({
 				id={`pass-it-on-year-heading-${year}`}
 				tabIndex={-1}
 			>
-				<span>{year}</span>
-				<span className="pass-it-on-year-reel" aria-hidden="true" />
+				<span className="pass-it-on-year-reel">{year}</span>
 				<span className="pass-it-on-year-track-count">{countLabel}</span>
 			</h2>
 			<div
