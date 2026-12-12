@@ -29,6 +29,40 @@ export const solutionAspirationAnnotations: Record<
 	string,
 	SolutionAspirationAnnotation
 > = {
+	"hatikva 6 (התקווה 6)::שווייה שווייה (shvoye shvoye)": {
+		category: "no_clear_resolution",
+		confidence: "medium",
+		evidenceBasis: "full_lyrics",
+		evidence: "יש צד לאויב",
+		sourceUrl:
+			"https://lyrics.lol/artist/395141-Hatikva-%D7%94%D7%AA%D7%A7%D7%95%D7%95%D7%94-6/lyrics/3650488-Shvoye-Shvoye-%D7%A9%D7%95%D7%95%D7%99%D7%94-%D7%A9%D7%95%D7%95%D7%99%D7%94",
+		rationale: {
+			en: "The song hopes for a return to regular life without saying how the conflict should end.",
+			he: "השיר מייחל לחזרה לשגרה בלי לפרט כיצד לסיים את העימות.",
+		},
+	},
+	"el far3i (الفرعي)::احتواء (ihtiwaa)": {
+		category: "no_clear_resolution",
+		confidence: "medium",
+		evidenceBasis: "full_lyrics",
+		evidence: 'عم بطالبوا بحدود ال "67"..و هذا طلب زهيد',
+		sourceUrl: "https://elfar3i.bandcamp.com/track/ihtiwaa",
+		rationale: {
+			en: "The 1967 lines are presented as a demand made by others, not as the narrator’s proposed settlement.",
+			he: "קווי 1967 מוצגים כדרישה של אחרים ולא כהסדר שמציע הדובר.",
+		},
+	},
+	"el far3i (الفرعي)::في العتمة (fil atmeh / in the dark)": {
+		category: "no_clear_resolution",
+		confidence: "medium",
+		evidenceBasis: "full_lyrics",
+		evidence: "قال كيف بتعيش إذا كل يوم بموت حبيبك",
+		sourceUrl: "https://kalimat.anghami.com/lyrics/1200418772",
+		rationale: {
+			en: "The song mourns loss and division without outlining a political settlement.",
+			he: "השיר מקונן על אובדן ופילוג בלי לפרט הסדר מדיני.",
+		},
+	},
 	"belly (ahmad balshe)::crucifix": {
 		category: "no_clear_resolution",
 		confidence: "high",
