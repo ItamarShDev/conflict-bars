@@ -1,3 +1,4 @@
+import Image from "next/image";
 import type { Ref } from "react";
 import { SongEntry } from "@/components/timeline/SongEntry";
 import type { translations } from "@/components/timeline/translations";
@@ -43,9 +44,22 @@ function EventDetails({
 	const hipHopIntro = getConflictHipHopIntro(conflict, lang);
 
 	return (
-		<details className="pass-it-on-event-disclosure">
+		<details
+			className="pass-it-on-event-disclosure"
+			data-event-image={conflict.backgroundImage}
+		>
 			<summary className="pass-it-on-event-summary">
-				<span className="pass-it-on-event-tape" aria-hidden="true" />
+				{conflict.backgroundImage && (
+					<span className="pass-it-on-event-art">
+						<Image
+							src={conflict.backgroundImage}
+							alt=""
+							fill
+							unoptimized
+							style={{ objectPosition: conflict.cardImagePosition }}
+						/>
+					</span>
+				)}
 				<span className="pass-it-on-event-heading">
 					<strong lang={lang} dir={lang === "he" ? "rtl" : "ltr"}>
 						{title}

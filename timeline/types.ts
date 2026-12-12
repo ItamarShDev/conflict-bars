@@ -2,6 +2,8 @@ export type EventsTimeline = {
 	time: { start: string; end?: string };
 	conflict?: {
 		title: string;
+		backgroundImage?: string;
+		cardImagePosition?: string;
 		title_he?: string; // Hebrew translation
 		reason: string;
 		reason_he?: string; // Hebrew translation

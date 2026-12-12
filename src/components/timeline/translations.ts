@@ -48,6 +48,8 @@ export const translations = {
 			historyOne: "historical note",
 			historyMany: "historical notes",
 			credits: "Image and type credits",
+			eventArtCredit:
+				"The event illustrations are AI-generated interpretations of places and objects associated with each event.",
 			photoCredit:
 				"Street photograph: “Graffiti Eilat street Tel Aviv.jpg” by Nizzan Cohen, own work; cropped and color-treated for this page under CC BY 4.0.",
 			photoSourceLabel: "Photo source and license",
@@ -277,7 +279,9 @@ export const translations = {
 			trackMany: "שירים",
 			historyOne: "הערה היסטורית",
 			historyMany: "הערות היסטוריות",
-			credits: "קרדיט לתמונה ולגופנים",
+			credits: "קרדיטים לתמונות ולגופנים",
+			eventArtCredit:
+				"האיורים המלווים את האירועים נוצרו באמצעות בינה מלאכותית ומציגים פרשנות חזותית למקומות ולחפצים הקשורים לכל אירוע.",
 			photoCredit:
 				"תצלום רחוב: “Graffiti Eilat street Tel Aviv.jpg” מאת Nizzan Cohen, עבודה מקורית; נחתך ועבר טיפול צבע בעמוד זה ברישיון CC BY 4.0.",
 			photoSourceLabel: "מקור התמונה והרישיון",

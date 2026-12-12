@@ -5,6 +5,7 @@ export const israeliConflicts: EventsTimeline[] = [
 		time: { start: "1991-03-01", end: "1993-09-13" },
 		conflict: {
 			title: "First Intifada (Continuation)",
+			backgroundImage: "/pass-it-on/events/strike.webp",
 			title_he: "האינתיפאדה הראשונה (המשך)",
 			reason:
 				"Palestinian uprising against Israeli occupation continued from late 1980s",
@@ -24,6 +25,7 @@ export const israeliConflicts: EventsTimeline[] = [
 		time: { start: "1993-09-13", end: "2000-09-28" },
 		conflict: {
 			title: "Oslo Peace Process Period",
+			backgroundImage: "/pass-it-on/events/oslo.webp",
 			title_he: "תקופת תהליך השלום של אוסלו",
 			reason:
 				"Period of relative calm following Oslo Accords with ongoing peace negotiations",
@@ -43,6 +45,7 @@ export const israeliConflicts: EventsTimeline[] = [
 		time: { start: "1994-02-25", end: "1994-04-13" },
 		conflict: {
 			title: "Hebron Massacre and Subsequent Bombings",
+			backgroundImage: "/pass-it-on/events/hebron.webp",
 			title_he: "טבח מערת המכפלה והפיגועים בעקבותיו",
 			reason:
 				"Hamas said its deadly April bombing in Afula was retaliation for the Hebron massacre.",
@@ -78,6 +81,7 @@ export const israeliConflicts: EventsTimeline[] = [
 		time: { start: "1996-09-24", end: "1996-09-27" },
 		conflict: {
 			title: "Western Wall Tunnel Clashes",
+			backgroundImage: "/pass-it-on/events/western-wall-tunnel.webp",
 			title_he: "אירועי מנהרת הכותל",
 			reason:
 				"Israel opened a new exit from the Western Wall Tunnel in Jerusalem's Old City.",
@@ -108,6 +112,8 @@ export const israeliConflicts: EventsTimeline[] = [
 		time: { start: "2000-09-28", end: "2005-02-08" },
 		conflict: {
 			title: "Second Intifada (Al-Aqsa Intifada)",
+			backgroundImage: "/pass-it-on/events/al-aqsa.webp",
+			cardImagePosition: "center 20%",
 			title_he: "האינתיפאדה השנייה (אינתיפאדת אל-אקצא)",
 			reason:
 				"Palestinian uprising triggered by Ariel Sharon's visit to Temple Mount",
@@ -127,6 +133,7 @@ export const israeliConflicts: EventsTimeline[] = [
 		time: { start: "2000-10-01", end: "2000-10-08" },
 		conflict: {
 			title: "October 2000 Protests in Israel",
+			backgroundImage: "/pass-it-on/events/october-protests.webp",
 			title_he: "אירועי אוקטובר 2000",
 			reason:
 				"Palestinian citizens of Israel protested in solidarity with Palestinians in the West Bank and Gaza at the start of the Second Intifada.",
@@ -158,6 +165,7 @@ export const israeliConflicts: EventsTimeline[] = [
 		time: { start: "2002-03-29", end: "2002-04-21" },
 		conflict: {
 			title: "Operation Defensive Shield",
+			backgroundImage: "/pass-it-on/events/ramallah.webp",
 			title_he: "מבצע חומת מגן",
 			reason:
 				"Israel launched the offensive after a Hamas suicide bombing killed civilians at a Passover gathering in Netanya.",
@@ -184,6 +192,8 @@ export const israeliConflicts: EventsTimeline[] = [
 		time: { start: "2005-02-09", end: "2006-01-01" },
 		conflict: {
 			title: "Israeli Disengagement from Gaza",
+			backgroundImage: "/pass-it-on/events/disengagement.webp",
+			cardImagePosition: "center 65%",
 			title_he: "ההתנתקות הישראלית מרצועת עזה",
 			reason: "Israel unilaterally withdrew from Gaza Strip settlements",
 			reason_he: "ישראל נסוגה באופן חד-צדדי מההתנחלויות ברצועת עזה",
@@ -203,6 +213,7 @@ export const israeliConflicts: EventsTimeline[] = [
 		time: { start: "2006-06-25", end: "2006-11-26" },
 		conflict: {
 			title: "2006 Gaza Escalation (Operation Summer Rains)",
+			backgroundImage: "/pass-it-on/events/gaza-power.webp",
 			title_he: "ההסלמה בעזה ב־2006 (מבצע גשמי קיץ)",
 			reason:
 				"Palestinian armed groups carried out a cross-border attack near Kerem Shalom, killing two Israeli soldiers and capturing Gilad Shalit. Two Palestinian fighters were also killed.",
@@ -234,6 +245,7 @@ export const israeliConflicts: EventsTimeline[] = [
 		time: { start: "2006-07-12", end: "2006-08-14" },
 		conflict: {
 			title: "2006 Lebanon War (Second Lebanon War)",
+			backgroundImage: "/pass-it-on/events/beirut.webp",
 			title_he: "מלחמת לבנון השנייה",
 			reason:
 				"Hezbollah cross-border raid and rocket attacks led to Israeli military operation",
@@ -254,6 +266,7 @@ export const israeliConflicts: EventsTimeline[] = [
 		time: { start: "2007-06-09", end: "2007-06-15" },
 		conflict: {
 			title: "Fatah–Hamas Fighting and Hamas Takeover of Gaza",
+			backgroundImage: "/pass-it-on/events/gaza-takeover.webp",
 			title_he: "הלחימה בין פת״ח לחמאס והשתלטות חמאס על עזה",
 			reason:
 				"Armed forces loyal to Fatah and Hamas fought for control of Gaza after a Palestinian unity government failed to resolve their rivalry.",
@@ -285,6 +298,8 @@ export const israeliConflicts: EventsTimeline[] = [
 		time: { start: "2008-12-27", end: "2009-01-18" },
 		conflict: {
 			title: "Operation Cast Lead (Gaza War)",
+			backgroundImage: "/pass-it-on/events/gaza-coast.webp",
+			cardImagePosition: "center 68%",
 			title_he: "מבצע עופרת יצוקה (מלחמת עזה)",
 			reason:
 				"Israeli military operation in response to Hamas rocket fire from Gaza",
@@ -305,6 +320,7 @@ export const israeliConflicts: EventsTimeline[] = [
 		time: { start: "2012-11-14", end: "2012-11-21" },
 		conflict: {
 			title: "Operation Pillar of Defense",
+			backgroundImage: "/pass-it-on/events/gaza-rooftops.webp",
 			title_he: "מבצע עמוד ענן",
 			reason:
 				"Israeli operation against Hamas in response to rocket attacks from Gaza",
@@ -325,6 +341,7 @@ export const israeliConflicts: EventsTimeline[] = [
 		time: { start: "2014-07-08", end: "2014-08-26" },
 		conflict: {
 			title: "Operation Protective Edge (2014 Gaza War)",
+			backgroundImage: "/pass-it-on/events/shujaiya.webp",
 			title_he: "מבצע צוק איתן (מלחמת עזה 2014)",
 			reason:
 				"Israeli operation against Hamas following rocket attacks and tunnel discoveries",
@@ -345,6 +362,7 @@ export const israeliConflicts: EventsTimeline[] = [
 		time: { start: "2015-10-01", end: "2016-03-31" },
 		conflict: {
 			title: "2015–16 Wave of Attacks and Clashes (First Six Months)",
+			backgroundImage: "/pass-it-on/events/damascus-gate.webp",
 			title_he: "גל הפיגועים והעימותים ב־2015–2016 (ששת החודשים הראשונים)",
 			reason:
 				"Tensions in Jerusalem's Old City intensified in September 2015, and clashes spread across the West Bank and Israel in October.",
@@ -376,6 +394,8 @@ export const israeliConflicts: EventsTimeline[] = [
 		time: { start: "2018-03-30", end: "2019-12-31" },
 		conflict: {
 			title: "Great March of Return",
+			backgroundImage: "/pass-it-on/events/march-of-return.webp",
+			cardImagePosition: "center 65%",
 			title_he: "צעדת השיבה הגדולה",
 			reason:
 				"Palestinian protests along Gaza-Israel border leading to violent clashes",
@@ -397,6 +417,7 @@ export const israeliConflicts: EventsTimeline[] = [
 		time: { start: "2019-05-03", end: "2019-05-06" },
 		conflict: {
 			title: "May 2019 Gaza Escalation",
+			backgroundImage: "/pass-it-on/events/southern-bus-stop.webp",
 			title_he: "ההסלמה בעזה במאי 2019",
 			reason:
 				"Fighting intensified after two Israeli soldiers were wounded near the Gaza perimeter and an Israeli strike killed two Hamas members.",
@@ -423,6 +444,7 @@ export const israeliConflicts: EventsTimeline[] = [
 		time: { start: "2021-05-10", end: "2021-05-21" },
 		conflict: {
 			title: "Operation Guardian of the Walls",
+			backgroundImage: "/pass-it-on/events/sheikh-jarrah.webp",
 			title_he: "מבצע שומר החומות",
 			reason:
 				"Israeli operation against Hamas following rocket barrages and Jerusalem tensions",
@@ -443,6 +465,7 @@ export const israeliConflicts: EventsTimeline[] = [
 		time: { start: "2023-07-03", end: "2023-07-05" },
 		conflict: {
 			title: "July 2023 Israeli Operation in Jenin",
+			backgroundImage: "/pass-it-on/events/jenin.webp",
 			title_he: "המבצע הישראלי בג׳נין ביולי 2023",
 			reason:
 				"Israel launched a large-scale operation targeting Palestinian armed groups in Jenin after weeks of escalating violence in the northern West Bank.",
@@ -474,6 +497,8 @@ export const israeliConflicts: EventsTimeline[] = [
 		time: { start: "2023-10-07" },
 		conflict: {
 			title: "Operation Swords of Iron (2023 Israel-Hamas War)",
+			backgroundImage: "/pass-it-on/events/october-seven.webp",
+			cardImagePosition: "center 29%",
 			title_he: "מבצע חרבות ברזל (מלחמת ישראל-חמאס 2023)",
 			reason:
 				"Hamas attack on Israel led to major Israeli military operation in Gaza",
@@ -494,6 +519,7 @@ export const israeliConflicts: EventsTimeline[] = [
 		time: { start: "2023-10-08", end: "2024-11-27" },
 		conflict: {
 			title: "Israel–Hezbollah Fighting (2023–24)",
+			backgroundImage: "/pass-it-on/events/northern-border.webp",
 			title_he: "הלחימה בין ישראל לחזבאללה (2023–2024)",
 			reason:
 				"Hezbollah began firing at Israeli military positions on October 8, 2023, saying it was acting in solidarity with Palestinians. Israel returned fire.",
@@ -530,6 +556,7 @@ export const israeliConflicts: EventsTimeline[] = [
 		time: { start: "2025-06-13", end: "2025-06-24" },
 		conflict: {
 			title: "Israel–Iran Twelve-Day War",
+			backgroundImage: "/pass-it-on/events/tehran.webp",
 			title_he: "מלחמת שנים־עשר הימים בין ישראל לאיראן",
 			reason:
 				"Israel launched a major offensive against Iran on June 13. Iran responded with strikes against Israel.",
