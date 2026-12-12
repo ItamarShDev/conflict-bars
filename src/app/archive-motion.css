@@ -1,0 +1,444 @@
+/* The cover plays once on load. Hovering the tape or shuffle cues it again. */
+@media (prefers-reduced-motion: no-preference) {
+	html:has(.pass-it-on-hero) {
+		scroll-behavior: smooth;
+	}
+	.pass-it-on {
+		--spring: cubic-bezier(0.2, 1.55, 0.35, 1);
+	}
+	.pass-it-on-title span {
+		--stamp-width: 1.08;
+		animation: stamp 480ms 70ms both;
+	}
+	.pass-it-on-title span:last-child {
+		animation-delay: 210ms;
+	}
+	.archive-art {
+		animation: slide-up 450ms both;
+	}
+	.archive-tape {
+		animation: tape-drop 740ms 100ms both;
+		transition:
+			rotate 440ms var(--spring),
+			scale 440ms var(--spring);
+	}
+	.archive-sparks {
+		stroke-dasharray: 1;
+		animation: sparks 600ms 470ms;
+	}
+	/* Leave the photographed rims and their lighting in place. Only the
+	   six teeth inside each opening turn around the hub's fixed center. */
+	.archive-hub {
+		--plastic: #efdfc6;
+		position: absolute;
+		left: calc(279 / 980 * 100%);
+		top: calc(347 / 624 * 100%);
+		width: calc(110 / 980 * 100%);
+		aspect-ratio: 1;
+		translate: -50% -50%;
+		border-radius: 50%;
+		background: radial-gradient(
+			circle closest-side,
+			#0a0908 87%,
+			var(--plastic) 91%
+		);
+	}
+	.archive-hub:last-child {
+		left: calc(703 / 980 * 100%);
+		top: calc(291 / 624 * 100%);
+		--tooth-offset: 8deg;
+	}
+	.archive-hub::before {
+		content: "";
+		position: absolute;
+		inset: 0;
+		border-radius: 50%;
+		background: repeating-conic-gradient(
+			from var(--tooth-offset, -22deg),
+			transparent,
+			var(--plastic) 2deg 16deg,
+			transparent 18deg 60deg
+		);
+		mask-image: radial-gradient(
+			circle closest-side,
+			transparent 66%,
+			black 70%
+		);
+		animation: roll-tape 4.3s 400ms cubic-bezier(0.25, 0, 0.65, 1);
+		/* Add the hover turn to the current angle instead of restarting playback. */
+		transition: transform 1.6s ease-in-out;
+	}
+	.archive-intro {
+		animation: slide-up 380ms 240ms both;
+	}
+	.archive-brand path {
+		transform-origin: center;
+		animation: beat 380ms ease-in-out 10 alternate;
+	}
+	.archive-brand path:nth-child(even) {
+		animation-delay: -230ms;
+	}
+	.archive-brand path:nth-child(3n) {
+		animation-duration: 270ms;
+	}
+	.archive-actions > :active {
+		scale: 0.94;
+	}
+	.archive-actions a:is(:hover, :focus-visible) svg {
+		animation: bounce 420ms var(--spring) 2;
+	}
+	.archive-actions button:is(:hover, :focus-visible) svg {
+		animation: wind 450ms var(--spring);
+	}
+	.archive-cover:has(.archive-actions button:focus-visible) .archive-tape,
+	.archive-art:active .archive-tape {
+		rotate: 5deg;
+		scale: 1.06;
+	}
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+	.archive-cover:has(.archive-art:hover, .archive-actions button:hover) {
+		.archive-tape {
+			rotate: 5deg;
+			scale: 1.06;
+		}
+		.archive-hub::before {
+			transform: rotate(-1turn);
+		}
+		.archive-sparks {
+			animation: sparks 600ms 2;
+		}
+	}
+}
+@keyframes stamp {
+	from {
+		transform: scale(var(--stamp-width, 1.55), 1.55) rotate(-8deg);
+		opacity: 0;
+	}
+	50% {
+		transform: scale(0.91) rotate(2deg);
+		opacity: 1;
+	}
+	75% {
+		transform: scale(1.04) rotate(-1deg);
+	}
+}
+@keyframes tape-drop {
+	from {
+		transform: translateY(-32%) scale(1.32) rotate(19deg);
+		opacity: 0;
+	}
+	45% {
+		transform: translateY(3%) scale(0.94) rotate(-5deg);
+		opacity: 1;
+	}
+	68% {
+		transform: translateY(-4%) rotate(3deg);
+	}
+	86% {
+		transform: rotate(-1deg);
+	}
+}
+@keyframes sparks {
+	from {
+		opacity: 1;
+		stroke-dashoffset: 1;
+	}
+	40% {
+		opacity: 1;
+		stroke-dashoffset: 0;
+	}
+	to {
+		opacity: 0;
+		stroke-dashoffset: -1;
+	}
+}
+@keyframes wind {
+	to {
+		rotate: 1turn;
+	}
+}
+@keyframes roll-tape {
+	to {
+		rotate: 2turn;
+	}
+}
+@keyframes beat {
+	to {
+		scale: 1 0.3;
+	}
+}
+@keyframes bounce {
+	50% {
+		translate: 0 25%;
+	}
+}
+@keyframes slide-up {
+	from {
+		transform: translateY(1.6rem);
+		opacity: 0;
+	}
+}
+
+/* A brief tape leader over the jump to the selected track. */
+.archive-fast-forward {
+	display: none;
+}
+@media (prefers-reduced-motion: no-preference) {
+	.archive-fast-forward[data-year] {
+		position: fixed;
+		z-index: 50;
+		inset: 0;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		gap: 0.15em;
+		overflow: clip;
+		pointer-events: none;
+		visibility: hidden;
+		background: var(--vermilion) url("/pass-it-on/grain.webp");
+		background-blend-mode: soft-light;
+		color: #141412;
+		font: 900 min(24vw, 40vh) / 1 var(--archive-display);
+		animation: tape-wipe 680ms cubic-bezier(0.6, 0, 0.85, 0.5) forwards;
+	}
+	.archive-fast-forward::before {
+		content: "";
+		width: 0.78em;
+		height: 0.52em;
+		clip-path: polygon(
+			0 0,
+			50% 50%,
+			50% 0,
+			100% 50%,
+			50% 100%,
+			50% 50%,
+			0 100%
+		);
+		background: currentColor;
+		animation: fast-forward 220ms ease-out 3;
+	}
+	.archive-fast-forward::after {
+		content: attr(data-year);
+		transform: skew(-10deg);
+		text-shadow: -0.03em 0.025em #fff3d7;
+		animation: stamp 360ms;
+	}
+}
+@keyframes fast-forward {
+	from {
+		translate: -35% 0;
+		opacity: 0.2;
+	}
+}
+@keyframes tape-wipe {
+	0%,
+	56% {
+		visibility: visible;
+		clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+	}
+	to {
+		visibility: hidden;
+		clip-path: polygon(120% 0, 120% 0, 100% 100%, 100% 100%);
+	}
+}
+
+@media (prefers-reduced-motion: no-preference) {
+	.pass-it-on-year-button[aria-pressed="true"],
+	.stats-tabs a.active {
+		animation: punch 340ms var(--spring);
+	}
+	.pass-it-on-chronology:target .pass-it-on-spectrum-pill {
+		animation: punch 460ms var(--spring);
+	}
+	.pass-it-on-chronology:target .pass-it-on-spectrum-pill:nth-child(2) {
+		animation-delay: 60ms;
+	}
+	.pass-it-on-chronology:target .pass-it-on-spectrum-pill:last-child {
+		animation-delay: 120ms;
+	}
+	.pass-it-on-disclosure-mark {
+		transition: rotate 350ms var(--spring);
+	}
+	details[open] .pass-it-on-disclosure-mark {
+		rotate: 180deg;
+	}
+	details[open] > :is(.pass-it-on-song-content, .pass-it-on-event-content) {
+		animation: unfold 300ms ease-out;
+	}
+	.pass-it-on-song-disclosure[open] .pass-it-on-track-number {
+		animation: punch 400ms var(--spring);
+	}
+	.pass-it-on-chart-title,
+	.pass-it-on-chart-content {
+		animation: slide-up 340ms ease-out;
+	}
+}
+@keyframes punch {
+	from {
+		transform: scale(0.75) rotate(-6deg);
+	}
+}
+@keyframes unfold {
+	from {
+		opacity: 0;
+		clip-path: inset(0 0 80%);
+		translate: 0 -0.8rem;
+	}
+	to {
+		clip-path: inset(0);
+	}
+}
+
+/* The scroll and load animations run on separate layers so a scroll never
+   restarts the entrance or cancels a hover already in progress. */
+@supports (animation-timeline: scroll()) {
+	@media (prefers-reduced-motion: no-preference) {
+		.archive-art > img {
+			animation: skyline-recede linear both;
+		}
+		.archive-tape-sleeve {
+			animation: tape-lift linear both;
+		}
+		.archive-hub {
+			animation: wind linear both;
+		}
+		.archive-art > img,
+		.archive-tape-sleeve,
+		.archive-hub {
+			animation-timeline: scroll(root block);
+			animation-range: 0px clamp(24rem, 46vw, 42rem);
+		}
+		.archive-ribbon {
+			view-timeline-name: --ribbon;
+		}
+		.archive-ribbon-trace {
+			animation: tape-trace linear both;
+			animation-timeline: --ribbon;
+			animation-range: entry 0% exit 100%;
+		}
+	}
+}
+@keyframes skyline-recede {
+	to {
+		transform: translateY(9%) scale(0.8);
+		opacity: 0.38;
+	}
+}
+@keyframes tape-lift {
+	to {
+		transform: translateY(10%) rotate(9deg) scale(1.2);
+	}
+}
+@keyframes tape-trace {
+	from {
+		stroke-dashoffset: 0.16;
+	}
+	to {
+		stroke-dashoffset: -0.92;
+	}
+}
+
+/* The record turns under a fixed reflection, behind the timeline. */
+.archive-vinyl {
+	position: absolute;
+	top: 52%;
+	inset-inline-end: -14%;
+	width: 40%;
+	aspect-ratio: 1;
+	translate: 0 -50%;
+	border-radius: 50%;
+	box-shadow: 0 1rem 3rem #0009;
+	opacity: 0.72;
+}
+.archive-vinyl::before,
+.archive-vinyl::after {
+	content: "";
+	position: absolute;
+	inset: 0;
+	border-radius: inherit;
+}
+.archive-vinyl::before {
+	background: url("/pass-it-on/vinyl.webp") center / cover;
+	rotate: var(--record-angle, 0deg);
+}
+.archive-vinyl::after {
+	background: repeating-conic-gradient(
+		from 15deg,
+		transparent,
+		#ffddae38 24deg,
+		transparent 52deg 180deg
+	);
+	mask-image: radial-gradient(circle closest-side, transparent 34%, black 36%);
+}
+@media (max-width: 1000px) {
+	.archive-vinyl {
+		width: 72%;
+		inset-inline-end: -33%;
+		opacity: 0.4;
+	}
+}
+
+@supports (animation-timeline: view()) {
+	@media (prefers-reduced-motion: no-preference) {
+		.pass-it-on-year-spool {
+			view-timeline-name: --year;
+		}
+		.pass-it-on-year-reel {
+			animation: year-cut linear both;
+			animation-timeline: --year;
+			animation-range: entry 0% cover 38%;
+		}
+		.pass-it-on-year-spool::before,
+		.pass-it-on-year-spool::after {
+			animation: waveform linear both;
+			animation-timeline: --year;
+			animation-range: entry 0% cover 48%;
+		}
+		:is(.pass-it-on-song-disclosure, .pass-it-on-event-disclosure):not(
+				[open]
+			):not(:focus-within) {
+			animation: sleeve-in linear both;
+			animation-timeline: view(block);
+		}
+	}
+}
+@keyframes year-cut {
+	from {
+		transform: translateY(25%) scale(0.72) skew(-14deg);
+	}
+	72% {
+		transform: scale(1.06) skew(3deg);
+	}
+}
+@keyframes waveform {
+	from {
+		clip-path: inset(0 100% 0 0);
+		transform: scaleY(0.15);
+	}
+	65% {
+		transform: scaleY(1.28);
+	}
+	to {
+		clip-path: inset(0);
+	}
+}
+@keyframes sleeve-in {
+	0% {
+		opacity: 0.25;
+		translate: var(--slide, 0) 0;
+		rotate: var(--slant, 0deg);
+		scale: 0.94;
+	}
+	16%,
+	88% {
+		opacity: 1;
+		translate: 0;
+		rotate: 0deg;
+		scale: 1;
+	}
+	100% {
+		opacity: 0.35;
+		scale: 0.96;
+	}
+}

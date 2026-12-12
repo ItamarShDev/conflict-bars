@@ -1,4 +1,6 @@
 @import "tailwindcss";
+@import "./archive-cover.css";
+@import "./archive-motion.css";
 
 /* min-height, not height: with height: 100% the root box is one viewport tall,
    so body's propagated background tiles once per viewport down the page. */
@@ -102,12 +104,12 @@ html[data-theme="boombox"] {
 	--color-muted-foreground: #b8b0a2;
 	--color-control-muted: #b8b0a2;
 	--color-muted: #393631;
-	--color-accent: #f2c94c;
-	--color-accent-hover: #d4ad3a;
-	--color-border: #f2c94c;
+	--color-accent: #ff5735;
+	--color-accent-hover: #ff7356;
+	--color-border: #ff5735;
 	--color-control-background: #111111;
 	--color-control-foreground: #edeae3;
-	--color-control-border: #f2c94c;
+	--color-control-border: #ff5735;
 	--color-leaning-left: #e63946;
 	--color-leaning-right: #2563eb;
 	--color-leaning-center: #f59e0b;
@@ -128,7 +130,8 @@ html[data-theme="boombox"] body {
 html[data-theme="boombox"] .pass-it-on-dialog {
 	border-radius: 14px;
 	border: 1px solid rgb(255 246 226 / 16%);
-	background: rgb(19 16 13 / 98%);
+	background: #191917;
+	font-family: var(--font-geist-sans), var(--font-heebo), sans-serif;
 	box-shadow:
 		0 1px 0 rgb(255 246 226 / 8%) inset,
 		0 28px 70px rgb(0 0 0 / 65%);
@@ -144,13 +147,6 @@ html[data-theme="boombox"] .pass-it-on-dialog select {
 	border-width: 1px;
 	border-color: rgb(255 246 226 / 18%);
 }
-html[data-theme="boombox"] .pass-it-on-dialog .glass-card {
-	border-radius: 8px;
-	border-width: 1px;
-	border-color: rgb(255 246 226 / 14%);
-	box-shadow: none;
-}
-
 html[data-theme="boombox"] h1,
 html[data-theme="boombox"] h2,
 html[data-theme="boombox"] h3 {
@@ -174,6 +170,18 @@ html[data-theme="boombox"] h3 {
 	.glass-card {
 		box-shadow: 6px 6px 0 rgba(0, 0, 0, 0.1);
 	}
+}
+
+html[data-theme="boombox"] .pass-it-on-dialog h2 {
+	font:
+		800 1.4rem / 1.2 var(--font-geist-sans),
+		var(--font-heebo),
+		sans-serif;
+}
+html[data-theme="boombox"]
+	.pass-it-on-dialog
+	:is(input, textarea, select):focus {
+	border-color: var(--color-accent);
 }
 
 /* Newspaper clipping — events. Square, ruled, tinted by the event color. */
@@ -427,65 +435,11 @@ html[data-theme="boombox"] h3 {
 	font-weight: 400;
 	font-display: swap;
 }
-.pass-it-on .pass-it-on-hero-inner {
-	position: relative;
-	z-index: 1;
-	display: grid;
-	min-height: inherit;
-	align-items: center;
-	margin-inline: auto;
-}
-.pass-it-on .pass-it-on-hero-copy {
-	position: relative;
-	z-index: 2;
-}
-.pass-it-on .pass-it-on-title {
-	margin: 0;
-	font-family: "Pass It On Serif", Georgia, serif;
-	font-size: clamp(4rem, 8vw, 7rem);
-	font-weight: 400;
-	letter-spacing: -0.055em;
-	line-height: 0.8;
-}
-.pass-it-on .pass-it-on-title span + span {
-	margin-top: 0.08em;
-	font-style: italic;
-}
-html[data-theme="boombox"] .pass-it-on .pass-it-on-title span + span {
-	color: #f0cf67;
-}
-.pass-it-on .pass-it-on-hero-art {
-	position: relative;
-	margin-inline: auto;
-}
-.pass-it-on .pass-it-on-j-card {
-	line-height: 1.5;
-}
-.pass-it-on .pass-it-on-j-card p + p {
-	font-weight: 600;
-}
-.pass-it-on .pass-it-on-hero-ribbon {
-	position: absolute;
-	z-index: 0;
-	width: 100%;
-	height: 100%;
-	inset: 0;
-	overflow: visible;
-	pointer-events: none;
-}
-.pass-it-on .pass-it-on-hero-ribbon path:first-child,
-.pass-it-on .pass-it-on-hero-ribbon-stitch {
-	fill: none;
-	vector-effect: non-scaling-stroke;
-}
-.pass-it-on .pass-it-on-ribbon-narrow {
-	display: none;
-}
 .pass-it-on .pass-it-on-chronology {
 	position: relative;
 	padding: clamp(3.5rem, 7vw, 6rem) clamp(1rem, 5vw, 5rem) 5rem;
 	background: var(--pass-paper);
-	scroll-margin-top: calc(var(--pass-it-on-sticky-offset, 0px) + 1rem);
+	scroll-margin-top: 0;
 }
 .pass-it-on .pass-it-on-chronology-header {
 	margin: 0 auto 2rem;
@@ -506,11 +460,6 @@ html[data-theme="boombox"] .pass-it-on .pass-it-on-title span + span {
 	padding: 0.75rem 0.9rem;
 	font-size: 1rem;
 }
-.pass-it-on .pass-it-on-search-input:focus-visible,
-.pass-it-on button:focus-visible,
-.pass-it-on a:focus-visible,
-.pass-it-on .pass-it-on-view-control button:focus-visible,
-.pass-it-on .pass-it-on-rail-arrow:focus-visible,
 .pass-it-on .pass-it-on-search-filter > div:last-child {
 	margin-top: 0.75rem;
 }
@@ -552,25 +501,13 @@ html[data-theme="boombox"] .pass-it-on .pass-it-on-title span + span {
 	backdrop-filter: blur(12px);
 	padding: 0.55rem clamp(0.75rem, 3vw, 2rem);
 }
-.pass-it-on .pass-it-on-rail-controls {
-	display: flex;
-	align-items: center;
-	gap: 0.45rem;
-}
+
 .pass-it-on .pass-it-on-rail-year-row {
 	display: flex;
 	min-width: 0;
 	align-items: center;
 }
-.pass-it-on .pass-it-on-rail-arrow {
-	font-weight: 800;
-}
-.pass-it-on .pass-it-on-rail-arrow {
-	width: 2.65rem;
-	font-size: 1.5rem;
-	line-height: 1;
-}
-.pass-it-on .pass-it-on-rail-arrow:disabled,
+
 .pass-it-on .pass-it-on-rail-years {
 	display: flex;
 	flex: 1 1 auto;
@@ -621,16 +558,6 @@ html[data-theme="boombox"] .pass-it-on .pass-it-on-title span + span {
 	margin: 0 auto;
 	border-bottom: 1px solid var(--pass-rule);
 }
-.pass-it-on .pass-it-on-year-spool {
-	display: flex;
-	width: fit-content;
-	align-items: center;
-}
-.pass-it-on .pass-it-on-year-spool > span:first-child {
-	display: grid;
-	place-items: center;
-	font-variant-numeric: tabular-nums;
-}
 .pass-it-on .pass-it-on-year-columns {
 	display: grid;
 }
@@ -676,7 +603,6 @@ html[data-theme="boombox"] .pass-it-on .pass-it-on-title span + span {
 }
 .pass-it-on .pass-it-on-song-summary,
 .pass-it-on .pass-it-on-event-summary {
-	position: relative;
 	display: flex;
 	align-items: center;
 	cursor: pointer;
@@ -904,182 +830,34 @@ html[data-theme="boombox"] .pass-it-on .pass-it-on-title span + span {
 	background: var(--pass-paper);
 	padding-block-end: var(--pass-it-on-mobile-dock-space);
 	color: var(--pass-ink);
-	font-family: Arial, Helvetica, sans-serif;
+	font-family: var(--archive-sans);
 }
 html[data-theme="boombox"] .pass-it-on {
-	--pass-sky: #14272b;
+	--pass-sky: #10100f;
 	--pass-ink: #f4eee1;
-	--pass-paper: #202b2b;
-	--pass-paper-hi: #273332;
+	--pass-paper: #10100f;
+	--pass-paper-hi: #1c1c1b;
 	--pass-muted: #d0c6b3;
-	--pass-yellow: #e6c658;
+	--pass-yellow: var(--vermilion);
 	--pass-blue: #a7c4e6;
 	--pass-note: #263b42;
 	--pass-note-tape: rgb(230 198 88 / 82%);
-	--pass-rule: rgb(244 238 225 / 24%);
-}
-.pass-it-on .pass-it-on-utility-row {
-	position: relative;
-	z-index: 10;
-	display: flex;
-	min-height: 3.25rem;
-	align-items: center;
-	justify-content: flex-end;
-	border: 0;
-	background: var(--pass-sky);
-	padding: 0.4rem clamp(1rem, 5vw, 3.5rem);
-}
-.pass-it-on .pass-it-on-utility-controls {
-	display: flex;
-	flex-wrap: wrap;
-	align-items: center;
-	justify-content: flex-end;
-	gap: 0.4rem;
-}
-.pass-it-on .pass-it-on-utility-button,
-.pass-it-on .pass-it-on-utility-row a {
-	display: inline-flex;
-	min-width: 2.75rem;
-	min-height: 2.75rem;
-	flex: 0 0 auto;
-	align-items: center;
-	justify-content: center;
-	border: 1px solid rgb(74 58 40 / 35%);
-	border-radius: 999px;
-	background: var(--pass-paper-hi);
-	box-shadow: none;
-	color: var(--pass-ink);
-	font-size: 0.78rem;
-	font-weight: 700;
-	padding: 0 0.8rem;
-	text-decoration: none;
-	transform: none;
-	animation: none;
-}
-.pass-it-on .pass-it-on-help-button {
-	width: 3rem;
-	padding: 0;
-}
-
-.pass-it-on .pass-it-on-theme-switch:focus-visible {
-	outline: 3px solid var(--pass-blue);
-	outline-offset: 3px;
-}
-
-.pass-it-on .pass-it-on-theme-switch {
-	position: relative;
-	display: inline-flex;
-	width: 3.5rem;
-	height: 2.75rem;
-	flex: 0 0 auto;
-	align-items: center;
-	justify-content: center;
-	border: 0;
-	border-radius: 999px;
-	background: transparent;
-	color: var(--pass-ink);
-	padding: 0;
-	cursor: pointer;
-}
-
-.pass-it-on .pass-it-on-theme-track {
-	display: flex;
-	width: 3.5rem;
-	height: 3rem;
-	align-items: center;
-	justify-content: space-between;
-	border: 1px solid var(--pass-rule);
-	border-radius: 999px;
-	background: var(--pass-paper-hi);
-	padding: 0.2rem;
-}
-
-.pass-it-on .pass-it-on-theme-track-icon {
-	width: 1rem;
-	height: 1rem;
-	color: var(--pass-muted);
-}
-
-.pass-it-on .pass-it-on-utility-button,
-.pass-it-on .pass-it-on-theme-switch,
-.pass-it-on .pass-it-on-theme-track {
-	box-sizing: border-box;
-	height: 3rem;
-	min-height: 3rem;
-}
-
-.pass-it-on .pass-it-on-theme-thumb {
-	position: absolute;
-	top: 50%;
-	left: 0.25rem;
-	display: grid;
-	width: 2rem;
-	height: 2rem;
-	place-items: center;
-	border-radius: 999px;
-	background: var(--pass-yellow);
-	box-shadow: 0 1px 3px rgb(43 36 29 / 22%);
-	color: #342f28;
-	transform: translateY(-50%);
-	transition: transform 180ms ease;
-}
-
-.pass-it-on
-	.pass-it-on-theme-switch[aria-checked="true"]
-	.pass-it-on-theme-thumb {
-	transform: translate(1rem, -50%);
-}
-
-.pass-it-on .pass-it-on-theme-thumb-icon {
-	width: 1rem;
-	height: 1rem;
+	--pass-rule: rgb(244 238 225 / 18%);
 }
 
 .pass-it-on .pass-it-on-chart-intro {
-	position: relative;
-	overflow: hidden;
-	background: var(--pass-sky);
-	color: var(--pass-ink);
-	padding: clamp(1.75rem, 4vw, 3.25rem) clamp(1rem, 5vw, 3.5rem);
+	width: var(--archive-width);
+	margin: auto;
+	padding-block: clamp(1.5rem, 3.5vw, 3.5rem) 0.5rem;
 }
-
-.pass-it-on .pass-it-on-chart-intro::after {
-	position: absolute;
-	top: 1.5rem;
-	inset-inline-end: clamp(1rem, 5vw, 3.5rem);
-	width: 4.5rem;
-	height: 0.8rem;
-	background: var(--pass-yellow);
-	content: "";
-	opacity: 0.9;
-	transform: rotate(4deg);
+.pass-it-on h1.pass-it-on-chart-title {
+	font: 900 clamp(2.6rem, 6vw, 5rem) / 1 var(--archive-display);
+	letter-spacing: -0.02em;
+	text-transform: uppercase;
+	mask-image: url("/pass-it-on/ink.webp");
 }
-
-.pass-it-on .pass-it-on-chart-title {
-	max-width: 18ch;
-	margin: 0;
-	color: var(--pass-ink);
-	font-family: "Pass It On Serif", Georgia, serif;
-	font-size: clamp(2.5rem, 5vw, 4.5rem);
-	font-weight: 400;
-	letter-spacing: -0.035em;
-	line-height: 0.98;
-}
-
-.pass-it-on.pass-it-on-chart-page[dir="rtl"] .pass-it-on-chart-title {
-	font-family: "Pass It On Hebrew", cursive;
-	font-size: clamp(2.5rem, 5vw, 4.25rem);
-	letter-spacing: 0;
-	line-height: 1.15;
-}
-
-.pass-it-on .pass-it-on-chart-subtitle {
-	max-width: 54rem;
-	margin: 0.7rem 0 0;
-	color: var(--pass-muted);
-	font-family: "Pass It On Serif", Georgia, serif;
-	font-size: clamp(1.1rem, 2vw, 1.35rem);
-	line-height: 1.5;
+.pass-it-on[dir="rtl"] h1.pass-it-on-chart-title {
+	font-family: var(--archive-sans);
 }
 
 .pass-it-on .pass-it-on-chart-main {
@@ -1089,9 +867,9 @@ html[data-theme="boombox"] .pass-it-on {
 
 .pass-it-on .pass-it-on-chart-content {
 	box-sizing: border-box;
-	width: min(100%, 96rem);
+	width: var(--archive-width);
 	margin-inline: auto;
-	padding: 1.25rem clamp(0.75rem, 3vw, 2.5rem) 2.5rem;
+	padding-block: 1.25rem 2.5rem;
 }
 
 .pass-it-on .pass-it-on-chart {
@@ -1188,211 +966,6 @@ html[data-theme="boombox"] .pass-it-on {
 	.pass-it-on .pass-it-on-chart-stat:nth-child(-n + 2) {
 		border-bottom: 0;
 	}
-}
-.pass-it-on .pass-it-on-hero {
-	position: relative;
-	isolation: isolate;
-	min-height: min(740px, calc(100svh - 3.25rem));
-	overflow: hidden;
-	background:
-		radial-gradient(ellipse at 12% 8%, rgb(255 255 255 / 72%), transparent 36%),
-		radial-gradient(ellipse at 78% 36%, rgb(246 216 115 / 30%), transparent 34%),
-		linear-gradient(150deg, #c9eef2 0%, var(--pass-sky) 52%, #a9d8e3 100%);
-	color: #2b241d;
-}
-html[data-theme="boombox"] .pass-it-on .pass-it-on-hero {
-	background:
-		radial-gradient(ellipse at 12% 8%, rgb(255 255 255 / 9%), transparent 36%),
-		linear-gradient(150deg, #20343a 0%, var(--pass-sky) 65%, #20343a 100%);
-	color: var(--pass-ink);
-}
-.pass-it-on .pass-it-on-hero::after {
-	position: absolute;
-	z-index: 2;
-	inset-inline: 0;
-	bottom: -1px;
-	height: 22px;
-	background: var(--pass-paper);
-	clip-path: polygon(
-		0 42%,
-		2% 54%,
-		4% 37%,
-		7% 58%,
-		10% 41%,
-		13% 56%,
-		16% 36%,
-		19% 54%,
-		22% 40%,
-		25% 59%,
-		28% 39%,
-		31% 54%,
-		34% 38%,
-		37% 60%,
-		40% 40%,
-		43% 55%,
-		46% 37%,
-		49% 58%,
-		52% 40%,
-		55% 54%,
-		58% 36%,
-		61% 57%,
-		64% 40%,
-		67% 55%,
-		70% 37%,
-		73% 58%,
-		76% 40%,
-		79% 56%,
-		82% 38%,
-		85% 57%,
-		88% 39%,
-		91% 55%,
-		94% 37%,
-		97% 57%,
-		100% 42%,
-		100% 100%,
-		0 100%
-	);
-	content: "";
-	pointer-events: none;
-}
-.pass-it-on .pass-it-on-hero-inner {
-	width: min(100% - 2rem, 1240px);
-	grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
-	gap: clamp(1.5rem, 4vw, 4rem);
-	padding-block: 2rem 8.25rem;
-}
-.pass-it-on .pass-it-on-hero-copy {
-	max-width: 38rem;
-}
-.pass-it-on .pass-it-on-kicker {
-	margin: 0;
-	color: var(--pass-muted);
-	font-family: "Courier New", Courier, monospace;
-	font-size: 0.75rem;
-	font-weight: 700;
-	letter-spacing: 0.14em;
-	text-transform: uppercase;
-}
-.pass-it-on h1.pass-it-on-title {
-	margin: 1rem 0 0;
-	color: var(--pass-ink);
-	font-family: "Pass It On Serif", Georgia, serif;
-	font-size: clamp(4rem, 8.4vw, 7.875rem);
-	font-style: italic;
-	font-weight: 400;
-	letter-spacing: -0.055em;
-	line-height: 0.84;
-}
-.pass-it-on .pass-it-on-title span {
-	display: block;
-}
-.pass-it-on .pass-it-on-title span + span {
-	margin-inline-start: 0.4em;
-	color: #735b40;
-}
-html[data-theme="boombox"] .pass-it-on h1.pass-it-on-title span + span {
-	color: #e7c86c;
-}
-.pass-it-on[dir="rtl"] h1.pass-it-on-title {
-	font-family: "Pass It On Hebrew", cursive;
-	font-size: clamp(3.25rem, 7vw, 5.625rem);
-	font-style: normal;
-	letter-spacing: 0;
-	line-height: 1.08;
-}
-.pass-it-on .pass-it-on-hebrew {
-	width: fit-content;
-	margin: 1rem 0 0;
-	color: #a3432f;
-	font-family: "Pass It On Hebrew", cursive;
-	font-size: clamp(1.9rem, 3vw, 2.25rem);
-	line-height: 1;
-	transform: rotate(-4deg);
-}
-.pass-it-on .pass-it-on-hebrew[lang="en"] {
-	color: #a3432f;
-	font-family: "Pass It On Serif", Georgia, serif;
-	font-size: 2rem;
-	font-style: italic;
-}
-html[data-theme="boombox"] .pass-it-on .pass-it-on-hebrew {
-	color: #e7c86c;
-}
-.pass-it-on .pass-it-on-subtitle {
-	max-width: 33ch;
-	margin: 1.25rem 0 0;
-	color: var(--pass-ink);
-	font-size: 1.05rem;
-	line-height: 1.55;
-}
-.pass-it-on .pass-it-on-hero-art {
-	display: flex;
-	align-items: center;
-	gap: clamp(0.4rem, 1.2vw, 0.75rem);
-	width: min(100%, 600px);
-	padding: 3% 0 12%;
-}
-.pass-it-on .pass-it-on-cassette {
-	display: block;
-	flex: 1 1 auto;
-	min-width: 0;
-	width: 100%;
-	height: auto;
-	filter: drop-shadow(0 26px 22px rgb(64 49 35 / 27%));
-	transform: rotate(6deg);
-}
-
-.pass-it-on .pass-it-on-j-card {
-	position: absolute;
-	z-index: 3;
-	inset-inline-start: 2%;
-	bottom: -0.25rem;
-	width: min(90%, 28rem);
-	margin: 0;
-	border: 0;
-	border-radius: 3px 14px 4px 12px;
-	background: rgb(255 250 234 / 96%);
-	box-shadow: 0 14px 26px -12px rgb(64 49 35 / 40%);
-	color: #2b241d;
-	font-family: "Courier New", Courier, monospace;
-	font-size: 0.75rem;
-	font-weight: 700;
-	padding: 1rem 1.25rem;
-	transform: rotate(-4deg);
-}
-.pass-it-on .pass-it-on-j-card::before {
-	position: absolute;
-	top: -0.6rem;
-	inset-inline-end: 1.4rem;
-	width: 4rem;
-	height: 1.25rem;
-	background: rgb(182 83 62 / 58%);
-	content: "";
-	transform: rotate(4deg);
-}
-.pass-it-on .pass-it-on-j-card p {
-	margin: 0;
-}
-.pass-it-on .pass-it-on-j-card p + p {
-	margin-top: 0.3rem;
-	font-size: 0.7rem;
-}
-.pass-it-on .pass-it-on-hero-ribbon {
-	filter: drop-shadow(0 3px 1px rgb(78 59 32 / 16%));
-}
-.pass-it-on .pass-it-on-hero-ribbon path:first-child {
-	stroke: var(--pass-yellow);
-	stroke-linecap: round;
-	stroke-width: 14;
-}
-.pass-it-on .pass-it-on-hero-ribbon-stitch {
-	stroke: #8b6c48;
-	stroke-dasharray: 3 8;
-	stroke-linecap: round;
-	stroke-width: 1.5;
-}
-.pass-it-on[dir="rtl"] .pass-it-on-hero-ribbon {
-	transform: scaleX(-1);
 }
 .pass-it-on .pass-it-on-chronology {
 	max-width: 1240px;
@@ -1561,36 +1134,7 @@ html[data-theme="boombox"] .pass-it-on .pass-it-on-no-match button {
 	background: var(--pass-yellow);
 	color: #2b241d;
 }
-.pass-it-on .pass-it-on-year-rail {
-	top: 0;
-	grid-template-columns: auto minmax(0, 1fr);
-	border-color: var(--pass-rule);
-	background: color-mix(in srgb, var(--pass-paper) 94%, transparent);
-	box-shadow: 0 6px 18px rgb(43 36 29 / 8%);
-}
-.pass-it-on .pass-it-on-rail-arrow,
-.pass-it-on .pass-it-on-year-button {
-	width: 2.85rem;
-	min-width: 2.85rem;
-	height: 2.85rem;
-	min-height: 2.85rem;
-	flex-direction: column;
-	gap: 0.12rem;
-	border: 1px solid rgb(74 58 40 / 25%);
-	border-radius: 50%;
-	background: var(--pass-yellow);
-	color: #2b241d;
-	font-family: "Pass It On Serif", Georgia, serif;
-	font-size: 0.85rem;
-	font-weight: 400;
-	padding: 0.2rem;
-}
-.pass-it-on .pass-it-on-year-button[aria-pressed="true"] {
-	border-color: #564631;
-	background: #e9c74b;
-	box-shadow: 0 3px 0 rgb(87 63 36 / 20%);
-	color: #2b241d;
-}
+
 .pass-it-on .pass-it-on-year-markers i {
 	width: 0.3rem;
 	height: 0.3rem;
@@ -1625,83 +1169,7 @@ html[data-theme="boombox"] .pass-it-on .pass-it-on-no-match button {
 	padding-block: clamp(3.5rem, 6vw, 5.25rem);
 	scroll-margin-top: calc(var(--pass-it-on-sticky-offset, 0px) + 4rem);
 }
-.pass-it-on .pass-it-on-year-spool {
-	min-height: 0;
-	justify-content: center;
-	gap: 0.9rem;
-	margin: 0 auto 2rem;
-	color: var(--pass-ink);
-	font-family: "Pass It On Serif", Georgia, serif;
-	font-size: clamp(4.25rem, 8vw, 6.25rem);
-	font-style: italic;
-	font-weight: 400;
-	line-height: 0.9;
-}
-.pass-it-on .pass-it-on-year-spool > span:first-child {
-	width: auto;
-	height: auto;
-	border: 0;
-	border-radius: 0;
-	background: transparent;
-	box-shadow: none;
-	color: var(--pass-ink);
-	font: inherit;
-	padding: 0;
-}
-.pass-it-on .pass-it-on-year-reel {
-	width: 2.65rem;
-	height: 2.65rem;
-	flex: 0 0 auto;
-	border: 2px solid #564631;
-	border-radius: 50%;
-	background: radial-gradient(
-		circle,
-		#5b4a32 0 5px,
-		#f6e9c3 5.5px 12px,
-		#645947 12.5px 15px,
-		var(--pass-yellow) 15.5px
-	);
-	box-shadow: 0 4px 0 rgb(87 63 36 / 20%);
-}
-.pass-it-on .pass-it-on-year.is-active .pass-it-on-year-reel {
-	background: radial-gradient(
-		circle,
-		#5b4a32 0 5px,
-		#f6e9c3 5.5px 12px,
-		#645947 12.5px 15px,
-		#e9c74b 15.5px
-	);
-	transform: rotate(90deg);
-}
-.pass-it-on .pass-it-on-year-track-count {
-	max-width: 15rem;
-	color: var(--pass-muted);
-	font-family: Arial, Helvetica, sans-serif;
-	font-size: 0.72rem;
-	font-style: normal;
-	font-weight: 400;
-	line-height: 1.4;
-}
-.pass-it-on .pass-it-on-year-columns {
-	grid-template-columns: minmax(0, 1fr) 6rem minmax(0, 1fr);
-	align-items: start;
-	gap: 0;
-}
-.pass-it-on .pass-it-on-year-columns-all .pass-it-on-music-lane {
-	grid-column: 1;
-}
-.pass-it-on .pass-it-on-year-columns-all .pass-it-on-history-lane {
-	grid-column: 3;
-}
-html[data-theme="boombox"] .pass-it-on .pass-it-on-song-disclosure {
-	background: linear-gradient(180deg, #fffdf8 0%, #f6eddd 100%);
-}
-html[data-theme="boombox"] .pass-it-on .pass-it-on-event-disclosure {
-	background: var(--pass-note);
-}
-.pass-it-on .pass-it-on-ribbon-spine {
-	display: none;
-}
+
 .pass-it-on .pass-it-on-lane {
 	min-width: 0;
 	padding-inline: clamp(0.75rem, 2vw, 1.75rem);
@@ -1739,62 +1207,71 @@ html[data-theme="boombox"] .pass-it-on .pass-it-on-event-disclosure {
 .pass-it-on .pass-it-on-song-leaning-center {
 	--pass-leaning: var(--color-leaning-center);
 }
+
 .pass-it-on .pass-it-on-song-summary {
-	min-height: 0;
-	flex-wrap: wrap;
-	gap: 0.35rem 0.75rem;
-	border: 0;
-	padding: 0.35rem 0;
+	display: grid;
+	grid-template-columns: auto minmax(0, 1fr) auto;
+	gap: 0.4rem 0.9rem;
+	padding: 1rem 0;
+	font-family: var(--archive-sans);
 }
 .pass-it-on .pass-it-on-track-number {
-	margin-top: 0;
-	color: #a3432f;
-	font-family: "Courier New", Courier, monospace;
-	font-size: 0.7rem;
-	font-weight: 700;
-}
-html[data-theme="boombox"] .pass-it-on .pass-it-on-track-number {
-	color: #e7c86c;
+	grid-row: 1 / 3;
+	align-self: start;
+	padding-top: 0.25rem;
+	font: 600 0.82rem var(--font-geist-mono);
+	color: #766957;
 }
 .pass-it-on .pass-it-on-song-summary-copy {
-	flex: 1 1 70%;
-	gap: 0.2rem;
+	grid-column: 2;
+	grid-row: 1;
+	gap: 0.16rem;
+	text-align: start;
+	overflow-wrap: anywhere;
 }
 .pass-it-on .pass-it-on-song-summary-copy strong {
-	color: var(--pass-ink);
-	font-family: "Pass It On Serif", Georgia, serif;
-	font-size: clamp(1.45rem, 2.2vw, 1.95rem);
-	font-style: italic;
-	font-weight: 400;
-	line-height: 1.08;
-}
-.pass-it-on[dir="rtl"] .pass-it-on-song-summary-copy strong {
-	font-family: "Pass It On Hebrew", cursive;
-	font-size: 1.65rem;
-	font-style: normal;
+	text-align: match-parent;
+	font: 800 clamp(1.05rem, 1.6vw, 1.32rem) / 1.22 var(--archive-sans);
 }
 .pass-it-on .pass-it-on-song-summary-copy > span {
-	color: var(--pass-muted);
-	font-size: 0.85rem;
+	text-align: match-parent;
+	color: #534b41;
+	font-size: 0.93rem;
 }
 .pass-it-on .pass-it-on-song-date,
 .pass-it-on .pass-it-on-leaning {
-	color: var(--pass-muted);
-	font-family: "Courier New", Courier, monospace;
-	font-size: 0.68rem;
+	font: 600 0.74rem / 1.35 var(--archive-mono);
+	color: #5a5147;
 }
-.pass-it-on .pass-it-on-song-disclosure .pass-it-on-leaning {
-	color: #4a4034;
+.pass-it-on .pass-it-on-song-date {
+	grid-column: 2;
+	grid-row: 2;
+	justify-self: start;
+	margin: 0;
+}
+.pass-it-on .pass-it-on-leaning {
+	grid-row: 2;
+	grid-column: 3;
+	justify-self: end;
+}
+.pass-it-on .pass-it-on-song-disclosure .pass-it-on-disclosure-mark {
+	grid-row: 1;
+	grid-column: 3;
+	justify-self: end;
+	color: #211f1c;
 }
 .pass-it-on .pass-it-on-song-quote {
-	color: #57503f;
+	color: #302a22;
+	font-size: 1rem;
 }
 .pass-it-on .pass-it-on-song-context {
-	color: #6f6759;
+	color: #463f37;
+	font-size: 0.94rem;
 }
 .pass-it-on .pass-it-on-song-citation {
 	color: #23596a;
 }
+
 .pass-it-on .pass-it-on-leaning {
 	gap: 0.28rem;
 }
@@ -1816,56 +1293,36 @@ html[data-theme="boombox"] .pass-it-on .pass-it-on-track-number {
 	box-shadow: none;
 	padding: 0;
 }
-.pass-it-on .pass-it-on-event-disclosure {
-	position: relative;
+
+.pass-it-on .pass-it-on-song-actions::before,
+.pass-it-on .pass-it-on-song-actions::after {
+	display: none;
+}
+.pass-it-on .pass-it-on-song-actions > div:first-child {
 	border: 0;
-	border-inline-start: 0;
-	border-radius: 3px 16px 5px 14px;
-	background: var(--pass-note);
-	box-shadow:
-		0 1px 0 rgb(35 89 106 / 22%),
-		0 16px 26px -16px rgb(35 60 70 / 50%);
-	color: var(--pass-ink);
-	transform: rotate(-0.7deg);
-	transition:
-		transform 300ms ease,
-		box-shadow 300ms ease;
+	padding-top: 0;
 }
-.pass-it-on .pass-it-on-event-list > details:nth-child(even) {
-	transform: rotate(0.6deg);
+.pass-it-on .pass-it-on-song-actions :is(button, a.inline-flex) {
+	background: #211f1c;
+	border: none;
+	border-radius: 4px;
+	color: #fffaf0;
+	font-family: var(--archive-sans);
+	transform: none;
 }
-.pass-it-on .pass-it-on-event-disclosure:hover {
-	box-shadow:
-		0 1px 0 rgb(35 89 106 / 22%),
-		0 22px 30px -16px rgb(35 60 70 / 50%);
-	transform: translateY(-3px) rotate(0deg);
+.pass-it-on .pass-it-on-song-actions :is(button, a.inline-flex):hover {
+	background: #453e36;
 }
 .pass-it-on .pass-it-on-event-summary {
-	min-height: 0;
-	gap: 0.75rem;
-	padding: 1.5rem 1.35rem 1rem;
-}
-.pass-it-on .pass-it-on-event-tape {
-	top: -0.65rem;
-	left: auto;
-	inset-inline-start: 1.6rem;
-	width: 4.75rem;
-	height: 1.35rem;
-	background: var(--pass-note-tape);
-	box-shadow: 0 1px 2px rgb(0 0 0 / 8%);
-	transform: rotate(-3deg);
+	gap: 1rem;
+	padding: 1.25rem 0;
 }
 .pass-it-on .pass-it-on-event-heading strong {
-	color: var(--pass-ink);
-	font-family: "Pass It On Serif", Georgia, serif;
-	font-size: 1.35rem;
-	font-weight: 400;
-	line-height: 1.15;
+	font-family: var(--archive-sans);
+	font-weight: 750;
+	line-height: 1.2;
 }
-.pass-it-on .pass-it-on-event-heading strong[lang="he"] {
-	font-family: "Pass It On Hebrew", cursive;
-	font-size: 1.5rem;
-}
+
 .pass-it-on .pass-it-on-event-dates,
 .pass-it-on .pass-it-on-filed-under {
 	color: var(--pass-blue);
@@ -1875,7 +1332,7 @@ html[data-theme="boombox"] .pass-it-on .pass-it-on-track-number {
 .pass-it-on .pass-it-on-event-content {
 	gap: 0.8rem;
 	border-top: 1px dashed rgb(35 89 106 / 30%);
-	padding: 0.9rem 1.35rem 1.15rem;
+	padding: 1rem 0;
 }
 .pass-it-on .pass-it-on-event-content h4 {
 	color: var(--pass-blue);
@@ -1907,29 +1364,7 @@ html[data-theme="boombox"] .pass-it-on .pass-it-on-track-number {
 	margin: 3rem auto 1.5rem;
 	text-align: center;
 }
-/* ==========================================================================
-   Iteration 3: Sticky Backdrop, Tactile 3D Top Cassette Scrubber,
-   Directional Animated-Gradient 3D Flip Song Cards & Hip-Hop Conflict Intros
-   ========================================================================== */
-
-@keyframes pass-it-on-edge-flow {
-	0% {
-		background-position: 0% 0%;
-	}
-	100% {
-		background-position: 0% 300%;
-	}
-}
-
-@keyframes pass-it-on-edge-flow-x {
-	0% {
-		background-position: 0% 50%;
-	}
-	100% {
-		background-position: 300% 50%;
-	}
-}
-
+/* Timeline with scroll-linked photography */
 .pass-it-on .pass-it-on-chronology {
 	position: relative;
 	isolation: isolate;
@@ -1944,9 +1379,7 @@ html[data-theme="boombox"] .pass-it-on .pass-it-on-track-number {
 
 .pass-it-on
 	.pass-it-on-chronology
-	> :not(.pass-it-on-scrolly-backdrop):not(.pass-it-on-year-rail):not(
-		.pass-it-on-dock-submit
-	) {
+	> :not(.pass-it-on-scrolly-backdrop):not(.pass-it-on-year-rail) {
 	position: relative;
 	z-index: 2;
 }
@@ -1986,7 +1419,8 @@ html[data-theme="boombox"] .pass-it-on .pass-it-on-track-number {
 }
 
 .pass-it-on .pass-it-on-controls .pass-it-on-control-label {
-	color: rgb(253 230 138 / 82%);
+	color: var(--pass-ink);
+	font: 600 0.85rem var(--archive-mono);
 }
 
 .pass-it-on .pass-it-on-search-input,
@@ -2127,7 +1561,7 @@ html[data-theme="boombox"] .pass-it-on .pass-it-on-track-number {
 	inset: 0;
 	background-position: center;
 	background-size: cover;
-	filter: brightness(0.46) saturate(0.88) contrast(1.08);
+	filter: grayscale(1) brightness(0.45) contrast(1.1);
 	opacity: 1;
 }
 
@@ -2155,13 +1589,7 @@ html[data-theme="boombox"] .pass-it-on .pass-it-on-scrolly-backdrop-wash-dark {
 .pass-it-on .pass-it-on-scrolly-backdrop-ambient {
 	position: absolute;
 	inset: 0;
-	background:
-		radial-gradient(circle at 12% 38%, rgb(255 46 85 / 16%) 0%, transparent 42%),
-		radial-gradient(
-			circle at 88% 38%,
-			rgb(14 165 233 / 16%) 0%,
-			transparent 42%
-		);
+	background: linear-gradient(#10100fa6, #10100f70);
 }
 
 .pass-it-on .pass-it-on-scrolly-backdrop-grain {
@@ -2175,41 +1603,17 @@ html[data-theme="boombox"] .pass-it-on .pass-it-on-scrolly-backdrop-wash-dark {
 	background-size: 4px 4px;
 }
 
-/* Tactile 3D Full-Width Dark Sticky Cassette Scrubber (Iteration 3) */
+/* Year navigation */
 .pass-it-on .pass-it-on-year-rail {
+	top: 0;
 	--tape-progress: 0%;
 	--spool-deg: 0deg;
-	position: sticky;
-	top: 0;
 	z-index: 35;
 	width: 100%;
-	max-width: none;
 	margin: 0;
-	padding: 0.65rem clamp(1rem, 4vw, 2.5rem);
-	border: 0;
-	border-top: 1px solid rgb(255 246 226 / 12%);
-	border-bottom: 1px solid rgb(255 246 226 / 16%);
-	border-radius: 0;
-	background: linear-gradient(
-		180deg,
-		rgb(28 23 19 / 96%) 0%,
-		rgb(16 13 10 / 95%) 100%
-	);
-	box-shadow:
-		0 1px 0 rgb(255 246 226 / 10%) inset,
-		0 -1px 0 rgb(0 0 0 / 55%) inset,
-		0 14px 32px rgb(0 0 0 / 55%);
-	backdrop-filter: blur(12px);
-	opacity: 0;
-	visibility: hidden;
-	pointer-events: none;
-	transform: translateY(-0.6rem);
-	transition:
-		opacity 0.35s ease,
-		transform 0.35s ease,
-		visibility 0.35s;
+	padding: 0.55rem max(4%, (100% - 90rem) / 2);
+	background: #141412f7;
 }
-
 .pass-it-on .pass-it-on-year-rail[data-timeline-visible="true"] {
 	opacity: 1;
 	visibility: visible;
@@ -2221,20 +1625,6 @@ html[data-theme="boombox"] .pass-it-on .pass-it-on-scrolly-backdrop-wash-dark {
 	gap: 0.65rem;
 }
 
-.pass-it-on .pass-it-on-dock-submit {
-	position: fixed;
-	inset-inline-end: 0.9rem;
-	bottom: 1rem;
-	z-index: 40;
-	min-height: 2.5rem;
-	padding: 0.45rem 0.9rem;
-	border-radius: 999px;
-	white-space: nowrap;
-	box-shadow: 0 8px 20px rgb(0 0 0 / 45%);
-}
-
-.pass-it-on .pass-it-on-rail-arrow,
-.pass-it-on .pass-it-on-rail-arrow:hover:not(:disabled),
 .pass-it-on .pass-it-on-scrubber-reel {
 	display: inline-flex;
 	align-items: center;
@@ -2259,130 +1649,64 @@ html[data-theme="boombox"] .pass-it-on .pass-it-on-scrolly-backdrop-wash-dark {
 	will-change: transform;
 }
 
-.pass-it-on .pass-it-on-scrubber-counter {
-	display: inline-flex;
-	align-items: center;
-	justify-content: center;
-	min-width: 3.3rem;
-	padding: 0.25rem 0.5rem;
-	border-radius: 6px;
-	border: 1px solid rgb(245 216 115 / 26%);
-	background: #0d0a08;
-	box-shadow: 0 2px 6px rgb(0 0 0 / 60%) inset;
-	color: #fde68a;
-	font-family: "Courier New", Courier, monospace;
-	font-size: 0.72rem;
-	font-weight: 700;
-	letter-spacing: 0.08em;
-}
-
 .pass-it-on .pass-it-on-tape-window {
 	position: relative;
 	display: flex;
 	align-items: center;
-	gap: 0.55rem;
+	gap: 0.75rem;
 	min-width: 0;
 	flex: 1 1 auto;
-	padding: 0.3rem 0.5rem;
-	border-radius: 10px;
-	border: 1px solid rgb(255 246 226 / 16%);
-	background: #0e0b0a;
-	box-shadow:
-		0 3px 10px rgb(0 0 0 / 72%) inset,
-		0 1px 0 rgb(255 246 226 / 10%);
-	overflow: hidden;
 }
-
 .pass-it-on .pass-it-on-tape-progress {
 	position: absolute;
-	inset-block: 0;
+	bottom: -0.55rem;
 	inset-inline-start: 0;
-	width: var(--tape-progress, 0%);
+	width: var(--tape-progress);
+	height: 3px;
 	pointer-events: none;
-	background: linear-gradient(
-		90deg,
-		rgb(255 46 85 / 44%),
-		rgb(245 158 11 / 46%),
-		rgb(14 165 233 / 44%)
-	);
-	border-inline-end: 2px solid #fde68a;
+	background: var(--vermilion);
 	transition: width 80ms linear;
 }
-
-[dir="rtl"] .pass-it-on .pass-it-on-tape-progress,
-.pass-it-on[dir="rtl"] .pass-it-on-tape-progress {
-	background: linear-gradient(
-		270deg,
-		rgb(255 46 85 / 44%),
-		rgb(245 158 11 / 46%),
-		rgb(14 165 233 / 44%)
-	);
-}
-
-.pass-it-on .pass-it-on-tape-window .pass-it-on-rail-years {
-	position: relative;
-	z-index: 2;
-	flex: 1 1 auto;
-	min-width: 0;
-}
-
-.pass-it-on .pass-it-on-tape-window .pass-it-on-scrubber-reel-end {
-	position: relative;
-	z-index: 2;
-}
-
 .pass-it-on .pass-it-on-year-button {
-	color: rgb(255 246 226 / 74%);
-	background: rgb(255 255 255 / 5%);
-	border-color: rgb(255 246 226 / 12%);
+	flex-direction: column;
+	min-width: 3.6rem;
+	min-height: 2.85rem;
+	gap: 0.3rem;
+	padding: 0.3rem;
+	border-radius: 4px;
+	color: #e2ded5;
+	font: 600 0.88rem var(--font-geist-mono);
 }
-
 .pass-it-on .pass-it-on-year-button:hover {
-	color: #fffaf0;
-	background: rgb(255 255 255 / 12%);
-	border-color: rgb(245 216 115 / 35%);
+	background: #32322f;
 }
-
 .pass-it-on .pass-it-on-year-button[aria-pressed="true"] {
-	background: #f5d873;
-	border-color: #fde68a;
-	color: #1b1612;
-	box-shadow: 0 0 14px rgb(245 216 115 / 45%);
+	background: var(--vermilion);
+	color: #10100f;
+}
+.pass-it-on .pass-it-on-year-button[aria-pressed="true"] i[data-active="true"] {
+	background: #10100f;
+}
+.pass-it-on .pass-it-on-year-button:focus-visible {
+	outline-offset: -2px;
 }
 
-.pass-it-on
-	.pass-it-on-year-button[aria-pressed="true"]
-	.pass-it-on-year-marker {
-	background: #1b1612;
-}
-
-/* Physical Political Spectrum Legend (Dark Frosted Pill) */
 .pass-it-on .pass-it-on-spectrum-axis {
-	display: flex;
-	align-items: center;
-	justify-content: space-between;
-	gap: 0.65rem;
-	max-width: 1080px;
-	margin: 1.5rem auto 0;
-	padding: 0.55rem 0.95rem;
-	border-radius: 999px;
-	border: 1px solid rgb(255 246 226 / 16%);
-	background: rgb(18 15 13 / 84%);
-	box-shadow: 0 12px 28px rgb(0 0 0 / 42%);
-	backdrop-filter: blur(12px);
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	align-items: stretch;
+	gap: 0.6rem;
+	max-width: 1060px;
+	margin: 1.75rem auto 0;
+	padding-inline: 1rem;
 }
-
 .pass-it-on .pass-it-on-spectrum-pill {
-	display: inline-flex;
-	align-items: center;
-	gap: 0.35rem;
-	padding: 0.28rem 0.78rem;
-	border-radius: 999px;
-	font-family: "Courier New", Courier, monospace;
-	font-size: 0.72rem;
-	font-weight: 700;
-	letter-spacing: 0.05em;
-	white-space: nowrap;
+	display: grid;
+	place-items: center;
+	padding: 0.5rem;
+	text-align: center;
+	border-radius: 4px;
+	font: 600 0.8rem / 1.35 var(--archive-sans);
 }
 
 .pass-it-on .pass-it-on-spectrum-left {
@@ -2403,9 +1727,7 @@ html[data-theme="boombox"] .pass-it-on .pass-it-on-scrolly-backdrop-wash-dark {
 	border: 1px solid rgb(14 165 233 / 42%);
 }
 
-/* Remove Old Yellow Center Spine & 2-Column Split -> Centered Event-Anchored Chapters */
 .pass-it-on .pass-it-on-years {
-	padding-top: 2rem;
 	padding-bottom: 4rem;
 }
 
@@ -2416,7 +1738,7 @@ html[data-theme="boombox"] .pass-it-on .pass-it-on-scrolly-backdrop-wash-dark {
 
 .pass-it-on .pass-it-on-year {
 	padding-top: 2.5rem;
-	margin-top: 3.5rem;
+	margin-top: 0;
 	border-top: 1px solid rgb(255 246 226 / 12%);
 	scroll-margin-top: 76px;
 }
@@ -2427,18 +1749,53 @@ html[data-theme="boombox"] .pass-it-on .pass-it-on-scrolly-backdrop-wash-dark {
 }
 
 .pass-it-on .pass-it-on-year-spool {
-	justify-content: center;
-	margin: 0 auto 1.4rem;
-	color: #fde68a;
-	text-shadow: 0 4px 22px rgb(0 0 0 / 55%);
+	display: grid;
+	align-items: center;
+	grid-template-columns: 1fr auto 1fr;
+	width: min(100%, 60rem);
+	gap: 0.8rem clamp(1rem, 3vw, 3rem);
+	margin: 0 auto 2.25rem;
+	font: 900 clamp(5rem, 10vw, 8rem) / 0.9 var(--archive-display);
 }
-
-.pass-it-on .pass-it-on-year-spool > span:first-child {
-	color: #fde68a;
+.pass-it-on-year-spool::before,
+.pass-it-on-year-spool::after {
+	content: "";
+	grid-row: 1;
+	height: 0.58em;
+	background: linear-gradient(
+		to right,
+		var(--vermilion),
+		#ffb599 37%,
+		#ffede226
+	);
+	mask: url("/pass-it-on/signal.webp") left center / 100% 100% no-repeat;
+	transform-origin: center;
 }
-
+.pass-it-on-year-spool::before {
+	grid-column: 1;
+	scale: -1 1;
+}
+.pass-it-on-year-spool::after {
+	grid-column: 3;
+}
+.pass-it-on[dir="rtl"] .pass-it-on-year-spool::before {
+	scale: 1;
+}
+.pass-it-on[dir="rtl"] .pass-it-on-year-spool::after {
+	scale: -1 1;
+}
+.pass-it-on .pass-it-on-year-reel {
+	grid-area: 1 / 2;
+	font-variant-numeric: tabular-nums;
+	letter-spacing: -0.025em;
+	color: var(--vermilion);
+	mask-image: url("/pass-it-on/ink.webp");
+}
 .pass-it-on .pass-it-on-year-track-count {
-	color: rgb(247 241 227 / 70%);
+	grid-column: 1 / -1;
+	text-align: center;
+	color: var(--pass-muted);
+	font: 500 0.84rem / 1.5 var(--archive-mono);
 }
 
 .pass-it-on .pass-it-on-year-columns,
@@ -2463,58 +1820,38 @@ html[data-theme="boombox"] .pass-it-on .pass-it-on-scrolly-backdrop-wash-dark {
 
 .pass-it-on .pass-it-on-lane > h3 {
 	justify-content: center;
-	color: rgb(253 230 138 / 82%);
+	color: var(--pass-ink);
+	font: 600 0.85rem var(--archive-mono);
 	border-bottom-color: rgb(255 246 226 / 14%);
 	margin-bottom: 1.1rem;
 }
 
 .pass-it-on .pass-it-on-lane-empty {
 	text-align: center;
-	color: rgb(247 241 227 / 56%);
+	color: var(--pass-muted);
+	font: 400 0.95rem var(--archive-sans);
 }
 
-/* Centered Dark Frosted Conflict Anchor Cards */
 .pass-it-on .pass-it-on-history-lane {
 	max-width: 780px;
-	margin: 0 auto;
+	margin: auto;
 }
-
 .pass-it-on .pass-it-on-event-list {
 	display: flex;
 	flex-direction: column;
-	gap: 1.15rem;
+	gap: 1rem;
 }
-
 .pass-it-on .pass-it-on-event-disclosure {
-	position: relative;
-	width: 100%;
-	transform: none;
-	border: 1px solid rgb(255 246 226 / 18%);
-	border-radius: 20px;
-	background: linear-gradient(
-		160deg,
-		rgb(28 22 18 / 90%) 0%,
-		rgb(16 13 10 / 84%) 100%
-	);
-	box-shadow:
-		0 1px 0 rgb(255 246 226 / 14%) inset,
-		0 24px 52px rgb(0 0 0 / 50%);
-	backdrop-filter: blur(14px);
-	color: #f7f1e3;
-	padding: 0.45rem 1.35rem 0.7rem;
+	border-radius: 8px;
+	border: 1px solid var(--pass-rule);
+	background: var(--pass-paper-hi);
+	padding-inline: 1.5rem;
 	transition:
-		transform 680ms cubic-bezier(0.16, 1, 0.3, 1),
-		opacity 520ms ease,
-		border-color 220ms ease,
-		box-shadow 220ms ease;
+		border-color 0.2s ease,
+		opacity 0.35s ease;
 }
-
 .pass-it-on .pass-it-on-event-disclosure:hover {
-	transform: translateY(-2px);
-	border-color: rgb(245 216 115 / 38%);
-	box-shadow:
-		0 1px 0 rgb(255 246 226 / 18%) inset,
-		0 28px 60px rgb(0 0 0 / 58%);
+	border-color: var(--vermilion);
 }
 
 .pass-it-on .pass-it-on-event-tape {
@@ -2527,13 +1864,11 @@ html[data-theme="boombox"] .pass-it-on .pass-it-on-scrolly-backdrop-wash-dark {
 }
 
 .pass-it-on .pass-it-on-event-dates {
-	color: #fde68a;
+	color: var(--pass-muted);
+	font: 500 0.8rem var(--font-geist-mono);
 }
-
 .pass-it-on .pass-it-on-event-disclosure .pass-it-on-disclosure-mark {
-	color: #fde68a;
-	border-color: rgb(253 230 138 / 32%);
-	background: rgb(253 230 138 / 10%);
+	color: var(--vermilion);
 }
 
 .pass-it-on .pass-it-on-event-content {
@@ -2549,358 +1884,120 @@ html[data-theme="boombox"] .pass-it-on .pass-it-on-scrolly-backdrop-wash-dark {
 }
 
 .pass-it-on .pass-it-on-event-content h4 {
-	color: #fde68a;
+	color: #ff937e;
 }
 
 .pass-it-on .pass-it-on-event-content a {
 	color: #7dd3fc;
 }
 
-/* Iteration 3 Full-Width Physical Left / Center / Right 3D Song Stage */
-.pass-it-on .pass-it-on-music-lane {
-	width: 100%;
-}
-
+/* Political positions stay on the same physical side in either locale. */
 .pass-it-on .pass-it-on-song-list[data-physical-axis="true"] {
 	direction: ltr;
 	display: flex;
 	flex-direction: column;
-	gap: 1.5rem;
-	perspective: 1200px;
+	gap: 1rem;
 }
-
 .pass-it-on .pass-it-on-song-disclosure {
+	--color-muted-foreground: #5d5146;
+	--color-border: #d4cabb;
 	position: relative;
-	width: min(560px, 92%);
-	overflow: hidden;
-	border: 1px solid rgb(255 255 255 / 65%);
-	border-radius: 16px;
-	background: linear-gradient(180deg, #fffdf8 0%, #f6eddd 100%);
-	color: #1b1612;
-	box-shadow:
-		0 1px 0 rgb(255 255 255 / 85%) inset,
-		0 22px 48px rgb(0 0 0 / 48%),
-		0 4px 12px rgb(0 0 0 / 26%);
-	padding: 0.45rem 1.1rem 0.55rem;
-	transform-style: preserve-3d;
-	transition:
-		transform 820ms cubic-bezier(0.16, 1, 0.3, 1),
-		opacity 560ms ease,
-		box-shadow 260ms ease;
-}
-
-.pass-it-on .pass-it-on-song-disclosure:hover {
-	box-shadow:
-		0 1px 0 rgb(255 255 255 / 90%) inset,
-		0 28px 56px rgb(0 0 0 / 56%),
-		0 6px 16px rgb(0 0 0 / 32%);
-}
-
-.pass-it-on .pass-it-on-song-disclosure .pass-it-on-track-number {
-	color: #7a6a58;
-}
-
-.pass-it-on .pass-it-on-song-disclosure .pass-it-on-song-summary-copy strong {
-	color: #1b1612;
-}
-
-.pass-it-on .pass-it-on-song-disclosure .pass-it-on-song-summary-copy span,
-.pass-it-on .pass-it-on-song-disclosure .pass-it-on-song-date {
-	color: #5d5044;
-}
-
-.pass-it-on .pass-it-on-song-disclosure .pass-it-on-song-content {
-	border-top-color: rgb(43 36 29 / 14%);
-	color: #2b241d;
-}
-
-.pass-it-on .pass-it-on-song-disclosure[data-leaning="left"] {
-	align-self: flex-start;
-	padding-left: 1.5rem;
-	padding-inline-end: 2.6rem;
-	box-shadow:
-		0 1px 0 rgb(255 255 255 / 85%) inset,
-		0 22px 48px rgb(0 0 0 / 48%),
-		-4px 0 24px rgb(255 46 85 / 20%);
-}
-
-.pass-it-on .pass-it-on-song-disclosure[data-leaning="right"] {
-	align-self: flex-end;
-	padding-right: 1.5rem;
-	padding-inline-end: 2.6rem;
-	box-shadow:
-		0 1px 0 rgb(255 255 255 / 85%) inset,
-		0 22px 48px rgb(0 0 0 / 48%),
-		4px 0 24px rgb(56 189 248 / 22%);
-}
-
-.pass-it-on .pass-it-on-song-disclosure[data-leaning="center"],
-.pass-it-on .pass-it-on-song-disclosure[data-leaning="unknown"] {
+	width: min(600px, 92%);
 	align-self: center;
-	width: min(600px, 94%);
-	padding-top: 1.35rem;
+	overflow: hidden;
+	border-radius: 7px;
+	background: #f7f3e9;
+	color: #201d19;
+	padding-inline: 1.35rem;
+	box-shadow: 0 6px 20px #0003;
+	transition:
+		opacity 0.35s ease,
+		transform 420ms var(--spring),
+		background-color 0.2s ease;
 }
-
-.pass-it-on .pass-it-on-song-disclosure {
-	position: relative;
+.pass-it-on .pass-it-on-song-disclosure[open] {
+	transition: none;
 }
-
-.pass-it-on .pass-it-on-song-disclosure .pass-it-on-song-summary {
-	position: static;
+.pass-it-on .pass-it-on-song-disclosure:hover {
+	background: #fffdf8;
 }
-
-/* Song year pinned to the side opposite the reading start */
-.pass-it-on .pass-it-on-song-disclosure .pass-it-on-song-date {
-	margin: 0;
+.pass-it-on .pass-it-on-song-disclosure:focus-within {
+	outline: 2px solid var(--vermilion);
+	outline-offset: 3px;
 }
-.pass-it-on
-	.pass-it-on-song-disclosure[data-leaning="left"]
-	.pass-it-on-song-date,
-.pass-it-on
-	.pass-it-on-song-disclosure[data-leaning="right"]
-	.pass-it-on-song-date {
-	position: absolute;
-	top: 50%;
-	z-index: 3;
-	writing-mode: vertical-rl;
-	transform: translateY(-50%);
-	font-size: 0.8rem;
-	font-weight: 900;
-	letter-spacing: 0.05em;
-	line-height: 1;
-	padding: 0.35rem 0.2rem;
-	border-radius: 6px;
-	background: rgb(16 13 10 / 88%);
-	color: #fdf6e3;
-	text-shadow: 0 1px 2px rgb(0 0 0 / 45%);
-	pointer-events: none;
+.pass-it-on .pass-it-on-song-disclosure :is(button, a):focus-visible {
+	outline-color: #211f1c;
 }
-.pass-it-on
-	.pass-it-on-song-disclosure[dir="ltr"][data-leaning="left"]
-	.pass-it-on-song-date,
-.pass-it-on
-	.pass-it-on-song-disclosure[dir="ltr"][data-leaning="right"]
-	.pass-it-on-song-date {
-	right: 0;
+.pass-it-on .pass-it-on-song-disclosure .pass-it-on-song-content {
+	border-top-color: var(--color-border);
+	padding-block: 1rem;
 }
-.pass-it-on
-	.pass-it-on-song-disclosure[dir="rtl"][data-leaning="left"]
-	.pass-it-on-song-date,
-.pass-it-on
-	.pass-it-on-song-disclosure[dir="rtl"][data-leaning="right"]
-	.pass-it-on-song-date {
-	left: 0;
+.pass-it-on .pass-it-on-song-disclosure[data-leaning="left"] {
+	--slide: max(-3vw, -2.5rem);
+	--slant: -2deg;
+	align-self: flex-start;
 }
-.pass-it-on
-	.pass-it-on-song-disclosure[data-leaning="center"]
-	.pass-it-on-song-date,
-.pass-it-on
-	.pass-it-on-song-disclosure[data-leaning="unknown"]
-	.pass-it-on-song-date {
-	position: absolute;
-	top: 0;
-	z-index: 3;
-	padding-inline: 0.5rem;
-	padding-block: 0.15rem;
-	white-space: nowrap;
-	border-radius: 6px;
-	background: rgb(16 13 10 / 88%);
-	font-size: 0.72rem;
-	font-weight: 900;
-	color: #fdf6e3;
-	text-shadow: 0 1px 2px rgb(0 0 0 / 45%);
-	pointer-events: none;
-	transform: translateY(-10%);
+.pass-it-on .pass-it-on-song-disclosure[data-leaning="right"] {
+	--slide: min(3vw, 2.5rem);
+	--slant: 2deg;
+	align-self: flex-end;
 }
-
-.pass-it-on
-	.pass-it-on-song-disclosure[dir="ltr"][data-leaning="center"]
-	.pass-it-on-song-date,
-.pass-it-on
-	.pass-it-on-song-disclosure[dir="ltr"][data-leaning="unknown"]
-	.pass-it-on-song-date {
-	right: 0.8rem;
-}
-.pass-it-on
-	.pass-it-on-song-disclosure[dir="rtl"][data-leaning="center"]
-	.pass-it-on-song-date,
-.pass-it-on
-	.pass-it-on-song-disclosure[dir="rtl"][data-leaning="unknown"]
-	.pass-it-on-song-date {
-	left: 0.8rem;
-}
-
 .pass-it-on .pass-it-on-leaning-edge {
 	position: absolute;
+	inset: 0 0 auto;
+	height: 5px;
 	pointer-events: none;
-	z-index: 2;
+	background: var(--pass-leaning);
 }
-
 .pass-it-on
 	.pass-it-on-song-disclosure[data-leaning="left"]
 	.pass-it-on-leaning-edge {
-	top: 0;
-	bottom: 0;
-	left: 0;
-	width: 9px;
-	background: linear-gradient(180deg, #ff2e55, #ff9e44, #ec4899, #ff2e55);
-	background-size: 100% 300%;
-	animation: pass-it-on-edge-flow 4.5s linear infinite;
-	box-shadow: 3px 0 16px rgb(255 46 85 / 45%);
+	inset: 0 auto 0 0;
+	height: auto;
+	width: 6px;
 }
-
 .pass-it-on
 	.pass-it-on-song-disclosure[data-leaning="right"]
 	.pass-it-on-leaning-edge {
-	top: 0;
-	bottom: 0;
-	right: 0;
-	width: 9px;
-	background: linear-gradient(180deg, #38bdf8, #2563eb, #06b6d4, #38bdf8);
-	background-size: 100% 300%;
-	animation: pass-it-on-edge-flow 4.5s linear infinite;
-	box-shadow: -3px 0 16px rgb(37 99 235 / 45%);
+	inset: 0 0 0 auto;
+	height: auto;
+	width: 6px;
 }
-
-.pass-it-on
-	.pass-it-on-song-disclosure[data-leaning="center"]
-	.pass-it-on-leaning-edge {
-	top: 0;
-	left: 0;
-	right: 0;
-	height: 6px;
-	background: linear-gradient(90deg, #f59e0b, #eab308, #84cc16, #f59e0b);
-	background-size: 300% 100%;
-	animation: pass-it-on-edge-flow-x 5.5s linear infinite;
-}
-
-.pass-it-on
-	.pass-it-on-song-disclosure[data-leaning="unknown"]
-	.pass-it-on-leaning-edge {
-	top: 0;
-	left: 0;
-	right: 0;
-	height: 4px;
-	background: color-mix(in srgb, var(--color-leaning-unknown) 65%, transparent);
-}
-
-/* 3D Perspective Flip-In Scroll Reveal (Iteration 3) */
-.pass-it-on
-	.pass-it-on-years[data-reveal-ready="true"]
-	.pass-it-on-song-disclosure:not([data-in-view="true"]) {
-	opacity: 0;
-}
-
-.pass-it-on
-	.pass-it-on-years[data-reveal-ready="true"]
-	.pass-it-on-song-disclosure[data-leaning="left"]:not([data-in-view="true"]) {
-	transform: translate3d(-110px, 30px, -120px) rotateY(30deg);
-}
-
-.pass-it-on
-	.pass-it-on-years[data-reveal-ready="true"]
-	.pass-it-on-song-disclosure[data-leaning="right"]:not([data-in-view="true"]) {
-	transform: translate3d(110px, 30px, -120px) rotateY(-30deg);
-}
-
-.pass-it-on
-	.pass-it-on-years[data-reveal-ready="true"]
-	.pass-it-on-song-disclosure[data-leaning="center"]:not([data-in-view="true"]),
-.pass-it-on
-	.pass-it-on-years[data-reveal-ready="true"]
-	.pass-it-on-song-disclosure[data-leaning="unknown"]:not(
-		[data-in-view="true"]
-	) {
-	transform: translate3d(0, 72px, -110px) rotateX(24deg) scale(0.88);
-}
-
-.pass-it-on
-	.pass-it-on-years[data-reveal-ready="true"]
-	.pass-it-on-event-disclosure:not([data-in-view="true"]) {
-	opacity: 0;
-	transform: translate3d(0, 42px, -70px) rotateX(14deg) scale(0.95);
-}
-
-.pass-it-on
-	.pass-it-on-years[data-reveal-ready="true"]
-	.pass-it-on-song-disclosure[data-in-view="true"] {
-	opacity: 1;
-	transform: translate3d(0, 0, 0) rotateY(0deg) rotateX(0deg) scale(1);
-}
-
-.pass-it-on
-	.pass-it-on-years[data-reveal-ready="true"]
-	.pass-it-on-event-disclosure[data-in-view="true"] {
-	opacity: 1;
-	transform: none;
+@media (prefers-reduced-motion: no-preference) {
+	.pass-it-on-years[data-reveal-ready]
+		:is(.pass-it-on-song-disclosure, .pass-it-on-event-disclosure):not(
+			[data-in-view]
+		):not(:focus-within):not([open]) {
+		opacity: 0;
+	}
+	.pass-it-on-years[data-reveal-ready]
+		.pass-it-on-song-disclosure:not([data-in-view]):not(:focus-within):not(
+			[open]
+		) {
+		transform: translate(var(--slide, 0), 1rem) rotate(var(--slant, 0deg))
+			scale(0.94);
+	}
 }
 
 /* Conflict Short Intro to Hip-Hop Effect inside <summary> */
+
 .pass-it-on .pass-it-on-event-hiphop-intro {
 	display: block;
-	margin-top: 0.6rem;
-	padding-top: 0.6rem;
-	border-top: 1px dashed rgb(253 230 138 / 24%);
-	color: rgb(255 247 232 / 86%);
-	font-family: Arial, Helvetica, sans-serif;
-	font-size: 0.9rem;
-	font-weight: 400;
-	line-height: 1.55;
+	margin-top: 0.7rem;
+	padding-top: 0.7rem;
+	border-top: 1px dashed var(--pass-rule);
+	color: var(--pass-ink);
+	font: 400 0.97rem / 1.6 var(--archive-sans);
 }
-
 .pass-it-on .pass-it-on-event-hiphop-tag {
-	display: inline-block;
-	margin-inline-end: 0.45rem;
-	padding: 0.14rem 0.5rem;
-	border-radius: 999px;
-	background: rgb(245 216 115 / 18%);
-	border: 1px solid rgb(245 216 115 / 35%);
-	color: #fde68a;
-	font-family: "Courier New", Courier, monospace;
-	font-size: 0.66rem;
-	font-weight: 700;
-	letter-spacing: 0.06em;
+	display: block;
+	color: #ff937e;
+	font: 650 0.8rem var(--archive-mono);
 	text-transform: uppercase;
-	vertical-align: 0.05em;
+	margin-bottom: 0.25rem;
 }
 
 @media (max-width: 760px) {
-	.pass-it-on .pass-it-on-hero {
-		min-height: auto;
-	}
-
-	.pass-it-on .pass-it-on-hero-inner {
-		width: min(100% - 2rem, 40rem);
-		grid-template-columns: minmax(0, 1fr);
-		gap: 1rem;
-		padding-block: 2rem 6.5rem;
-	}
-
-	.pass-it-on .pass-it-on-title {
-		max-width: 10ch;
-		font-size: clamp(3.5rem, 15vw, 5rem);
-	}
-
-	.pass-it-on[dir="rtl"] h1.pass-it-on-title {
-		max-width: 12ch;
-		font-size: clamp(3.2rem, 13vw, 4.5rem);
-	}
-
-	.pass-it-on .pass-it-on-hero-art {
-		width: min(100%, 34rem);
-		margin-top: 0.5rem;
-	}
-
-	.pass-it-on .pass-it-on-ribbon-wide {
-		display: none;
-	}
-
-	.pass-it-on .pass-it-on-ribbon-narrow {
-		display: block;
-		width: 100%;
-		height: 100%;
-	}
-
 	.pass-it-on .pass-it-on-controls {
 		grid-template-columns: minmax(0, 1fr);
 		gap: 1rem;
@@ -2925,6 +2022,14 @@ html[data-theme="boombox"] .pass-it-on .pass-it-on-scrolly-backdrop-wash-dark {
 
 	.pass-it-on .pass-it-on-year-rail {
 		position: fixed;
+		opacity: 0;
+		visibility: hidden;
+		pointer-events: none;
+		transform: translateY(0.5rem);
+		transition:
+			opacity 0.2s ease,
+			visibility 0.2s,
+			transform 0.2s ease;
 		inset-inline: 0;
 		inset-block: auto 0;
 		z-index: 40;
@@ -2934,13 +2039,7 @@ html[data-theme="boombox"] .pass-it-on .pass-it-on-scrolly-backdrop-wash-dark {
 		margin-inline: 0;
 		border-top: 1px solid rgb(255 246 226 / 18%);
 		border-bottom: 0;
-		border-radius: 16px 16px 0 0;
-		background: linear-gradient(
-			180deg,
-			rgb(28 23 19 / 97%) 0%,
-			rgb(14 11 9 / 98%) 100%
-		);
-		box-shadow: 0 -10px 28px rgb(0 0 0 / 55%);
+
 		padding: 0.4rem 0.75rem calc(0.4rem + env(safe-area-inset-bottom, 0px));
 		padding-left: calc(0.75rem + env(safe-area-inset-left, 0px));
 		padding-right: calc(0.75rem + env(safe-area-inset-right, 0px));
@@ -2959,35 +2058,6 @@ html[data-theme="boombox"] .pass-it-on .pass-it-on-scrolly-backdrop-wash-dark {
 		grid-row: 1;
 	}
 
-	.pass-it-on .pass-it-on-rail-controls {
-		grid-column: 1 / -1;
-		grid-row: 2;
-		width: 100%;
-		justify-content: space-between;
-	}
-
-	.pass-it-on .pass-it-on-rail-arrow {
-		width: 2.75rem;
-		min-width: 2.75rem;
-	}
-
-	.pass-it-on .pass-it-on-dock-submit {
-		bottom: 8rem;
-		min-height: 2.75rem;
-		border-radius: 999px;
-		background: var(--pass-yellow);
-		box-shadow: none;
-		color: var(--pass-ink);
-		font-size: 0.75rem;
-		line-height: 1.1;
-		padding: 0.45rem 0.7rem;
-		max-width: 7rem;
-		text-align: center;
-		transform: none;
-		transition: none;
-		white-space: normal;
-	}
-
 	.pass-it-on .pass-it-on-year {
 		padding-inline-start: 0;
 		scroll-margin-top: 12px;
@@ -2995,9 +2065,11 @@ html[data-theme="boombox"] .pass-it-on .pass-it-on-scrolly-backdrop-wash-dark {
 	}
 
 	.pass-it-on .pass-it-on-year-spool {
-		justify-content: center;
-		margin-inline: auto;
-		font-size: clamp(3.25rem, 13vw, 4.75rem);
+		font-size: clamp(4rem, 19vw, 6rem);
+	}
+	.pass-it-on-year-spool::before,
+	.pass-it-on-year-spool::after {
+		mask-size: 16rem 100%;
 	}
 
 	.pass-it-on .pass-it-on-year-columns {
@@ -3005,8 +2077,7 @@ html[data-theme="boombox"] .pass-it-on .pass-it-on-scrolly-backdrop-wash-dark {
 	}
 
 	.pass-it-on .pass-it-on-event-disclosure {
-		padding: 0.4rem 0.95rem 0.55rem;
-		border-radius: 16px;
+		padding-inline: 1rem;
 	}
 
 	.pass-it-on .pass-it-on-lane {
@@ -3025,193 +2096,41 @@ html[data-theme="boombox"] .pass-it-on .pass-it-on-scrolly-backdrop-wash-dark {
 		padding: 0.2rem 0.35rem;
 	}
 
-	.pass-it-on .pass-it-on-year-rail {
-		border-radius: 16px 16px 0 0;
-	}
-
-	.pass-it-on .pass-it-on-scrubber-reel {
-		width: 24px;
-		height: 24px;
-	}
-
-	.pass-it-on .pass-it-on-scrubber-reel-rotor {
-		width: 22px;
-		height: 22px;
-	}
-
-	.pass-it-on .pass-it-on-scrubber-counter {
-		display: none;
-	}
-
 	.pass-it-on .pass-it-on-spectrum-axis {
-		display: grid;
-		grid-template-columns: repeat(3, minmax(0, 1fr));
-		margin-inline: 0.5rem;
-		padding: 0.35rem 0.4rem;
-		gap: 0.25rem;
+		gap: 0.3rem;
+		padding-inline: 0.6rem;
 	}
-
 	.pass-it-on .pass-it-on-spectrum-pill {
-		justify-content: center;
-		text-align: center;
-		font-size: 0.62rem;
-		padding: 0.22rem 0.3rem;
-		white-space: nowrap;
-		overflow: hidden;
-		text-overflow: ellipsis;
+		font-size: 0.72rem;
+		padding: 0.35rem 0.2rem;
+		text-wrap: balance;
 	}
-
 	.pass-it-on .pass-it-on-song-disclosure {
-		width: 92%;
-		padding: 0.3rem 0.75rem 0.4rem;
-	}
-
-	.pass-it-on .pass-it-on-song-disclosure[data-leaning="left"] {
-		padding-left: 1.05rem;
-		padding-inline-end: 2.6rem;
-	}
-
-	.pass-it-on .pass-it-on-song-disclosure[data-leaning="right"] {
-		padding-right: 1.05rem;
-		padding-inline-end: 2.6rem;
-	}
-
-	.pass-it-on .pass-it-on-song-disclosure[data-leaning="center"],
-	.pass-it-on .pass-it-on-song-disclosure[data-leaning="unknown"] {
 		width: 96%;
-	}
-
-	.pass-it-on .pass-it-on-event-hiphop-intro {
-		font-size: 0.8rem;
+		padding-inline: 1rem;
 	}
 }
-@media (max-width: 420px) {
-	.pass-it-on .pass-it-on-hero-inner {
-		padding-block-end: 4rem;
-	}
 
-	.pass-it-on .pass-it-on-hero-art {
-		align-items: stretch;
-		flex-direction: column;
-		gap: 0.75rem;
-		padding: 0;
-	}
-
-	.pass-it-on .pass-it-on-cassette {
-		flex: 0 0 auto;
-		max-width: 100%;
-	}
-
-	.pass-it-on .pass-it-on-j-card {
-		position: relative;
-		inset-inline-start: auto;
-		bottom: auto;
-		box-sizing: border-box;
-		width: 100%;
-		max-width: 28rem;
-		margin: 0;
-		transform: none;
-	}
-
-	.pass-it-on .pass-it-on-utility-row {
-		padding-inline: 0.65rem;
-	}
-
-	.pass-it-on .pass-it-on-utility-controls {
-		gap: 0.25rem;
-	}
-
-	.pass-it-on .pass-it-on-utility-row a {
-		font-size: 0.68rem;
-		padding-inline: 0.55rem;
-	}
-
-	.pass-it-on .pass-it-on-year-spool {
-		flex-wrap: wrap;
-		justify-content: flex-start;
-	}
-}
 @media (prefers-reduced-motion: reduce) {
-	.pass-it-on .pass-it-on-theme-thumb {
-		transition: none;
-	}
-	.pass-it-on .pass-it-on-cassette,
-	.pass-it-on .pass-it-on-event-disclosure,
-	.pass-it-on .pass-it-on-year-reel {
-		animation: none;
-	}
 	.pass-it-on .pass-it-on-year-rail,
 	.pass-it-on .pass-it-on-rail-years {
 		scroll-behavior: auto;
 		scroll-snap-type: none;
 	}
-	.pass-it-on .pass-it-on-event-disclosure:hover {
-		transform: rotate(-0.7deg);
-	}
-
+	.pass-it-on .pass-it-on-year-rail,
 	.pass-it-on .pass-it-on-scrolly-backdrop-layer,
+	.pass-it-on .pass-it-on-event-disclosure,
 	.pass-it-on .pass-it-on-song-disclosure,
 	.pass-it-on .pass-it-on-tape-progress {
 		transition: none;
 	}
-
-	.pass-it-on .pass-it-on-scrolly-backdrop-layer {
-		transform: none;
-	}
-
+	.pass-it-on .pass-it-on-scrolly-backdrop-layer,
 	.pass-it-on .pass-it-on-scrubber-reel-rotor {
-		transform: none;
-	}
-
-	.pass-it-on
-		.pass-it-on-song-disclosure[data-leaning]
-		.pass-it-on-leaning-edge,
-	.pass-it-on .pass-it-on-leaning-edge {
-		animation: none;
-	}
-
-	.pass-it-on
-		.pass-it-on-years[data-reveal-ready="true"]
-		.pass-it-on-song-disclosure:not([data-in-view="true"]),
-	.pass-it-on
-		.pass-it-on-years[data-reveal-ready="true"]
-		.pass-it-on-event-disclosure:not([data-in-view="true"]) {
-		opacity: 1;
 		transform: none;
 	}
 }
 
 /* Stats and resolution-shift chart */
-.pass-it-on.pass-it-on-chart-page {
-	--pass-sky: #e3edff;
-	--pass-paper: #edf2fb;
-	--pass-paper-hi: #f9fbff;
-	--pass-ink: #17253b;
-	--pass-muted: #435674;
-	--pass-rule: rgb(42 74 126 / 22%);
-}
-
-html[data-theme="boombox"] .pass-it-on.pass-it-on-chart-page {
-	--pass-sky: #111d30;
-	--pass-paper: #0d1625;
-	--pass-paper-hi: #1a293e;
-	--pass-ink: #f1f5fc;
-	--pass-muted: #b7c7df;
-	--pass-rule: rgb(167 192 229 / 26%);
-}
-
-.stats-intro {
-	width: 100%;
-}
-
-.stats-kicker {
-	margin: 0 0 0.4rem;
-	font-size: 0.72rem;
-	font-weight: 900;
-	letter-spacing: 0.18em;
-	text-transform: uppercase;
-	color: var(--pass-muted);
-}
 
 .stats-description {
 	max-width: 760px;
@@ -3222,45 +2141,35 @@ html[data-theme="boombox"] .pass-it-on.pass-it-on-chart-page {
 }
 
 .stats-tabs {
-	display: inline-flex;
+	display: flex;
 	flex-wrap: wrap;
-	max-width: 100%;
-	gap: 0.35rem;
-	margin-top: 1.15rem;
-	padding: 0.25rem;
+	gap: 0.5rem;
+	margin-top: 1.5rem;
+}
+.pass-it-on .stats-tabs a {
+	display: grid;
+	place-items: center;
+	border-radius: 5px;
+	min-height: 2.75rem;
+	padding: 0.6rem 1rem;
 	border: 1px solid var(--pass-rule);
-	border-radius: 999px;
-	background: var(--pass-paper-hi);
-	box-shadow: 0 8px 22px color-mix(in srgb, var(--pass-ink) 12%, transparent);
-}
-
-.stats-tabs a {
-	border-radius: 999px;
-	padding: 0.62rem 1rem;
-	font-size: 0.82rem;
-	font-weight: 900;
-	color: var(--pass-muted);
-	text-decoration: none;
-	transition:
-		background 160ms ease,
-		color 160ms ease,
-		transform 160ms ease;
-}
-
-.stats-tabs a:hover {
+	font-size: 0.9rem;
+	font-weight: 650;
 	color: var(--pass-ink);
-	transform: translateY(-1px);
+	text-decoration: none;
 }
-
-.stats-tabs a.active {
-	background: var(--pass-yellow);
-	color: #2b241d;
+.pass-it-on .stats-tabs a:hover {
+	background: var(--pass-paper-hi);
+}
+.pass-it-on .stats-tabs a.active {
+	background: var(--vermilion);
+	color: var(--pass-paper);
 }
 
 .resolution-chart {
 	padding: clamp(1rem, 3vw, 2rem);
 	border: 1px solid var(--pass-rule);
-	border-radius: 28px;
+	border-radius: 10px;
 	background: var(--pass-paper-hi);
 	box-shadow: 0 24px 70px rgb(6 12 24 / 22%);
 }
@@ -3272,35 +2181,27 @@ html[data-theme="boombox"] .pass-it-on.pass-it-on-chart-page {
 	margin-bottom: 1.4rem;
 }
 
-.resolution-chart-summary > div {
+.pass-it-on .resolution-chart-summary > div {
 	padding: 1rem;
 	border: 1px solid var(--pass-rule);
-	border-radius: 18px;
+	border-radius: 6px;
 	background: color-mix(in srgb, var(--pass-paper) 68%, transparent);
 }
 
-.resolution-chart-summary strong {
+.pass-it-on .resolution-chart-summary strong {
 	display: block;
-	font-family: var(--font-display, inherit);
-	font-size: clamp(1.9rem, 5vw, 3rem);
-	line-height: 1;
+	font: 900 clamp(1.9rem, 5vw, 3rem) / 1 var(--archive-display);
 }
-
-.resolution-chart-summary span {
+.pass-it-on .resolution-chart-summary span {
 	display: block;
 	margin-top: 0.35rem;
-	font-size: 0.73rem;
-	font-weight: 900;
-	letter-spacing: 0.06em;
+	font: 600 0.8rem / 1.3 var(--archive-mono);
 	text-transform: uppercase;
 	color: var(--pass-muted);
 }
-
-.resolution-chart-title {
-	margin: 0;
-	font-family: var(--font-display, inherit);
-	font-size: clamp(1.45rem, 4vw, 2.35rem);
-	line-height: 1.05;
+.pass-it-on .resolution-chart-title {
+	margin-bottom: 0.4rem;
+	font: 750 clamp(1.45rem, 3vw, 2rem) / 1.15 var(--archive-sans);
 }
 
 .resolution-chart-description,
@@ -3423,13 +2324,13 @@ html[data-theme="boombox"] .pass-it-on.pass-it-on-chart-page {
 	color: var(--pass-muted);
 }
 
-.resolution-chart-legend span {
+.pass-it-on .resolution-chart-legend span {
 	display: inline-flex;
 	align-items: center;
 	gap: 0.45rem;
 }
 
-.resolution-chart-legend i {
+.pass-it-on .resolution-chart-legend i {
 	display: inline-block;
 	width: 13px;
 	height: 13px;
@@ -3472,27 +2373,23 @@ html[data-theme="boombox"] .pass-it-on.pass-it-on-chart-page {
 }
 
 @media (max-width: 640px) {
-	.stats-tabs {
-		display: flex;
-		width: min(100%, 25rem);
-		border-radius: 1rem;
-	}
-
-	.stats-tabs a {
+	.pass-it-on .stats-tabs a {
 		flex: 1 1 28%;
-		align-content: center;
-		padding: 0.48rem 0.55rem;
-		font-size: 0.72rem;
-		line-height: 1.15;
+		font-size: 0.8rem;
+		padding: 0.45rem;
 		text-align: center;
 	}
-
 	.resolution-chart {
-		border-radius: 20px;
-		padding: 0.9rem;
+		padding: 0.85rem;
 	}
-
 	.resolution-chart-summary {
-		grid-template-columns: 1fr;
+		gap: 0.4rem;
+	}
+	.pass-it-on .resolution-chart-summary > div {
+		padding: 0.45rem;
+	}
+	.pass-it-on .resolution-chart-summary span {
+		font-size: 0.68rem;
+		overflow-wrap: anywhere;
 	}
 }
