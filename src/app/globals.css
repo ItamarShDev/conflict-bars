@@ -1581,13 +1581,18 @@ html[data-theme="boombox"] .pass-it-on .pass-it-on-no-match button {
 .pass-it-on .pass-it-on-scrolly-backdrop-layer {
 	position: absolute;
 	inset: 0;
-	opacity: 0;
-	transition: opacity 700ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-.pass-it-on .pass-it-on-scrolly-backdrop-layer[data-active="true"] {
-	opacity: 1;
-	@starting-style {
+/* Keep the previous image opaque underneath, even during interrupted fades. */
+@media (prefers-reduced-motion: no-preference) {
+	.pass-it-on
+		.pass-it-on-scrolly-backdrop-layer[data-active="true"]:not(:first-child) {
+		animation: event-crossfade 500ms cubic-bezier(0.22, 1, 0.36, 1);
+	}
+}
+
+@keyframes event-crossfade {
+	from {
 		opacity: 0;
 	}
 }
@@ -2180,7 +2185,6 @@ html[data-theme="boombox"] .pass-it-on .pass-it-on-scrolly-backdrop-wash-dark {
 		scroll-snap-type: none;
 	}
 	.pass-it-on .pass-it-on-year-rail,
-	.pass-it-on .pass-it-on-scrolly-backdrop-layer,
 	.pass-it-on .pass-it-on-event-disclosure,
 	.pass-it-on .pass-it-on-song-disclosure,
 	.pass-it-on .pass-it-on-tape-progress {

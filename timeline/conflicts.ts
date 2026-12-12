@@ -113,6 +113,7 @@ export const israeliConflicts: EventsTimeline[] = [
 		conflict: {
 			title: "Second Intifada (Al-Aqsa Intifada)",
 			backgroundImage: "/pass-it-on/events/al-aqsa.webp",
+			cardImagePosition: "center 20%",
 			title_he: "האינתיפאדה השנייה (אינתיפאדת אל-אקצא)",
 			reason:
 				"Palestinian uprising triggered by Ariel Sharon's visit to Temple Mount",
@@ -192,6 +193,7 @@ export const israeliConflicts: EventsTimeline[] = [
 		conflict: {
 			title: "Israeli Disengagement from Gaza",
 			backgroundImage: "/pass-it-on/events/disengagement.webp",
+			cardImagePosition: "center 65%",
 			title_he: "ההתנתקות הישראלית מרצועת עזה",
 			reason: "Israel unilaterally withdrew from Gaza Strip settlements",
 			reason_he: "ישראל נסוגה באופן חד-צדדי מההתנחלויות ברצועת עזה",
@@ -297,6 +299,7 @@ export const israeliConflicts: EventsTimeline[] = [
 		conflict: {
 			title: "Operation Cast Lead (Gaza War)",
 			backgroundImage: "/pass-it-on/events/gaza-coast.webp",
+			cardImagePosition: "center 68%",
 			title_he: "מבצע עופרת יצוקה (מלחמת עזה)",
 			reason:
 				"Israeli military operation in response to Hamas rocket fire from Gaza",
@@ -392,6 +395,7 @@ export const israeliConflicts: EventsTimeline[] = [
 		conflict: {
 			title: "Great March of Return",
 			backgroundImage: "/pass-it-on/events/march-of-return.webp",
+			cardImagePosition: "center 65%",
 			title_he: "צעדת השיבה הגדולה",
 			reason:
 				"Palestinian protests along Gaza-Israel border leading to violent clashes",
@@ -494,6 +498,7 @@ export const israeliConflicts: EventsTimeline[] = [
 		conflict: {
 			title: "Operation Swords of Iron (2023 Israel-Hamas War)",
 			backgroundImage: "/pass-it-on/events/october-seven.webp",
+			cardImagePosition: "center 29%",
 			title_he: "מבצע חרבות ברזל (מלחמת ישראל-חמאס 2023)",
 			reason:
 				"Hamas attack on Israel led to major Israeli military operation in Gaza",

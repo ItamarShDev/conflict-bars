@@ -33,7 +33,7 @@ describe("ScrollyBackdrop", () => {
 			resolve(process.cwd(), "src/app/globals.css"),
 			"utf8",
 		);
-		expect(css).toContain(
+		expect(css.replace(/\s+/g, " ")).toContain(
 			'.pass-it-on .pass-it-on-scrolly-backdrop-layer[data-active="true"]',
 		);
 	});

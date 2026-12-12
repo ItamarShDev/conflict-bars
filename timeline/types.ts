@@ -3,6 +3,7 @@ export type EventsTimeline = {
 	conflict?: {
 		title: string;
 		backgroundImage?: string;
+		cardImagePosition?: string;
 		title_he?: string; // Hebrew translation
 		reason: string;
 		reason_he?: string; // Hebrew translation

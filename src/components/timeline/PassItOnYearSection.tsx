@@ -51,7 +51,13 @@ function EventDetails({
 			<summary className="pass-it-on-event-summary">
 				{conflict.backgroundImage && (
 					<span className="pass-it-on-event-art">
-						<Image src={conflict.backgroundImage} alt="" fill unoptimized />
+						<Image
+							src={conflict.backgroundImage}
+							alt=""
+							fill
+							unoptimized
+							style={{ objectPosition: conflict.cardImagePosition }}
+						/>
 					</span>
 				)}
 				<span className="pass-it-on-event-heading">
