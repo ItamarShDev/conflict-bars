@@ -76,7 +76,7 @@ Open http://localhost:3000 — `/` redirects to `/he` (see `next.config.ts`); `/
 - `npm run generate-songs` — rebuild `data/songs-generated.json` from `data/`
 - `npm run lint` — Biome check; `npm run format` — Biome write; `npm run typecheck` — `tsc --noEmit`
 - `npm test` — run the Vitest regression suite (include with lint, typecheck and build before opening a PR)
-- Legacy Convex migration/reset scripts remain available for historical database maintenance; the app does not need a Convex deployment.
+- Legacy Convex migration/reset scripts require Node.js 22 or newer. They remain available for historical database maintenance; the app does not need a Convex deployment.
 
 ## Content Model
 
