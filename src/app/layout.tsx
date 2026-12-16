@@ -9,6 +9,7 @@ import {
 } from "next/font/google";
 import "./globals.css";
 import { Analytics } from "@vercel/analytics/next";
+import { translations } from "@/components/timeline/translations";
 
 const barlow = Barlow_Condensed({
 	variable: "--font-barlow",
@@ -43,7 +44,7 @@ const libreFranklin = Libre_Franklin({
 
 export const metadata: Metadata = {
 	metadataBase: new URL("https://www.conflictbars.org"),
-	title: "חרוזים מסוכסכים",
+	title: translations.he.title,
 	description:
 		"ציר זמן אינטראקטיבי לחקר אמני היפ־הופ ישראליים ואירועים מרכזיים לאורך השנים",
 	icons: {
@@ -51,8 +52,8 @@ export const metadata: Metadata = {
 	},
 	openGraph: {
 		type: "website",
-		siteName: "חרוזים מסוכסכים",
-		title: "חרוזים מסוכסכים",
+		siteName: translations.he.title,
+		title: translations.he.title,
 		description:
 			"ציר זמן אינטראקטיבי לחקר אמני היפ־הופ ישראליים ואירועים מרכזיים לאורך השנים",
 		locale: "he_IL",

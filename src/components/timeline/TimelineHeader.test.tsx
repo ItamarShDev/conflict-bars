@@ -6,7 +6,7 @@ import { TimelineHeader } from "./TimelineHeader";
 vi.mock("./HelpModal", () => ({ HelpModal: () => null }));
 
 const props = {
-	title: "חרוזים מסוכסכים",
+	title: "ביט מסוכסך",
 	subtitle: "היפ־הופ לצד הקשר היסטורי",
 	lang: "he" as const,
 	nav: { href: "/bubble", label: "תרשים" },
@@ -21,7 +21,7 @@ describe("TimelineHeader layouts", () => {
 		const html = renderToStaticMarkup(<TimelineHeader {...props} />);
 		expect(html).toContain("control-bar sticky");
 		expect(html).toContain("<h1");
-		expect(html).toContain("חרוזים מסוכסכים");
+		expect(html).toContain(props.title);
 	});
 
 	it("uses a compact non-sticky utility row when requested", () => {
