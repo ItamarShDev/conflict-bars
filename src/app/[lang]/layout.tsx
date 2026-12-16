@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { translations } from "@/components/timeline/translations";
 import { requireLocale } from "@/utils/locale";
 import { HtmlLocaleSync } from "./HtmlLocaleSync";
+import { socialImage } from "./social-image";
 
 export async function generateMetadata({
 	params,
@@ -12,6 +13,7 @@ export async function generateMetadata({
 	requireLocale(lang);
 	const isHebrew = lang === "he";
 	const siteTitle = translations[lang].title;
+	const images = [socialImage(lang)];
 	const description = isHebrew
 		? "ציר זמן אינטראקטיבי לחקר אמני היפ־הופ ישראליים ואירועים מרכזיים לאורך השנים"
 		: "An interactive timeline exploring Israeli hip-hop artists and key events across years and decades";
@@ -27,6 +29,7 @@ export async function generateMetadata({
 			icon: "/favicon.svg",
 		},
 		openGraph: {
+			images,
 			type: "website",
 			siteName: siteTitle,
 			title: siteTitle,
@@ -36,6 +39,7 @@ export async function generateMetadata({
 			alternateLocale: isHebrew ? ["en_US"] : ["he_IL"],
 		},
 		twitter: {
+			images,
 			card: "summary_large_image",
 			title: siteTitle,
 			description,
