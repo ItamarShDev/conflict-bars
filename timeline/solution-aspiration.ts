@@ -57,6 +57,7 @@ export const solutionAspirationAnnotations: Record<
 		confidence: "low",
 		evidenceBasis: "unavailable",
 		evidence: "",
+		sourceUrl: undefined,
 		rationale: {
 			en: "No authoritative lyric sheet was found, so the song’s position on a political resolution cannot be classified.",
 			he: "לא נמצאה גרסת מילים סמכותית, ולכן אין לסווג את עמדת השיר בנוגע להסדר מדיני.",
