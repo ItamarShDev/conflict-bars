@@ -123,4 +123,36 @@ export const koshaDillz2020s = [
 				"https://music.apple.com/us/album/time-for-a-conversation-macklemore-response-single/1745656214",
 		},
 	},
+	{
+		name: "Habaita (הביתה)",
+		artist: "Kosha Dillz",
+		published_date: "2025-10-24",
+		political_leaning: "unknown",
+		language: "English/Hebrew",
+		lyric_sample: {
+			original_language: "en",
+			hebrew: "הביתה לא בשבילי ולא בשבילך / זה בשבילנו / הביתה",
+			english_translation: "habaita not for me and you / it's for us / habaita",
+		},
+		context: {
+			en: "Kosha Dillz says the song was created at the October 2025 hostage release and recorded days later for those who returned, those not yet returned, and the fallen. Reuters documents the October 13 release of the last 20 living Israeli hostages under the ceasefire exchange, alongside Israel’s release of Palestinian detainees.",
+			he: "קושה דילז אומר שהשיר נוצר בעת שחרור החטופים באוקטובר 2025 והוקלט ימים אחר כך, עבור השבים, מי שעדיין לא שבו והנופלים. רויטרס מתעד את שחרורם של 20 החטופים החיים האחרונים ב־13 באוקטובר במסגרת שביתת־הנשק והחילופים, במקביל לשחרור עצורים פלסטינים על ידי ישראל.",
+			sources: [
+				{
+					url: "https://koshadillz.bandcamp.com/track/habaita",
+					en: "Kosha Dillz’s note on the hostage-release context",
+					he: "הערת קושה דילז על ההקשר של שחרור החטופים",
+				},
+				{
+					url: "https://www.reuters.com/world/middle-east/israelis-honour-trump-hostages-return-home-two-years-after-their-capture-2025-10-12/",
+					en: "Reuters on the hostage and detainee releases",
+					he: "רויטרס על שחרור החטופים והעצורים",
+				},
+			],
+		},
+		links: {
+			song_info:
+				"https://music.apple.com/us/album/habaita-%D7%94%D7%91%D7%99%D7%AA%D7%94-single/1847684211",
+		},
+	},
 ] satisfies FileSongList;

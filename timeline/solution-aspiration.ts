@@ -29,6 +29,63 @@ export const solutionAspirationAnnotations: Record<
 	string,
 	SolutionAspirationAnnotation
 > = {
+	"fawzi & smokaholic::fahem (فاهم)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "مليان سنابل مزروع ألغام مرشوش آلام",
+		sourceUrl: "https://bltnm.bandcamp.com/track/fahem",
+		rationale: {
+			en: "The verses invoke return, mines, bombs and fighting under occupation without proposing a political settlement.",
+			he: "הבתים מזכירים שיבה, מוקשים, פצצות ולחימה בצל הכיבוש בלי להציע הסדר מדיני.",
+		},
+	},
+	"shaanan streett & dj mesh::עיר במקלט (ir bemiklat / city in a shelter)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "בזמן שאני כותב שורות מאה ואחד אחים ואחיות במנהרות",
+		sourceUrl:
+			"https://shironet.mako.co.il/artist?lang=1&prfid=933&type=lyrics&wrkid=65211",
+		rationale: {
+			en: "The protest lyric criticizes the government and invokes hostages without proposing terms for ending the conflict.",
+			he: "מילות המחאה מבקרות את הממשלה ומזכירות חטופים בלי להציע תנאים לסיום הסכסוך.",
+		},
+	},
+	"fawzi & al nather::arak (أراك)": {
+		category: "insufficient_evidence",
+		confidence: "low",
+		evidenceBasis: "unavailable",
+		evidence: "",
+		rationale: {
+			en: "No authoritative lyric sheet was found, so the song’s position on a political resolution cannot be classified.",
+			he: "לא נמצאה גרסת מילים סמכותית, ולכן אין לסווג את עמדת השיר בנוגע להסדר מדיני.",
+		},
+	},
+	"kosha dillz::habaita (הביתה)": {
+		category: "no_clear_resolution",
+		confidence: "medium",
+		evidenceBasis: "catalog_excerpt",
+		evidence: "habaita not for me and you / it's for us / habaita",
+		sourceUrl: "https://open.spotify.com/track/3fCnkYB8fl0m5lrmaZlset",
+		rationale: {
+			en: "The verified hook frames the homecoming as collective, but the excerpt does not propose a political settlement.",
+			he: "הפזמון שאומת מציב את השיבה כמשהו קולקטיבי, אך הקטע אינו מציע הסדר מדיני.",
+		},
+	},
+	"vxodoo daddy::צפרדע במים רותחים (tzfardea bemayim rotchim / frog in boiling water)":
+		{
+			category: "no_clear_resolution",
+			confidence: "medium",
+			evidenceBasis: "catalog_excerpt",
+			evidence: "למה אני עושה מוזיקה במדינה שלא מחזירה חטופים?",
+			sourceUrl:
+				"https://www.mako.co.il/news-entertainment/2025_q3/Article-634b17d32a06891027.htm",
+			rationale: {
+				en: "The quoted line protests the failure to return hostages without expressing a preferred conflict resolution.",
+				he: "השורה המצוטטת מוחה על כך שהמדינה לא מחזירה חטופים בלי לבטא פתרון מועדף לסכסוך.",
+			},
+		},
 	"hatikva 6 (התקווה 6)::שווייה שווייה (shvoye shvoye)": {
 		category: "no_clear_resolution",
 		confidence: "medium",

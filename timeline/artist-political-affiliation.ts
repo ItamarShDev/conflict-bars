@@ -690,6 +690,12 @@ export const artistPoliticalAffiliation: Record<
 		notes:
 			"Co-billed Israeli release associated with October 7; the exact Shaanan Street performance credit remains qualified by conflicting sources.",
 	},
+	"Shaanan Streett & DJ Mesh": {
+		era: "2020s",
+		affiliation: "Unknown",
+		notes:
+			"Israeli rapper and producer collaboration; no joint political affiliation assigned.",
+	},
 	"Ori Comay (אורי קומאי)": {
 		era: "2020s–present",
 		affiliation: "Israeli / War response",
@@ -1026,6 +1032,12 @@ export const artistPoliticalAffiliation: Record<
 		affiliation: "Unknown",
 		notes:
 			"Jordanian-American rapper and producer; this entry features Palestinian rapper Abu Batata.",
+	},
+	"Vxodoo Daddy": {
+		era: "2020s",
+		affiliation: "Unknown",
+		notes:
+			"Tel Aviv rapper and producer Yotam Jonathan Ravivo; no artist-level political affiliation assigned.",
 	},
 	"Tamir Bar (תמיר בר)": {
 		era: "2020s–present",

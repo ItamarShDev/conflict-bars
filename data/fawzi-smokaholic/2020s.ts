@@ -35,4 +35,33 @@ export const fawziSmokaholic2020s = [
 				"https://music.apple.com/cy/album/fish-majal-single/6778822221",
 		},
 	},
+	{
+		name: "FAHEM (فاهم)",
+		artist: "Fawzi & Smokaholic",
+		published_date: "2025-05-05",
+		language: "Arabic",
+		political_leaning: "unknown",
+		lyric_sample: {
+			original_language: "ar",
+			arabic: "مليان سنابل مزروع ألغام مرشوش آلام / أكوام من القنابل",
+			hebrew: "מלא שיבולים, זרוע מוקשים, מרוסס בכאב / ערימות של פצצות",
+			english_translation:
+				"Full of ears of wheat, sown with mines, sprinkled with pain / piles of bombs",
+		},
+		context: {
+			en: "Scene Noise describes the Ramallah BLTNM track as a sarcastic examination of power dynamics under the Israeli occupation. The label-published lyrics move between return to the homeland, mines, wounds, bombs and fighting.",
+			he: "Scene Noise מתאר את הטרק של BLTNM מרמאללה כבחינה סרקסטית של יחסי הכוח בכיבוש הישראלי. המילים שפורסמו בבנדקאמפ של BLTNM עוברות בין חזרה אל הארץ, מוקשים, פצעים, פצצות ולחימה.",
+			sources: [
+				{
+					url: "https://scenenoise.com/New-Music/Rap-of-the-Week-May-5-12",
+					en: "Scene Noise on the track and occupation power dynamics",
+					he: "Scene Noise על הטרק ויחסי הכוח בכיבוש",
+				},
+			],
+		},
+		links: {
+			lyrics: "https://bltnm.bandcamp.com/track/fahem",
+			song_info: "https://music.apple.com/us/album/fahem-single/1812486128",
+		},
+	},
 ] satisfies FileSongList;
