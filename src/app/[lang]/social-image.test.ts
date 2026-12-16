@@ -13,8 +13,8 @@ describe("social images", () => {
 	it.each(["he", "en"] as const)(
 		"shares the %s mixtape cover on the timeline and stats pages",
 		async (lang) => {
-			const url = `/pass-it-on/cover-${lang}.png`;
-			const png = await readFile(join(process.cwd(), "public", url));
+			const path = `/pass-it-on/cover-${lang}.png`;
+			const png = await readFile(join(process.cwd(), "public", path));
 			// The PNG header stores the width and height as big-endian integers.
 			expect(png.toString("ascii", 1, 4)).toBe("PNG");
 			expect(png.readUInt32BE(16)).toBe(1200);
@@ -26,7 +26,7 @@ describe("social images", () => {
 				});
 				expect(metadata.openGraph?.images).toEqual([
 					{
-						url,
+						url: lang === "he" ? `${path}?v=2` : path,
 						type: "image/png",
 						width: 1200,
 						height: 630,

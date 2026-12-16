@@ -21,7 +21,9 @@ describe("Hebrew document metadata", () => {
 		);
 
 		expect(html).toContain('<html lang="he" dir="rtl"');
-		expect(metadata.title).toBe("חרוזים מסוכסכים");
+		expect(metadata.title).toBe("ביט מסוכסך");
+		expect(metadata.openGraph?.title).toBe(metadata.title);
+		expect(metadata.openGraph?.siteName).toBe(metadata.title);
 		expect(metadata.description).toContain("ציר זמן אינטראקטיבי");
 		expect(metadata.openGraph?.locale).toBe("he_IL");
 		expect(viewport).toMatchObject({

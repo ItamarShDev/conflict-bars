@@ -14,7 +14,10 @@ describe("route metadata and document wrapper", () => {
 			}),
 		);
 
-		expect(metadata.title).toBe("חרוזים מסוכסכים");
+		expect(metadata.title).toBe("ביט מסוכסך");
+		expect(metadata.openGraph?.title).toBe(metadata.title);
+		expect(metadata.openGraph?.siteName).toBe(metadata.title);
+		expect(metadata.twitter?.title).toBe(metadata.title);
 		expect(metadata.description).toContain("ציר זמן אינטראקטיבי");
 		expect(metadata.alternates?.canonical).toBe("https://www.conflictbars.org");
 		expect(metadata.alternates?.languages).toEqual({
