@@ -21,6 +21,11 @@ const nextConfig: NextConfig = {
 	},
 	async rewrites() {
 		return [
+			// Keep previously shared metadata image URLs working.
+			{
+				source: "/:lang(he|en)/:image(opengraph-image|twitter-image)",
+				destination: "/pass-it-on/cover-:lang.png",
+			},
 			{
 				source: "/",
 				destination: "/he",

@@ -14,6 +14,7 @@ import { translations } from "@/components/timeline/translations";
 import { loadFileSongs } from "@/utils/file-songs";
 import { requireLocale } from "@/utils/locale";
 import { getCatalogStats } from "@/utils/timeline";
+import { socialImage } from "../../social-image";
 
 export async function generateMetadata({
 	params,
@@ -25,6 +26,7 @@ export async function generateMetadata({
 	const tab = parseStatsTab(tabSegments);
 	if (!tab) notFound();
 	const t = translations[lang];
+	const images = [socialImage(lang)];
 	const title = `${tab === "resolution" ? t.stats.title : t.stats.tabs[tab]} - ${t.title}`;
 	const canonical = `https://www.conflictbars.org${statsHref(lang, tab)}`;
 
@@ -33,6 +35,7 @@ export async function generateMetadata({
 		description: t.stats.description,
 		alternates: { canonical },
 		openGraph: {
+			images,
 			type: "website",
 			siteName: t.title,
 			title,
@@ -41,6 +44,7 @@ export async function generateMetadata({
 			locale: lang === "he" ? "he_IL" : "en_US",
 		},
 		twitter: {
+			images,
 			card: "summary_large_image",
 			title,
 			description: t.stats.description,
