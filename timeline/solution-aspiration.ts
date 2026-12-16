@@ -4840,6 +4840,166 @@ export const solutionAspirationAnnotations: Record<
 			he: "השיר מתאר את המציאות הכאוטית של המלחמה והטראומה הלאומית מבלי להציע פתרון מדיני ספציפי.",
 		},
 	},
+	"noga erez (נגה ארז)::dumb": {
+		category: "peaceful_resolution",
+		confidence: "medium",
+		evidenceBasis: "full_lyrics",
+		evidence: "ונפסיק לריב כמו פרחות כבר לפני שישפך עוד דם",
+		sourceUrl: "https://readdork.com/lyrics/noga-erez-dumb-feat-tuna",
+		rationale: {
+			en: "Tuna’s verse asks listeners to stop fighting before more blood is spilled, without naming a political arrangement.",
+			he: "הבית של טונה מבקש להפסיק את הריב לפני שישפך עוד דם, בלי לנקוב בהסדר מדיני.",
+		},
+	},
+	"tuna (טונה)::סרט ערבי (seret aravi / arab movie)": {
+		category: "peaceful_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "Aiwa כולם ביחד / I come in peace",
+		sourceUrl: "https://lyricsweb.com/song/tuna/tuna-seret-aravi",
+		rationale: {
+			en: "The chorus explicitly brings everyone together and ends with a declaration of peace, without specifying a state arrangement.",
+			he: "הפזמון מאחד את כולם במפורש ומסתיים בהצהרת שלום, בלי לפרט הסדר מדיני.",
+		},
+	},
+	"tuna (טונה)::אבודים בחלל (avudim bahalal / lost in space)": {
+		category: "peaceful_resolution",
+		confidence: "medium",
+		evidenceBasis: "full_lyrics",
+		evidence: "ושוב רבים על בית, מוצא או דת, ימין ושמאל",
+		sourceUrl: "https://tunamusic.bandcamp.com/track/a-wa",
+		rationale: {
+			en: "The song answers religious, communal and right-left conflict with a shared toast and an Arabic solidarity outro, but no political arrangement.",
+			he: "השיר משיב לפילוג דתי, קהלתי ופוליטי בלחיים משותף ובאאוטרו ערבי של סולידריות, בלי הסדר מדיני.",
+		},
+	},
+	"tuna (טונה)::אין בינינו חלל (ein beneinu chalal / no separation between us)":
+		{
+			category: "peaceful_resolution",
+			confidence: "high",
+			evidenceBasis: "full_lyrics",
+			evidence: "רציתי לשיר על שלום",
+			sourceUrl: "https://vaadhavibe.bandcamp.com/track/--27",
+			rationale: {
+				en: "The song explicitly wants to sing about peace and rejects separation across social and political lines, without specifying a settlement.",
+				he: "השיר מבקש במפורש לשיר על שלום ודוחה הפרדה בין קבוצות וזרמים, בלי לפרט הסדר מדיני.",
+			},
+		},
+	"tuna (טונה)::מיליון דולר (million dollar)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "Fuck this holy war",
+		sourceUrl: "https://vaadhavibe.bandcamp.com/track/--47",
+		rationale: {
+			en: "The verse criticizes flags, enemies and holy war as tools of control but does not propose a way to end the conflict.",
+			he: "הבית מבקר דגלים, אויבים ומלחמה קדושה ככלי שליטה, אך אינו מציע דרך לסיים את הסכסוך.",
+		},
+	},
+	"tuna (טונה)::וויו וויו (wiyu wiyu)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "אם החטופה, הגיי, החרדי והקשיש",
+		sourceUrl: "https://vaadhavibe.bandcamp.com/track/--82",
+		rationale: {
+			en: "The song protests state violence and the treatment of wartime demonstrators without proposing a resolution to the conflict.",
+			he: "השיר מוחה על אלימות השלטון ועל היחס למפגינים בזמן המלחמה, בלי להציע פתרון לסכסוך.",
+		},
+	},
+	"tunaman jones (טונהמן ג'ונס)::לרקוד (lirkod / to dance)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "זה נכון למלחמות האלו כנראה אין סוף",
+		sourceUrl: "https://tunamanjones.bandcamp.com/track/--3",
+		rationale: {
+			en: "The song responds to endless wars and bloody news images with dance as temporary relief, not a political resolution.",
+			he: "השיר משיב למלחמות בלי סוף ולדיווחים עקובים מדם בריקוד כהקלה זמנית, לא בפתרון מדיני.",
+		},
+	},
+	"tunaman jones (טונהמן ג'ונס)::עברנו את פרעה (avarnu et par’oh / we survived pharaoh)":
+		{
+			category: "no_clear_resolution",
+			confidence: "high",
+			evidenceBasis: "full_lyrics",
+			evidence: "עברנו את פרעה, לבנון ואת ”אייל גולן קורא לך“",
+			sourceUrl: "https://tunamanjones.bandcamp.com/track/--4",
+			rationale: {
+				en: "The cover places present hardship in a collective endurance litany that includes Lebanon, without proposing a political resolution.",
+				he: "העיבוד מציב את המצוקה העכשווית בזיכרון הישרדותי קולקטיבי שכולל את לבנון, בלי להציע פתרון מדיני.",
+			},
+		},
+	"hashevet (השבט)::ברזלים (barzelim)": {
+		category: "peaceful_resolution",
+		confidence: "medium",
+		evidenceBasis: "full_lyrics",
+		evidence: "יהודים וערבים עוד יתעסקו במי שונה",
+		sourceUrl:
+			"https://lyrics.lol/artist/601186-Tuna-%D7%98%D7%95%D7%A0%D7%94/lyrics/2877225-Barzelim-%D7%91%D7%A8%D7%96%D7%9C%D7%99%D7%9D",
+		rationale: {
+			en: "The verse links Jewish-Arab division to social fragmentation and the chorus calls for a wall to come down, without naming a political arrangement.",
+			he: "הבית מקשר פילוג יהודי־ערבי להתפוררות חברתית והפזמון קורא להפיל חומה, בלי לנקוב בהסדר מדיני.",
+		},
+	},
+	"infected mushroom (אינפקטד מאשרום)::lost in space": {
+		category: "peaceful_resolution",
+		confidence: "medium",
+		evidenceBasis: "full_lyrics",
+		evidence: "ושוב רבים על בית, מוצא או דת, ימין ושמאל",
+		sourceUrl:
+			"https://shironet.mako.co.il/artist?lang=1&prfid=14321&type=lyrics&wrkid=48586",
+		rationale: {
+			en: "The trilingual collaboration answers religious and political division with a shared toast and Arabic solidarity outro, without a political arrangement.",
+			he: "שיתוף הפעולה התלת־לשוני משיב לפילוג דתי ופוליטי בלחיים משותף ובאאוטרו ערבי של סולידריות, בלי הסדר מדיני.",
+		},
+	},
+	"tuna (טונה)::דברים הולכים להשתנות (dvarim holchim lehishtanot / things are going to change)":
+		{
+			category: "peaceful_resolution",
+			confidence: "medium",
+			evidenceBasis: "full_lyrics",
+			evidence: "אז כשהמלחמה תיגמר, אולי נצא לטייל",
+			sourceUrl:
+				"https://lyricsweb.com/song/tuna/tuna-dvarim-holchim-lehishtanot",
+			rationale: {
+				en: "The closing verse imagines life after the war and addresses gaps between the sides, without specifying a settlement.",
+				he: "הבית הסוגר מדמיין חיים אחרי המלחמה ומתייחס לפערים בין הצדדים, בלי לפרט הסדר.",
+			},
+		},
+	"tuna (טונה)::קשה בכדור הארץ (kashe bakadur haaretz / it’s hard on earth)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "תמיד נשפך פה דם",
+		sourceUrl: "https://vaadhavibe.bandcamp.com/track/--88",
+		rationale: {
+			en: "The wartime-framed ballad observes spilled blood and emotional exhaustion without proposing a political resolution.",
+			he: "הבלדה הממוסגרת בקונטקסט המלחמה מתארת דם נשפך ושחיקה רגשית, בלי להציע פתרון מדיני.",
+		},
+	},
+	"tuna (טונה)::היה מדבר (haya midbar / there was a desert)": {
+		category: "peaceful_resolution",
+		confidence: "medium",
+		evidenceBasis: "full_lyrics",
+		evidence: "מלשכוח איך להיות אחים / אז אולי יש עוד תקווה",
+		sourceUrl: "https://vaadhavibe.bandcamp.com/track/--89",
+		rationale: {
+			en: "The song answers post-traumatic division with cross-sector brotherhood and hope, without naming a political arrangement.",
+			he: "השיר משיב לפילוג הפוסט־טראומטי באחווה חוצת מגזרים ובתקווה, בלי לנקוב בהסדר מדיני.",
+		},
+	},
+	"tuna (טונה)::קשר בתקצורת (kesher batiktzoret / connection in brief)": {
+		category: "peaceful_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "ולא ניסינו שניים נגד בעיה",
+		sourceUrl: "https://vaadhavibe.bandcamp.com/track/--90",
+		rationale: {
+			en: "The protest explicitly seeks a shared middle and turning the sides against the problem rather than each other, without a state arrangement.",
+			he: "המחאה מחפשת במפורש אמצע משותף והפניית שני הצדדים נגד הבעיה ולא זה נגד זה, בלי הסדר מדיני.",
+		},
+	},
 	"dam (דאם)::brooklyd (برووكليد)": {
 		category: "no_clear_resolution",
 		confidence: "high",

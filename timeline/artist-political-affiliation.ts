@@ -386,6 +386,34 @@ export const artistPoliticalAffiliation: Record<
 		notes:
 			"Lyrics touch on inequality, frustration with politics, but avoids clear partisan stance.",
 	},
+	"Tunaman Jones (טונהמן ג'ונס)": {
+		era: "2010s",
+		affiliation: "Unknown",
+		notes:
+			"Tuna and Nir Danan project; no artist-level political affiliation assigned.",
+	},
+	"Noga Erez (נגה ארז)": {
+		era: "2010s–present",
+		affiliation: "Unknown",
+		notes: "Israeli artist; no artist-level political affiliation assigned.",
+	},
+	"Haim Moshe (חיים משה)": {
+		era: "1980s–present",
+		affiliation: "Unknown",
+		notes: "Israeli singer; no artist-level political affiliation assigned.",
+	},
+	"HaShevet (השבט)": {
+		era: "1999–2006",
+		affiliation: "Unknown",
+		notes:
+			"Israeli hip-hop group including Tuna; no artist-level political affiliation assigned.",
+	},
+	"Infected Mushroom (אינפקטד מאשרום)": {
+		era: "1996–present",
+		affiliation: "Unknown",
+		notes:
+			"Israeli electronic duo; no artist-level political affiliation assigned.",
+	},
 	"Peled (פלד)": {
 		era: "2000s–present",
 		affiliation: "Center-left / Critical",
