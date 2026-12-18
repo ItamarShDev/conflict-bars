@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#141715" />
+  <title>Conflict Bars — Song Stance Lab</title>
+  <link rel="stylesheet" href="./style.css" />
+  <script type="module" src="./app.mjs"></script>
+</head>
+<body id="top">
+  <header class="masthead">
+    <a class="brand" href="#top" aria-label="Conflict Bars home"><span class="brand-bars" aria-hidden="true">▂▆▃█</span> CONFLICT BARS<span class="brand-sub"> / LAB</span></a>
+    <div class="header-actions"><span class="draft-pill" id="draft-label"></span><button id="locale" class="locale" type="button">עברית <span aria-hidden="true">↗</span></button></div>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy"><p class="eyebrow" id="eyebrow"></p><h1 id="hero-title">The track. Not the person.</h1><p class="hero-description" id="hero-description"></p><a class="hero-link" href="#collection" id="explore-link">Explore the draft</a></div>
+      <div class="tape" aria-hidden="true"><div class="tape-top"><span>CONFLICT BARS</span><span>TYPE II / 90</span></div><div class="tape-label"><span class="tape-hand">LISTEN TO THE SONG.</span><span class="tape-line"></span><span class="tape-hand small">NOT THE REPUTATION.</span></div><div class="tape-reels"><span class="reel">✳</span><div class="tape-window"><span></span></div><span class="reel">✳</span></div><div class="tape-bottom"><span>A</span><span>SONG STANCE — DRAFT 01</span><span>●</span></div></div>
+    </section>
+    <section class="principles" aria-label="Reading the draft"><div><span class="step">01</span><div><h2 id="p1-title">Read the song</h2><p id="p1-text"></p></div></div><div><span class="step">02</span><div><h2 id="p2-title">Keep place separate</h2><p id="p2-text"></p></div></div><div><span class="step">03</span><div><h2 id="p3-title">Show the evidence</h2><p id="p3-text"></p></div></div></section>
+    <section class="collection" id="collection" aria-labelledby="collection-title">
+      <div class="collection-heading"><div><p class="eyebrow" id="collection-eyebrow"></p><h2 id="collection-title">Six tracks. More than two sides.</h2></div><button id="method-open" class="text-button" type="button">How the labels work</button></div>
+      <div class="filters"><div class="search-wrap"><span aria-hidden="true">⌕</span><input type="search" id="search" aria-label="Search tracks" /></div><label for="scene"><span class="sr-only" id="scene-label">Filter by scene</span><select id="scene"></select></label><label for="stance"><span class="sr-only" id="stance-label">Filter by song stance</span><select id="stance"></select></label><button type="button" id="reset" class="reset">Reset</button></div>
+      <div class="results-line"><span id="result-count" role="status" aria-live="polite"></span><span id="sample-note"></span></div>
+      <div class="workspace"><div><div class="song-list" id="song-list"></div><div class="empty" id="empty" hidden><h3 id="empty-title">No tracks on this side.</h3><p id="empty-text"></p></div></div><aside id="detail" aria-label="Song evidence"></aside></div>
+    </section>
+    <footer><span class="footer-brand">CONFLICT BARS / LAB</span><p id="footer-note"></p></footer>
+  </main>
+  <dialog id="method-dialog" aria-labelledby="method-title"><div class="dialog-top"><span class="eyebrow" id="method-eyebrow"></span><button type="button" id="method-close" class="close-button" aria-label="Close">×</button></div><h2 id="method-title">Context before categories.</h2><div id="method-body"></div></dialog>
+</body>
+</html>
