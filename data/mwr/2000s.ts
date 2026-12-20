@@ -19,14 +19,14 @@ export const mwr2000s = [
 					en: "Habama documentation of MWR and the song's Haifa chart run",
 				},
 				{
-					url: "http://lazyproduction-arabtunes.blogspot.com/2013/08/mwr.html",
+					url: "https://lazyproduction-arabtunes.blogspot.com/2013/08/mwr.html",
 					he: "תרגום אנגלי מתועד של המילים ב־Arab Tunes",
 					en: "Documented English translation of the lyrics on Arab Tunes",
 				},
 			],
 		},
 		links: {
-			lyrics: "http://lazyproduction-arabtunes.blogspot.com/2013/08/mwr.html",
+			lyrics: "https://lazyproduction-arabtunes.blogspot.com/2013/08/mwr.html",
 			youtube: "https://www.youtube.com/watch?v=e8BRMlKoYoY",
 			song_info:
 				"https://etd.ohiolink.edu/acprod/odb_etd/ws/send_file/send?accession=osu1563414324824884&disposition=inline",

@@ -82,7 +82,7 @@ const REVIEWED_ANNOTATIONS: Partial<
 		confidence: "medium",
 		basis: "partial_lyrics",
 		evidence: "why can't we be equal",
-		sourceUrl: "http://lazyproduction-arabtunes.blogspot.com/2013/08/mwr.html",
+		sourceUrl: "https://lazyproduction-arabtunes.blogspot.com/2013/08/mwr.html",
 		rationaleEn:
 			"The documented translation explicitly asks for equality and a way to peace, without naming a two-state or other detailed settlement.",
 		rationaleHe:

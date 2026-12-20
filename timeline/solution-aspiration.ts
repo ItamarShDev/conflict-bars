@@ -82,7 +82,7 @@ export const solutionAspirationAnnotations: Record<
 		confidence: "medium",
 		evidenceBasis: "partial_lyrics",
 		evidence: "why can't we be equal",
-		sourceUrl: "http://lazyproduction-arabtunes.blogspot.com/2013/08/mwr.html",
+		sourceUrl: "https://lazyproduction-arabtunes.blogspot.com/2013/08/mwr.html",
 		rationale: {
 			en: "The documented translation explicitly asks for equality and a way to peace, without naming a two-state or other detailed settlement.",
 			he: "התרגום המתועד מבקש במפורש שוויון ודרך לשלום, בלי לנקוב בשתי מדינות או בהסדר מפורט אחר.",
