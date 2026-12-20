@@ -29,6 +29,65 @@ export const solutionAspirationAnnotations: Record<
 	string,
 	SolutionAspirationAnnotation
 > = {
+	"ravid plotnik (רביד פלוטניק)::מדינת משטרה (medinat mishtara / police state)":
+		{
+			category: "no_clear_resolution",
+			confidence: "high",
+			evidenceBasis: "full_lyrics",
+			evidence: "כי שכחנו את אברה שם בעזה",
+			sourceUrl:
+				"https://hebrewerry.com/en/songs/2456-ravid-plotnik-%D7%A8%D7%91%D7%99%D7%93-%D7%A4%D7%9C%D7%95%D7%98%D7%A0%D7%99%D7%A7-medinat-mishtara-%D7%9E%D7%93%D7%99%D7%A0%D7%AA-%D7%9E%D7%A9%D7%98%D7%A8%D7%94",
+			rationale: {
+				en: "The song links policing, Salamsa and Avera in Gaza but does not propose terms for resolving the conflict.",
+				he: "השיר קושר משטרה, סלמסה ואברה בעזה אך אינו מציע תנאים לפתרון הסכסוך.",
+			},
+		},
+	"cohen & avri g (כהן ואברי ג׳י)::עוד פעם (od pa'am / once again)": {
+		category: "peaceful_resolution",
+		confidence: "medium",
+		evidenceBasis: "full_lyrics",
+		evidence: "להביא שלום ולהציל את העולם",
+		sourceUrl: "https://lyricsweb.com/song/cohen/cohen-od-paam",
+		rationale: {
+			en: "Alongside war imagery, the lyric explicitly says it is mobilized to bring peace, without specifying a political settlement.",
+			he: "לצד דימויי מלחמה, המילים אומרות שהדובר מגויס להביא שלום, בלי לפרט הסדר מדיני.",
+		},
+	},
+	"jimbo j (ג'ימבו ג')::עשיתי (asiti / i did)": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "עשיתי מעצר בחברון",
+		sourceUrl: "https://lyricsweb.com/song/jimbo-j/jimbo-j-asiti",
+		rationale: {
+			en: "The military-service narrative names West Bank duty and the Lebanon War but does not express a preferred political resolution.",
+			he: "נרטיב השירות הצבאי מזכיר תפקידים בגדה ומלחמת לבנון אך אינו מביע פתרון מדיני מועדף.",
+		},
+	},
+	"palestinian rapperz (p.r.)::palestine, the challenge is ours (فلسطين والتحدي)":
+		{
+			category: "exclusive_or_opposed",
+			confidence: "medium",
+			evidenceBasis: "full_lyrics",
+			evidence: "راح نكوّن جيش جرار لنرجع الانتصار",
+			sourceUrl:
+				"https://lyricsweb.com/song/pr/pr-palestine-the-challenge-is-ours",
+			rationale: {
+				en: "The lyrics call for an army and victory against the Zionist enemy rather than a shared or negotiated resolution.",
+				he: "המילים קוראות להקמת צבא ולניצחון על האויב הציוני ולא לפתרון משותף או מדובר.",
+			},
+		},
+	"mwr::عشانك عربي (ashanak arabi / because i'm an arab)": {
+		category: "peaceful_resolution",
+		confidence: "medium",
+		evidenceBasis: "partial_lyrics",
+		evidence: "why can't we be equal",
+		sourceUrl: "https://lazyproduction-arabtunes.blogspot.com/2013/08/mwr.html",
+		rationale: {
+			en: "The documented translation explicitly asks for equality and a way to peace, without naming a two-state or other detailed settlement.",
+			he: "התרגום המתועד מבקש במפורש שוויון ודרך לשלום, בלי לנקוב בשתי מדינות או בהסדר מפורט אחר.",
+		},
+	},
 	"fawzi & smokaholic::fahem (فاهم)": {
 		category: "no_clear_resolution",
 		confidence: "high",

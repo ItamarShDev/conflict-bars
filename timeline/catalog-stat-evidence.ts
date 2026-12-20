@@ -72,6 +72,18 @@ export const responseReleases: ResponseRelease[] = [
 		recording: "https://music.apple.com/il/song/הלם-קרב/1719965892?l=he",
 		source: "https://www.ynet.co.il/entertainment/article/b1x3dh4ut",
 	},
+	{
+		title: { en: "Once Again", he: "עוד פעם" },
+		artist: { en: "Cohen & Avri G", he: "כהן ואברי ג׳י" },
+		date: "2024-02-09",
+		description: {
+			en: "The single remembers those who fell at Nova and dedicates a verse to fighters in Gaza and the territories.",
+			he: "הסינגל זוכר את הנופלים בנובה ומקדיש בית ללוחמים בעזה ובשטחים.",
+		},
+		recording:
+			"https://music.apple.com/il/album/%D7%A2%D7%95%D7%93-%D7%A4%D7%A2%D7%9D/1729583523?i=1729583528&uo=4",
+		source: "https://lyricsweb.com/song/cohen/cohen-od-paam",
+	},
 ];
 
 export function daysSinceResponseStart(date: string) {
