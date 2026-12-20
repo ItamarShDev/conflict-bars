@@ -26,7 +26,6 @@ export const mwr2000s = [
 			],
 		},
 		links: {
-			lyrics: "https://lazyproduction-arabtunes.blogspot.com/2013/08/mwr.html",
 			youtube: "https://www.youtube.com/watch?v=e8BRMlKoYoY",
 			song_info:
 				"https://etd.ohiolink.edu/acprod/odb_etd/ws/send_file/send?accession=osu1563414324824884&disposition=inline",
