@@ -69,7 +69,7 @@ export const solutionAspirationAnnotations: Record<
 			category: "exclusive_or_opposed",
 			confidence: "medium",
 			evidenceBasis: "full_lyrics",
-			evidence: "راح נكوّن جيش جرار لنرجع الانتصار",
+			evidence: "راح نكوّن جيش جرار لنرجع الانتصار",
 			sourceUrl:
 				"https://lyricsweb.com/song/pr/pr-palestine-the-challenge-is-ours",
 			rationale: {
