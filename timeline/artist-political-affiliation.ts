@@ -231,6 +231,12 @@ export const artistPoliticalAffiliation: Record<
 		affiliation: "Unknown",
 		notes: "Israeli rapper Michael Cohen. No artist-wide affiliation assigned.",
 	},
+	"Cohen & Avri G (כהן ואברי ג׳י)": {
+		era: "2020s",
+		affiliation: "Unknown",
+		notes:
+			"Israeli rap collaborators on the 2024 single Od Pa'am. No joint political affiliation assigned.",
+	},
 	"Neta Weiner & Samira Saraya (נטע וינר וסמירה סרייה)": {
 		era: "2020s",
 		affiliation: "Unknown",
