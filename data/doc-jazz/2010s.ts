@@ -32,7 +32,7 @@ export const docJazz2010s = [
 		links: {
 			lyrics: "https://www.antiwarsongs.org/canzone.php?id=33920&lang=en",
 			song_info:
-				"https://www.soundclick.com/track/9088287/doc-jazz/run-for-your-life",
+				"https://www.docjazz.com/new-uploads-of-doc-jazz-songs-on-youtube/",
 			youtube: "https://www.youtube.com/watch?v=-uAnjF0MyMo",
 		},
 	},

@@ -60,7 +60,7 @@ export const docJazz2000s = [
 		links: {
 			lyrics: "https://www.antiwarsongs.org/canzone.php?id=8544&lang=en",
 			song_info:
-				"https://www.soundclick.com/track/5943692/doc-jazz/closure-war-crimes",
+				"https://www.docjazz.com/14-songs-for-free-egyptian-revolution/",
 		},
 	},
 	{
