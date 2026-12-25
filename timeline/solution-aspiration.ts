@@ -952,6 +952,39 @@ export const solutionAspirationAnnotations: Record<
 			he: "השיר קורא לעמידה על הכבוד ולסירוב להיכנע, בלי להגדיר יעד מדיני.",
 		},
 	},
+	"doc jazz::closure (war crimes)": {
+		category: "peaceful_resolution",
+		confidence: "medium",
+		evidenceBasis: "full_lyrics",
+		evidence: "Closing all the doors to peace / Also hurts yourself",
+		sourceUrl: "https://www.antiwarsongs.org/canzone.php?id=8544&lang=en",
+		rationale: {
+			en: "The chorus treats closed doors to peace as self-harming and points toward peace, without specifying a political settlement.",
+			he: "הפזמון מתאר את סגירת הדלתות בפני השלום כפגיעה עצמית ומכוון לשלום, בלי לפרט הסדר מדיני.",
+		},
+	},
+	"doc jazz::break the silence": {
+		category: "no_clear_resolution",
+		confidence: "high",
+		evidenceBasis: "full_lyrics",
+		evidence: "Break the silence / Stop the violence",
+		sourceUrl: "https://www.antiwarsongs.org/canzone.php?id=8559&lang=en",
+		rationale: {
+			en: "The song demands an end to silence and violence but does not propose a political resolution.",
+			he: "השיר דורש לשבור את השתיקה ולעצור את האלימות אך אינו מציע פתרון מדיני.",
+		},
+	},
+	"doc jazz::run for your life": {
+		category: "exclusive_or_opposed",
+		confidence: "medium",
+		evidenceBasis: "full_lyrics",
+		evidence: "You better run for your life / If you want to destroy Palestine",
+		sourceUrl: "https://www.antiwarsongs.org/canzone.php?id=33920&lang=en",
+		rationale: {
+			en: "The song warns adversaries to run for their lives and invokes return and resistance rather than a shared or negotiated outcome.",
+			he: "השיר מזהיר את יריביו לברוח לחייהם ומזכיר שיבה והתנגדות, ולא תוצאה משותפת או מדוברת.",
+		},
+	},
 	"saint levant (سانت ليفانت)::nasser": {
 		category: "no_clear_resolution",
 		confidence: "medium",

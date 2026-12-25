@@ -2,6 +2,41 @@ import type { FileSongList } from "../../timeline/types";
 
 export const docJazz2010s = [
 	{
+		name: "Run For Your Life",
+		artist: "Doc Jazz",
+		language: "English",
+		published_date: "2010",
+		political_leaning: "unknown",
+		lyric_sample: {
+			original_language: "en",
+			hebrew: "כדאי שתברח לחייך / אם תהרוס את אתר הקודש שלנו",
+			english_translation:
+				"You better run for your life / If you demolish our Holy Shrine",
+		},
+		context: {
+			he: "Antiwar Songs מתארך את השיר ל־2010 ומציין שהוא מוקדש לג׳אנה ומאסה פוקהה, שתי אחיות שנהרגו באפריל 2010 בתאונה בין ג׳יפ צבאי לטרקטור. דוק ג׳אז מתאר את ההקלטה כשיר היפ־הופ/פאנק על התנגדות פלסטינית לייהוד ולטיהור האתני של ירושלים ולאיומים על מתחם אל־אקצא.",
+			en: "Antiwar Songs dates the song to 2010 and says it is dedicated to Jannah and Masa Foqha, two sisters killed in April 2010 in a collision between an Israeli military jeep and a tractor. Doc Jazz describes the recording as a hip-hop/funk song about Palestinian resistance to what he calls the Judaization and ethnic cleansing of Jerusalem and to threats against the Al-Aqsa compound.",
+			sources: [
+				{
+					url: "https://www.jpost.com/breaking-news/2-children-die-in-collision-between-a-tractor-and-a-jeep/article-174185",
+					he: "ידיעה עכשווית ב־Jerusalem Post על התאונה",
+					en: "Contemporaneous Jerusalem Post report on the collision",
+				},
+				{
+					url: "https://www.docjazz.com/new-uploads-of-doc-jazz-songs-on-youtube/",
+					he: "תיאור האמן של השיר, ז׳אנרו והקשרו בירושלים",
+					en: "The artist’s description of the song, its genre and its Jerusalem context",
+				},
+			],
+		},
+		links: {
+			lyrics: "https://www.antiwarsongs.org/canzone.php?id=33920&lang=en",
+			song_info:
+				"https://www.docjazz.com/new-uploads-of-doc-jazz-songs-on-youtube/",
+			youtube: "https://www.youtube.com/watch?v=-uAnjF0MyMo",
+		},
+	},
+	{
 		name: "Wake Up!",
 		artist: "Doc Jazz",
 		language: "English",
